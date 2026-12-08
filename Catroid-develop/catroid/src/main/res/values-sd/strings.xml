@@ -1,0 +1,2083 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General terms -->
+    <string formatted="false" name="stage">اسٽيج</string>
+    <string formatted="false" name="play">هلايو</string>
+    <string formatted="false" name="settings">سيٽنگون</string>
+    <string formatted="false" name="redo">ٻيهر ڪريو</string>
+    <string formatted="false" name="undo">واپس ڪريو</string>
+    <string formatted="false" name="new_option">نئون…</string>
+    <string formatted="false" name="edit_option">ترميم…</string>
+    <string formatted="false" name="confirm">تصديق ڪريو</string>
+    <string formatted="false" name="ignore">نظرانداز ڪريو</string>
+    <string formatted="false" name="cancel">رد ڪريو</string>
+    <string formatted="false" name="save">محفوظ ڪريو</string>
+    <string formatted="false" name="help">مدد</string>
+    <string formatted="false" name="discard">ڇڏي ڏيو</string>
+    <string formatted="false" name="next">اڳيون</string>
+    <string formatted="false" name="ok">ٺيڪ</string>
+    <string formatted="false" name="done">مڪمل</string>
+    <string formatted="false" name="close">بند ڪريو</string>
+    <string formatted="false" name="assistant">مددگار</string>
+    <string formatted="false" name="yes">ها</string>
+    <string formatted="false" name="no">نه</string>
+    <string formatted="false" name="once">هڪ ڀيرو</string>
+    <string formatted="false" name="always">هميشه</string>
+    <string formatted="false" name="deny">انڪار ڪريو</string>
+    <string formatted="false" name="do_not_show_again">ٻيهر نه ڏيکاريو</string>
+    <string formatted="false" name="accept">قبول ڪريو</string>
+    <string formatted="false" name="decline">انڪار ڪريو</string>
+    <string formatted="false" name="select_all">سڀ چونڊيو</string>
+    <string formatted="false" name="deselect_all">سڀ اڻچونڊيا ڪريو</string>
+    <string formatted="false" name="skip">ڇڏيو</string>
+    <string formatted="false" name="warning">خبرداري</string>
+    <string formatted="false" name="error">غلطي</string>
+    <string formatted="false" name="loading">لوڊ ٿي رهيو آهي…</string>
+    <string formatted="false" name="please_wait">مهرباني ڪري انتظار ڪريو</string>
+    <string formatted="false" name="search_hint">ڳوليو</string>
+    <string formatted="false" name="backpack_add">ٿيلهي ۾ وجهو</string>
+    <string formatted="false" name="share_website_text">share.catrobat.org</string>
+    <!-- Security warning dialog -->
+    <string formatted="false" name="security_warning_dialog_msg">اوهان جيڪو پروجيڪٽ ڊائونلوڊ ڪيو آهي، اهو پس منظر ۾ اوهان جو آواز ٻڌي ٿو ۽ انٽرنيٽ تي ڊيٽا به موڪلي ٿو. اهو بي ضرر ٿي سگهي ٿو ۽ ان جي مقصد لاءِ ضروري به. تڏهن به، مهرباني ڪري پڪ ڪريو ته پروجيڪٽ هلڻ دوران جيڪو ڪجهه اوهان ڳالهايو ٿا، اهو محفوظ آهي. شڪ جي صورت ۾ مهرباني ڪري ڊائونلوڊ ٿيل پروجيڪٽ ڊاهي ڇڏيو. جيڪڏهن اوهان کي پڪ آهي ته اهو نقصانڪار آهي ته اوهان Catrobat ڪميونٽي پليٽ فارم تي ان جي صفحي تي پروجيڪٽ جي شڪايت به ڪري سگهو ٿا.</string>
+    <!-- Replace Api dialog -->
+    <string formatted="false" name="api_replacement_dialog_neutral">تبديليءَ کانسواءِ اپلوڊ ڪريو</string>
+    <string formatted="false" name="api_replacement_dialog_accept">ڪيز بدلائي اپلوڊ ڪريو</string>
+    <string formatted="false" name="api_replacement_dialog_warning">هن پروجيڪٽ ۾ اهڙا بلاڪ آهن جيڪي ويب تائين رسائي ڪن ٿا، ۽ لڳي ٿو ته ان ۾ API ڪيز به آهن. مهرباني ڪري %1s ڏسو ته اهي ڪيز اپلوڊ ڪرڻ ڇو خطرناڪ ٿي سگهي ٿو.</string>
+    <string formatted="false" name="api_replacement">هتي API ڪي داخل ڪريو</string>
+    <!-- -->
+    <!-- Login/Logout Mechanism -->
+    <string formatted="false" name="loading_check_oauth_token">لاگ ان ڊيٽا جي جانچ ٿي رهي آهي…</string>
+    <string formatted="false" name="loading_google_exchange_code">Google لاگ ان ڊيٽا جي مٽاسٽا ٿي رهي آهي…</string>
+    <string formatted="false" name="loading_google_login">اسان جي سرور تي Google لاگ ان مڪمل ٿي ويو آهي…</string>
+    <string formatted="false" name="logout_successful">ڪاميابيءَ سان لاگ آئوٽ ٿي ويو</string>
+    <string formatted="false" name="degrees">درجا</string>
+    <string formatted="false" name="background">پس منظر</string>
+    <string formatted="false" name="landscape">افقي</string>
+    <string formatted="false" name="portrait">عمودي</string>
+    <string formatted="false" name="unknown">اڻڄاتل</string>
+    <string formatted="false" name="disconnect">ڪنيڪشن ختم ڪريو</string>
+    <!--  -->
+    <!-- Main Menu -->
+    <string formatted="false" name="main_menu_continue">پروجيڪٽ جاري رکو</string>
+    <string formatted="false" name="main_menu_new">نئون پروجيڪٽ</string>
+    <string formatted="false" name="main_menu_programs">پروجيڪٽ</string>
+    <string formatted="false" name="main_menu_help">مدد</string>
+    <string formatted="false" name="main_menu_web">Catrobat</string>
+    <string formatted="false" name="main_menu_upload">پروجيڪٽ اپلوڊ ڪريو</string>
+    <string formatted="false" name="main_menu_play">پروجيڪٽ هلايو</string>
+    <string formatted="false" name="main_menu_rate_app">اسان کي ريٽ ڪريو!</string>
+    <string formatted="false" name="main_menu_terms_of_use">استعمال ۽ خدمت جا شرط</string>
+    <string formatted="false" name="main_menu_privacy_policy">رازداري پاليسي</string>
+    <string formatted="false" name="main_menu_about">هن ايپ بابت</string>
+    <string formatted="false" name="main_menu_login">لاگ ان</string>
+    <string formatted="false" name="main_menu_logout">لاگ آئوٽ</string>
+    <string formatted="false" name="main_menu_scratch_converter">Scratch ڪنورٽر</string>
+    <string formatted="false" name="main_menu_play_store_not_installed">ايپ اسٽور نه مليو</string>
+    <!--  -->
+    <!-- Marketing activity -->
+    <string formatted="false" name="marketing_created_with">هن سان ٺاهيل</string>
+    <string formatted="false" name="marketing_app_details">هن ايپ بابت تفصيل</string>
+    <string formatted="false" name="marketing_more_on_google_play">ايپ اسٽور تي وڌيڪ ايپس</string>
+    <string formatted="false" name="error_cannot_open_huawei_app_gallery">اوهه! Huawei AppGallery کولي نه سگهياسين، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
+    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
+    <!-- NFC activity -->
+    <string formatted="false" name="nfc_activity_title">NFC ٽيگ</string>
+    <!-- Settings activity -->
+    <string formatted="false" name="preference_title">سيٽنگون</string>
+    <string formatted="false" name="preference_title_language">ٻولي</string>
+    <string formatted="false" name="preference_description_language">ايپ جي ٻولي مقرر ڪريو</string>
+    <string formatted="false" name="preference_title_web_access">ويب تائين رسائي</string>
+    <string formatted="false" name="preference_description_web_access">ڀروسي جوڳيون ڊومينون شامل ڪرڻ يا هٽائڻ لاءِ ترميم ڪريو</string>
+    <string formatted="false" name="preference_screen_web_access_title">ڀروسي جوڳين ڊومينن ۾ ترميم ڪريو</string>
+    <string formatted="false" name="preference_title_ai">مصنوعي ذهانت (AI) ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_ai">AI بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_speech_recognition">ڳالهائڻ جي سڃاڻپ</string>
+    <string formatted="false" name="preference_description_ai_speech_recognition">ڳالهائڻ جي سڃاڻپ وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_speech_synthetization">متن کان آواز</string>
+    <string formatted="false" name="preference_description_ai_speech_synthetization">متن کان آواز وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_face_detection">چهري جي سڃاڻپ</string>
+    <string formatted="false" name="preference_title_ai_face_name_detection">چهري جي نالي جي سڃاڻپ</string>
+    <string formatted="false" name="preference_description_ai_face_detection">چهري جي سڃاڻپ وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_description_ai_face_name_detection">چهري جي نالي جي سڃاڻپ وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_pose_detection">جسم جي پوز جي سڃاڻپ</string>
+    <string formatted="false" name="preference_description_ai_pose_detection">جسم جي پوز جي سڃاڻپ وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_text_recognition">متن جي سڃاڻپ</string>
+    <string formatted="false" name="preference_description_ai_text_recognition">متن جي سڃاڻپ وارا بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_ai_object_recognition">شين جي سڃاڻپ</string>
+    <string formatted="false" name="preference_description_ai_object_recognition">شين جي سڃاڻپ ۽ پيڇي وارا سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_accessibility">رسائي</string>
+    <string formatted="false" name="preference_description_accessibility">ايپ جي ظاهري صورت بدلايو</string>
+    <string formatted="false" name="preference_title_accessibility_profiles">رسائي جا پروفائل</string>
+    <string formatted="false" name="preference_title_accessibility_profile">اڳواٽ مقرر پروفائل</string>
+    <string formatted="false" name="preference_title_accessibility_profile_headline">پروفائل</string>
+    <string formatted="false" name="preference_title_accessibility_predefined_profile_headline">اڳواٽ مقرر پروفائل</string>
+    <string formatted="false" name="preference_description_accessibility_profiles">رسائي جو ڪو اڳواٽ مقرر پروفائل چونڊيو</string>
+    <string formatted="false" name="preference_title_accessibility_text_appearance">متن جي صورت</string>
+    <string formatted="false" name="preference_title_accessibility_handling">استعمال جو طريقو</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_big">وڏا آئڪن</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons_big">آئڪنن جي سائيز وڌايو.</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_high_contrast">وڌيڪ ڪنٽراسٽ وارا آئڪن</string>
+    <string formatted="false" name="preference_title_accessibility_Brick_icons">آئڪن</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons">آئڪن ڏيکاريو</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons">زمرن ۽ بلاڪن ۾ آئڪن شامل ڪريو.</string>
+    <string formatted="false" name="preference_title_accessibility_high_contrast">وڌيڪ ڪنٽراسٽ</string>
+    <string formatted="false" name="preference_description_accessibility_high_contrast">متن جو ڪنٽراسٽ وڌايو.</string>
+    <string formatted="false" name="preference_description_accessibility_large_text">متن جي سائيز وڌايو.</string>
+    <string formatted="false" name="preference_title_accessibility_large_text">وڏو متن</string>
+    <string formatted="false" name="preference_title_accessibility_element_spacing">عنصرن جي وچ ۾ وڌيڪ فاصلو</string>
+    <string formatted="false" name="preference_description_accessibility_element_spacing">فهرستن ۾ عنصرن جي وچ ۾ فاصلو وڌايو.</string>
+    <string formatted="false" name="preference_title_accessibility_dragndrop_delay">گھلي ڇڏڻ ۾ دير</string>
+    <string formatted="false" name="preference_description_accessibility_dragndrop_delay">بلاڪن کي گھلي ڇڏڻ ۾ دير.</string>
+    <string formatted="false" name="preference_title_accessibility_beginner_bricks">شروعاتي موڊ</string>
+    <string formatted="false" name="preference_description_accessibility_beginner_bricks">رڳو سادا فيچر ڏيکاريو.</string>
+    <string formatted="false" name="preference_title_accessibility_font_style">متن جو قسم چونڊيو</string>
+    <string formatted="false" name="accessibility_font_regular">عام</string>
+    <string formatted="false" name="accessibility_font_serif">Serif</string>
+    <string formatted="false" name="accessibility_font_dyslexic">ڊسلڪسيا لاءِ</string>
+    <string formatted="false" name="accessibility_settings_applied">تبديليون لاڳو ٿي ويون</string>
+    <string formatted="false" name="preference_access_title_profile_default">ڊفالٽ</string>
+    <string formatted="false" name="preference_access_summary_profile_default">ڊفالٽ سيٽنگون</string>
+    <string formatted="false" name="preference_access_title_profile_custom">منهنجو پنهنجو پروفائل</string>
+    <string formatted="false" name="preference_access_summary_profile_custom">منهنجون ذاتي سيٽنگون</string>
+    <string formatted="false" name="preference_access_title_profile_argus">Argus</string>
+    <string formatted="false" name="preference_access_summary_profile_argus">وڌيڪ ڪنٽراسٽ، اضافي آئڪن</string>
+    <string formatted="false" name="preference_access_title_profile_odin">Odin</string>
+    <string formatted="false" name="preference_access_summary_profile_odin">وڏو متن، وڏا آئڪن، عنصرن جي وچ ۾ وڌيڪ فاصلو، وڌيڪ ڪنٽراسٽ</string>
+    <string formatted="false" name="preference_access_title_profile_fenrir">Fenrir</string>
+    <string formatted="false" name="preference_access_summary_profile_fenrir">عنصرن جي وچ ۾ وڌيڪ فاصلو، گھلي ڇڏڻ ۾ دير</string>
+    <string formatted="false" name="preference_access_title_profile_tiro">Tiro</string>
+    <string formatted="false" name="preference_access_summary_profile_tiro">شروعاتي موڊ</string>
+    <string name="preference_dialog_use_full_features">سڀ فيچر استعمال ڪريو</string>
+    <string name="preference_dialog_appgallery">AppGallery</string>
+    <string name="preference_dialog_google_play">Google Play</string>
+    <string name="preference_lego_dialog_text">Lego Mindstorms ايڪسٽينشنن جي سڀني فيچرن مان فائدو وٺڻ لاءِ مهرباني ڪري Catrobat جي Mindstorms Code EV3 NXT ايپ استعمال ڪريو.</string>
+    <string name="preference_embroidery_dialog_text">ڪڙهائي ايڪسٽينشن جي سڀني فيچرن مان فائدو وٺڻ لاءِ مهرباني ڪري Catrobat جي Embroidery Designer ايپ استعمال ڪريو.</string>
+    <string name="preference_phiro_dialog_text">Phiro روبوٽڪس ايڪسٽينشن جي سڀني فيچرن مان فائدو وٺڻ لاءِ مهرباني ڪري Catrobat جي Phiro Code ايپ استعمال ڪريو.</string>
+    <!-- Lego/Drone/Raspi/Chromecast/Embroidery -->
+    <string formatted="false" name="preference_title_enable_quadcopter_bricks">Parrot AR.Drone 2.0 ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_quadcopter_bricks">ايپ کي Parrot AR.Drone 2.0 ڪواڊ ڪاپٽر ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_jumpingsumo_bricks">Parrot Jumping Sumo ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_jumpingsumo_bricks">ايپ کي Parrot جا Jumping Sumo روبوٽ ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_nxt_bricks">Lego Mindstorms NXT ايڪسٽينشن</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_ev3_bricks">Lego Mindstorms EV3 ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_mindstorms_nxt_bricks">ايپ کي Lego Mindstorms NXT روبوٽ ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_description_mindstorms_ev3_bricks">ايپ کي Lego Mindstorms EV3 روبوٽ ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors">Lego NXT سينسر</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors">Lego EV3 سينسر</string>
+    <string formatted="false" name="preference_title_drone_config_properties">Parrot AR.Drone 2.0 جي ترتيب</string>
+    <string formatted="false" name="preference_title_enable_phiro_bricks">RobotixEdu جي Phiro ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_phiro_bricks">ايپ کي RobotixEdu جا Phiro روبوٽ ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_arduino_bricks">Arduino ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_arduino_bricks">ايپ کي Arduino بورڊ ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_embroidery_bricks">ڪڙهائي ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_embroidery_bricks">ڪڙهائي مشينن لاءِ نمونا ٺاهيو</string>
+    <string formatted="false" name="preference_title_cast_feature_globally_enabled">Chromecast ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_cast_feature_globally_enabled">ڪاسٽ بٽڻ ڏيکاريو ۽ پروجيڪٽ ڪاسٽ ڪرڻ فعال ڪريو</string>
+    <string formatted="false" name="preference_title_enable_plot_bricks">پلاٽ ۽ ليزر ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_plot_bricks">پلاٽر ۽ ليزر ڪٽر مشينن لاءِ نمونا ٺاهيو</string>
+    <string formatted="false" name="preference_title_enable_nfc_bricks">Near Field Communication (NFC) ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_nfc_bricks">ايپ کي پروجيڪٽن ۾ NFC ٽيگ استعمال ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_crash_reports">ڪريش جون گمنام رپورٽون موڪلڻ</string>
+    <string formatted="false" name="preference_description_crash_reports">ايپ کي ڪريش رپورٽون پاڻمرادو موڪلڻ جي اجازت ڏيو</string>
+    <!-- -->
+    <string formatted="false" name="preference_title_enable_raspi_bricks">Raspberry Pi ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_raspi_bricks">ايپ کي Raspberry Pi ڪمپيوٽر ڪنٽرول ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_raspi_enable_bricks">بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_raspi_help">مدد / شروعات</string>
+    <string formatted="false" name="preference_raspi_help_summary">ڪنيڪشن سيٽنگون ترتيب ڏيڻ بابت مدد حاصل ڪريو</string>
+    <string formatted="false" name="preference_raspi_host">Raspberry Pi جو IP/هوسٽ ايڊريس</string>
+    <string formatted="false" name="preference_raspi_port">Raspberry Pi پورٽ</string>
+    <!--  -->
+    <string formatted="false" name="preference_title_multiplayer_variables_enabled">ملٽي پليئر ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_multiplayer_variables_enabled">ايپ کي Bluetooth ذريعي شيئر ٿيندڙ ملٽي پليئر متغير استعمال ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_enable_test_bricks">ٽيسٽنگ ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_test_bricks">ٽيسٽ ٺاهڻ جي اجازت ڏئي ٿو</string>
+    <!-- Scratch Converter activity -->
+    <string formatted="false" name="beta">بيٽا</string>
+    <string formatted="false" name="error_scratch_program_not_accessible_any_more">اوهه! لڳي ٿو ته پروجيڪٽ غائب ٿي ويو آهي، يا ٿي سگهي ٿو ته اوهان جي ان تائين رسائي ختم ٿي وئي هجي.</string>
+    <string formatted="false" name="error_scratch_project_data_not_available">اوهه! لڳي ٿو ته پروجيڪٽ جا ڪجهه حصا موجود ناهن، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="error_request_timeout">اوهه! اسان جي سرور وقت تي جواب نه ڏنو، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="error_scratch_program_conversion_failed">اوهه! پروجيڪٽ ڪنورٽ نه ٿي سگهيو، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">اوهه! %1$s ڪنورٽ نه ٿي سگهيو، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="error_scratch_converter_outdated_app_version">اوهان وٽ هن ايپ جو ورزن پراڻو آهي. اسان جو Scratch ڪنورٽر رڳو تازي ورزن تي ڪم ڪري ٿو. مهرباني ڪري ايپ اپڊيٽ ڪريو.</string>
+    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">مان هي Scratch پروجيڪٽ کولي نه سگهيس. لڳي ٿو ته اوهان Scratch پروجيڪٽ جي ڪنورزن/ڊائونلوڊ رد ڪري ڇڏي آهي، يا ان دوران پروجيڪٽ جو نالو بدلائي ڇڏيو آهي/ان کي ڊاهي ڇڏيو آهي.</string>
+    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">اوهان هي پروجيڪٽ اڃا کولي نٿا سگهو. مهرباني ڪري ان جي ڊائونلوڊ ٿيڻ تائين انتظار ڪريو.</string>
+    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">اوهان هي پروجيڪٽ اڃا کولي نٿا سگهو. مهرباني ڪري پهرين ان کي ڊائونلوڊ ڪريو ۽ پوءِ کوليو.</string>
+    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">مان %1$s ڪنورٽ نه ڪري سگهيس. لڳي ٿو ته هي %2$s کان اڳ جو ڪو پراڻو Scratch پروجيڪٽ آهي. مهرباني ڪري ڪو ٻيو آزمايو.</string>
+    <plurals name="error_cannot_convert_more_than_x_programs">
+        <item quantity="one">اوهان هڪ ئي وقت %d کان وڌيڪ پروجيڪٽ ڪنورٽ نٿا ڪري سگهو. مهرباني ڪري پهرين هلندڙ ڪنورزن پوري ٿيڻ جو انتظار ڪريو.</item>
+        <item quantity="other">اوهان هڪ ئي وقت %d کان وڌيڪ پروجيڪٽ ڪنورٽ نٿا ڪري سگهو. مهرباني ڪري پهرين هلندڙ ڪنورزنون پوريون ٿيڻ جو انتظار ڪريو.</item>
+    </plurals>
+    <string formatted="false" name="error_cannot_open_failed_scratch_program">اوهان هي پروجيڪٽ کولي نٿا سگهو ڇاڪاڻ ته اهو صحيح نموني ڪنورٽ نه ٿيو. مهرباني ڪري ان کي ٻيهر ڪنورٽ ڪرڻ جي ڪوشش ڪريو.</string>
+    <string formatted="false" name="search_failed">ڪجهه به نه مليو، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="connection_lost_or_closed_by_server">سرور سان ڪنيڪشن ٽٽي ويو.</string>
+    <string formatted="false" name="connection_failed">اسان هن وقت اوهان کي سرور سان ڳنڍي نٿا سگهون، مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="authentication_failed">لڳي ٿو ته سروس سان اوهان جي ڪنيڪشن ۾ ڪو مسئلو آهي. مهرباني ڪري Catrobat ٽيم سان رابطو ڪريو.</string>
+    <plurals name="scratch_conversion_scheduled_x">
+        <item quantity="one">%d Scratch پروجيڪٽ قطار ۾ شامل ڪيو ويو…</item>
+        <item quantity="other">%d Scratch پروجيڪٽ قطار ۾ شامل ڪيا ويا…</item>
+    </plurals>
+    <string formatted="false" name="scratch_conversion_started">Scratch پروجيڪٽ جي ڪنورزن شروع ٿي وئي…</string>
+    <string formatted="false" name="convert">ڪنورٽ ڪريو</string>
+    <string formatted="false" name="converting">ڪنورٽ ٿي رهيو آهي…</string>
+    <string formatted="false" name="status_scheduled">شيڊول ٿيل</string>
+    <string formatted="false" name="status_waiting_for_worker">ڪنهن خالي ورڪر جي ڳولا جاري آهي… مهرباني ڪري انتظار ڪريو…</string>
+    <string formatted="false" name="status_started">شروع ٿي ويو…</string>
+    <string formatted="false" name="status_conversion_finished">ڪنورزن مڪمل ٿي وئي</string>
+    <plurals name="status_in_progress_x_jobs">
+        <item quantity="one">جاري: %d ڪم</item>
+        <item quantity="other">جاري: %d ڪم</item>
+    </plurals>
+    <plurals name="status_completed_x_jobs">
+        <item quantity="one">مڪمل: %d ڪم</item>
+        <item quantity="other">مڪمل: %d ڪم</item>
+    </plurals>
+    <string formatted="false" name="status_conversion_failed">ڪنورزن ناڪام ٿي وئي!</string>
+    <string formatted="false" name="status_downloading">ڊائونلوڊ ٿي رهيو آهي…</string>
+    <string formatted="false" name="status_download_finished">ڊائونلوڊ مڪمل ٿي ويو.</string>
+    <string formatted="false" name="status_download_canceled">ڊائونلوڊ رد ٿي ويو!</string>
+    <string formatted="false" name="scratch_programs_in_progress_title">جاري</string>
+    <string formatted="false" name="scratch_programs_finished_title">ڪنورٽ ٿيل پروجيڪٽ</string>
+    <string formatted="false" name="by_x">%1$s پاران</string>
+    <string formatted="false" name="warning_program_visibility">خبرداري:\nلڳي ٿو ته هي هڪ نجي پروجيڪٽ آهي. اوهان ان کي ڪنورٽ ڪرڻ جي ڪوشش ڪري سگهو ٿا، پر ٿي سگهي ٿو ته اهو ڪم نه ڪري.</string>
+    <string formatted="false" name="instructions">هدايتون</string>
+    <string formatted="false" name="notes_and_credits">نوٽس ۽ ڪريڊٽس</string>
+    <string formatted="false" name="shared_at_x">شيئر ڪيو ويو: %1$s</string>
+    <string formatted="false" name="modified_at_x">ترميم ٿيل: %1$s</string>
+    <string formatted="false" name="remixes">ريمڪس</string>
+    <!--  -->
+    <string formatted="false" name="author">ليکڪ:</string>
+    <string formatted="false" name="screen_size">اسٽيج جي سائيز:</string>
+    <string formatted="false" name="mode">موڊ:</string>
+    <string formatted="false" name="remix_of">هن جو ريمڪس:</string>
+    <string formatted="false" name="description_hint">وضاحت شامل ڪرڻ لاءِ ٽيپ ڪريو</string>
+    <string formatted="false" name="notes_and_credits_hint">نوٽس ۽ ڪريڊٽس شامل ڪرڻ لاءِ ٽيپ ڪريو</string>
+    <!-- ScratchReconvertDialog Strings -->
+    <string formatted="false" name="reconvert_text">اوهان هي پروجيڪٽ %1$s اڳ ڪنورٽ ڪيو هو.</string>
+    <plurals name="minutes">
+        <item quantity="one">%d منٽ</item>
+        <item quantity="other">%d منٽ</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d ڪلاڪ</item>
+        <item quantity="other">%d ڪلاڪ</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d ڏينهن</item>
+        <item quantity="other">%d ڏينهن</item>
+    </plurals>
+    <string formatted="false" name="reconvert_dialog_download">پروجيڪٽ ٻيهر ڊائونلوڊ ڪريو</string>
+    <string formatted="false" name="reconvert_dialog_reconvert">هي پروجيڪٽ ٻيهر ڪنورٽ ڪريو</string>
+    <!--  -->
+    <!-- ERRORS -->
+    <!-- Terms of Use and Service Error -->
+    <string formatted="false" name="declined_terms_of_use_and_service_alert">اسان جي ايپ استعمال ڪرڻ لاءِ اسان جا استعمال ۽ خدمت جا شرط قبول ڪرڻ ضروري آهن. پر جيڪڏهن اوهان ائين ڪرڻ مناسب نٿا سمجهو ته اوهان اسان جون مفت ويب سروسون هتي استعمال ڪري سگهو ٿا:</string>
+    <string formatted="false" name="wtf_error">هڪ اڻڄاتل غلطي ٿي: مان نموني جو پروجيڪٽ بحال نه ڪري سگهيس.</string>
+    <!-- Project Handling Errors -->
+    <string formatted="false" name="error_copy_project">پروجيڪٽ ڪاپي ڪندي غلطي ٿي</string>
+    <!-- Dialog Errors -->
+    <string formatted="false" name="name_already_exists">هي نالو اڳ ۾ ئي استعمال ۾ آهي، مهرباني ڪري ڪو ٻيو نالو چونڊيو.</string>
+    <string formatted="false" name="name_consists_of_spaces_only">اوهان متن واري خاني ۾ رڳو خالي جايون وڌيون آهن، مهرباني ڪري اکرن، انگن يا ٻين خاص نشانين سان ڪو متن داخل ڪريو.</string>
+    <string formatted="false" name="name_empty">مهرباني ڪري ڪو متن داخل ڪريو</string>
+    <!-- Recycler View -->
+    <string formatted="false" name="am_empty_list">هن فهرست ۾ اڃا ڪو به آئٽم ناهي. مهرباني ڪري پهرين ڪجهه شامل ڪريو.</string>
+    <string formatted="false" name="reject_import">ڪردار يا شيءِ شامل نه ٿي سگهي.</string>
+    <string formatted="false" name="am_merge_error">ڪجهه به گڏ نه ڪيو ويو. گڏ ڪرڻ لاءِ ٺيڪ 2 پروجيڪٽ چونڊڻ ضروري آهن.</string>
+    <string formatted="false" name="am_backpack">ٿيلهي ۾ وجهو</string>
+    <string formatted="false" name="am_unpack">ٿيلهي مان ڪڍو</string>
+    <string formatted="false" name="am_copy">ڪاپي ڪريو</string>
+    <string formatted="false" name="am_delete">ڊاهيو</string>
+    <string formatted="false" name="am_rename">نالو بدلايو</string>
+    <string formatted="false" name="am_convert">ڪنورٽ ڪريو</string>
+    <string formatted="false" name="am_merge">گڏ ڪريو</string>
+    <string formatted="false" name="dialog_confirm_delete">اوهان هي واپس نه ڪري سگهندا!</string>
+    <string formatted="false" name="list_headline_sprites">ڪردار ۽ شيون</string>
+    <!-- Options Menu Options -->
+    <string formatted="false" name="backpack">ٿيلهو</string>
+    <string formatted="false" name="copy">ڪاپي ڪريو</string>
+    <string formatted="false" name="delete">ڊاهيو</string>
+    <string formatted="false" name="rename">نالو بدلايو</string>
+    <string formatted="false" name="merge">گڏ ڪريو</string>
+    <string formatted="false" name="show_details">تفصيل ڏيکاريو</string>
+    <string formatted="false" name="hide_details">تفصيل لڪايو</string>
+    <string formatted="false" name="project_options">پروجيڪٽ جا آپشن</string>
+    <string formatted="false" name="from_local">ڊوائيس مان شامل ڪريو</string>
+    <string formatted="false" name="sort_projects">ترتيب ڏيو</string>
+    <string formatted="false" name="unsort_projects">ترتيب ختم ڪريو</string>
+    <string formatted="false" name="import_from_project">اهو پروجيڪٽ چونڊيو جنهن مان درآمد ڪرڻو آهي</string>
+    <!-- New Dialog Titles -->
+    <string formatted="false" name="new_scene_dialog">نئون منظر</string>
+    <!-- Delete Dialog Titles -->
+    <plurals name="delete_projects">
+        <item quantity="one">هي پروجيڪٽ ڊاهيو؟</item>
+        <item quantity="other">هي پروجيڪٽ ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_scenes">
+        <item quantity="one">هي منظر ڊاهيو؟</item>
+        <item quantity="other">هي منظر ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_sprites">
+        <item quantity="one">هي ڪردار يا شيءِ ڊاهيو؟</item>
+        <item quantity="other">هي ڪردار يا شيون ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_looks">
+        <item quantity="one">هي روپ ڊاهيو؟</item>
+        <item quantity="other">هي روپ ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_sounds">
+        <item quantity="one">هي آواز ڊاهيو؟</item>
+        <item quantity="other">هي آواز ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_nfc_tags">
+        <item quantity="one">هي ٽيگ ڊاهيو؟</item>
+        <item quantity="other">هي ٽيگ ڊاهيو؟</item>
+    </plurals>
+    <plurals name="delete_scripts">
+        <item quantity="one">هي اسڪرپٽ ڊاهيو؟</item>
+        <item quantity="other">هي اسڪرپٽ ڊاهيو؟</item>
+    </plurals>
+    <!-- Dialog Labels -->
+    <string formatted="false" name="project_name_label">پروجيڪٽ جو نالو</string>
+    <string formatted="false" name="scene_name_label">منظر جو نالو</string>
+    <string formatted="false" name="sprite_name_label">ڪردار يا شيءِ جو نالو</string>
+    <string formatted="false" name="sprite_group_name_label">گروپ جو نالو</string>
+    <string formatted="false" name="script_group_label">اسڪرپٽ گروپ جو نالو</string>
+    <string formatted="false" name="look_name_label">روپ جو نالو</string>
+    <string formatted="false" name="sound_name_label">آواز جو نالو</string>
+    <string formatted="false" name="nfc_tag_name_label">NFC ٽيگ جو نالو</string>
+    <string formatted="false" name="string_label">متن</string>
+    <string formatted="false" name="data_label">نالو</string>
+    <string formatted="false" name="keyword_label">ڳوليو</string>
+    <string formatted="false" name="html_label">HTML متن داخل ڪريو</string>
+    <string formatted="false" name="Image_format_not_supported">تصوير جو هي فارميٽ سپورٽ ٿيل ناهي</string>
+    <string formatted="false" name="import_conflicting_variables">ڪردار يا شيءِ شامل نه ٿي سگهي.</string>
+    <string formatted="false" name="import_conflicting_variables_reason">سبب اهو آهي ته هيٺين متغيرن يا فهرستن جا نالا پاڻ ۾ ٽڪرائجن ٿا، ڇاڪاڻ ته اهي سڀني ڪردارن ۽ شين لاءِ به استعمال ٿين ٿا ۽ ساڳئي نالي سان رڳو ڪنهن هڪ ڪردار يا شيءِ لاءِ به:</string>
+    <string formatted="false" name="import_conflicting_variables_try_again">مهرباني ڪري انهن مان ڪنهن هڪ متغير يا فهرست جو نالو بدلايو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <!-- Details -->
+    <string formatted="false" name="project_details">آخري رسائي: %s، سائيز: %s</string>
+    <string formatted="false" name="last_access_today">اڄ، %s</string>
+    <string formatted="false" name="scene_details">ڪردار ۽ شيون: %d، روپ: %d، آواز: %d</string>
+    <string formatted="false" name="sprite_details">بلاڪ: %d، روپ: %d، آواز: %d</string>
+    <string formatted="false" name="look_details">ريزوليوشن: %s، سائيز: %s</string>
+    <string formatted="false" name="sound_duration">مدو: %s</string>
+    <string formatted="false" name="sound_details">مدو: %s، سائيز: %s</string>
+    <!--  -->
+    <!-- Rename Dialog Titles -->
+    <string formatted="false" name="rename_project">پروجيڪٽ جو نالو بدلايو</string>
+    <string formatted="false" name="rename_scene_dialog">منظر جو نالو بدلايو</string>
+    <string formatted="false" name="rename_sprite_dialog">ڪردار يا شيءِ جو نالو بدلايو</string>
+    <string formatted="false" name="rename_look_dialog">روپ جو نالو بدلايو</string>
+    <string formatted="false" name="rename_sound_dialog">آواز جو نالو بدلايو</string>
+    <string formatted="false" name="rename_nfctag_dialog">NFC ٽيگ جو نالو بدلايو</string>
+    <string formatted="false" name="rename_data_dialog">نالو بدلايو</string>
+    <!-- New Script Group Dialog -->
+    <string formatted="false" name="new_group">نئون گروپ</string>
+    <string formatted="false" name="default_group_name">گروپ</string>
+    <!-- New Scene Menu -->
+    <string formatted="false" name="new_scene">نئون منظر</string>
+    <!-- Action Toasts -->
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_empty">ٿيلهو خالي آهي. ڪڍڻ لاءِ ڪجهه به ناهي.</string>
+    <plurals name="packed_scenes">
+        <item quantity="one">%d منظر ٿيلهي ۾ وڌو ويو.</item>
+        <item quantity="other">%d منظر ٿيلهي ۾ وڌا ويا.</item>
+    </plurals>
+    <plurals name="packed_sprites">
+        <item quantity="one">%d ڪردار يا شيءِ ٿيلهي ۾ وڌي وئي.</item>
+        <item quantity="other">%d ڪردار يا شيون ٿيلهي ۾ وڌيون ويون.</item>
+    </plurals>
+    <plurals name="packed_looks">
+        <item quantity="one">%d روپ ٿيلهي ۾ وڌو ويو.</item>
+        <item quantity="other">%d روپ ٿيلهي ۾ وڌا ويا.</item>
+    </plurals>
+    <plurals name="packed_sounds">
+        <item quantity="one">%d آواز ٿيلهي ۾ وڌو ويو.</item>
+        <item quantity="other">%d آواز ٿيلهي ۾ وڌا ويا.</item>
+    </plurals>
+    <string formatted="false" name="packed_script_group">هڪ اسڪرپٽ گروپ ٿيلهي ۾ وڌو ويو.</string>
+    <!-- Unpack -->
+    <plurals name="unpacked_scenes">
+        <item quantity="one">%d منظر ٿيلهي مان ڪڍيو ويو.</item>
+        <item quantity="other">%d منظر ٿيلهي مان ڪڍيا ويا.</item>
+    </plurals>
+    <plurals name="unpacked_sprites">
+        <item quantity="one">%d ڪردار يا شيءِ ٿيلهي مان ڪڍي وئي.</item>
+        <item quantity="other">%d ڪردار يا شيون ٿيلهي مان ڪڍيون ويون.</item>
+    </plurals>
+    <plurals name="unpacked_looks">
+        <item quantity="one">%d روپ ٿيلهي مان ڪڍيو ويو.</item>
+        <item quantity="other">%d روپ ٿيلهي مان ڪڍيا ويا.</item>
+    </plurals>
+    <plurals name="unpacked_sounds">
+        <item quantity="one">%d آواز ٿيلهي مان ڪڍيو ويو.</item>
+        <item quantity="other">%d آواز ٿيلهي مان ڪڍيا ويا.</item>
+    </plurals>
+    <plurals name="unpacked_scripts">
+        <item quantity="one">%d اسڪرپٽ ٿيلهي مان ڪڍيو ويو.</item>
+        <item quantity="other">%d اسڪرپٽ ٿيلهي مان ڪڍيا ويا.</item>
+    </plurals>
+    <!-- Copy -->
+    <plurals name="copied_scenes">
+        <item quantity="one">%d منظر ڪاپي ڪيو ويو.</item>
+        <item quantity="other">%d منظر ڪاپي ڪيا ويا.</item>
+    </plurals>
+    <plurals name="copied_sprites">
+        <item quantity="one">%d ڪردار يا شيءِ ڪاپي ڪئي وئي.</item>
+        <item quantity="other">%d ڪردار يا شيون ڪاپي ڪيون ويون.</item>
+    </plurals>
+    <plurals name="copied_looks">
+        <item quantity="one">%d روپ ڪاپي ڪيو ويو.</item>
+        <item quantity="other">%d روپ ڪاپي ڪيا ويا.</item>
+    </plurals>
+    <plurals name="copied_sounds">
+        <item quantity="one">%d آواز ڪاپي ڪيو ويو.</item>
+        <item quantity="other">%d آواز ڪاپي ڪيا ويا.</item>
+    </plurals>
+    <plurals name="copied_nfc_tags">
+        <item quantity="one">%d NFC ٽيگ ڪاپي ڪيو ويو.</item>
+        <item quantity="other">%d NFC ٽيگ ڪاپي ڪيا ويا.</item>
+    </plurals>
+    <!-- Delete -->
+    <plurals name="deleted_projects">
+        <item quantity="one">%d پروجيڪٽ ڊاهيو ويو.</item>
+        <item quantity="other">%d پروجيڪٽ ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="one">%d منظر ڊاهيو ويو.</item>
+        <item quantity="other">%d منظر ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_sprites">
+        <item quantity="one">%d ڪردار يا شيءِ ڊاهي وئي.</item>
+        <item quantity="other">%d ڪردار يا شيون ڊاهيون ويون.</item>
+    </plurals>
+    <plurals name="deleted_looks">
+        <item quantity="one">%d روپ ڊاهيو ويو.</item>
+        <item quantity="other">%d روپ ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_sounds">
+        <item quantity="one">%d آواز ڊاهيو ويو.</item>
+        <item quantity="other">%d آواز ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_nfc_tags">
+        <item quantity="one">%d NFC ٽيگ ڊاهيو ويو.</item>
+        <item quantity="other">%d NFC ٽيگ ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_scripts">
+        <item quantity="one">%d اسڪرپٽ ڊاهيو ويو.</item>
+        <item quantity="other">%d اسڪرپٽ ڊاهيا ويا.</item>
+    </plurals>
+    <plurals name="deleted_Items">
+        <item quantity="one">%d آئٽم ڊاهيو ويو.</item>
+        <item quantity="other">%d آئٽم ڊاهيا ويا.</item>
+    </plurals>
+    <!-- Imported -->
+    <plurals name="imported_projects">
+        <item quantity="one">%d پروجيڪٽ درآمد ڪيو ويو.</item>
+        <item quantity="other">%d پروجيڪٽ درآمد ڪيا ويا.</item>
+    </plurals>
+    <!-- Renamed -->
+    <string formatted="false" name="renamed_project">پروجيڪٽ جو نالو بدلايو ويو</string>
+    <!--  -->
+    <!-- ProjectListActivity and ProjectListFragment -->
+    <string formatted="false" name="project_list_title">پروجيڪٽ</string>
+    <string formatted="false" name="last_used">آخري رسائي:</string>
+    <string formatted="false" name="size">سائيز:</string>
+    <string formatted="false" name="description">وضاحت:</string>
+    <string formatted="false" name="set_description">وضاحت لکو</string>
+    <string formatted="false" name="notes_and_credits_title">نوٽس ۽ ڪريڊٽس:</string>
+    <string formatted="false" name="set_notes_and_credits">نوٽس ۽ ڪريڊٽس لکو</string>
+    <string formatted="false" name="details_date_today">اڄ</string>
+    <string formatted="false" name="import_project">پروجيڪٽ درآمد ڪريو</string>
+    <string formatted="false" name="export_project">پروجيڪٽ برآمد ڪريو</string>
+    <string formatted="false" name="error_import_project">پروجيڪٽ درآمد ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="no_projects_selected">درآمد لاءِ ڪو به پروجيڪٽ نه چونڊيو ويو</string>
+    <string formatted="false" name="only_select_catrobat_files">رڳو پروجيڪٽ فائلون چونڊيو</string>
+    <string formatted="false" name="error_no_files_found">ڪا به پروجيڪٽ فائل نه ملي.</string>
+    <string formatted="false" name="import_sprite_from_project_launcher">ڊوائيس تي موجود پروجيڪٽ مان شيءِ درآمد ڪريو</string>
+    <!-- ProjectOptionsFragment -->
+    <string formatted="false" name="project_options_description">وضاحت</string>
+    <string formatted="false" name="project_options_notes_and_credits">نوٽس ۽ ڪريڊٽس</string>
+    <string formatted="false" name="project_options_tags">ٽيگ</string>
+    <string formatted="false" name="project_options_aspect_ratio">اصل ڊيگهه-ويڪر جو تناسب برقرار رکو</string>
+    <string formatted="false" name="project_options_more_details">پروجيڪٽ جون خاصيتون</string>
+    <string formatted="false" name="project_options_delete_project">پروجيڪٽ ڊاهيو</string>
+    <!-- ScriptListFragment -->
+    <string formatted="false" name="fragment_script_text_description">اسڪرپٽ شامل ڪرڻ لاءِ \"+\" تي ٽيپ ڪريو</string>
+    <!--  -->
+    <!-- SpriteListFragment -->
+    <string formatted="false" name="fragment_sprite_text_description">ڪردار يا شيون شامل ڪرڻ لاءِ \"+\" تي ٽيپ ڪريو</string>
+    <string formatted="false" name="default_sprite_name">منهنجو ڪردار يا شيءِ</string>
+    <!--  -->
+    <!-- LookListFragment -->
+    <string formatted="false" name="fragment_look_text_description">روپ شامل ڪرڻ لاءِ \"+\" تي ٽيپ ڪريو</string>
+    <string formatted="false" name="select_look_from_gallery">تصوير چونڊيو</string>
+    <string formatted="false" name="select_look_from_camera">فوٽو چونڊيو</string>
+    <!--  -->
+    <!-- SoundListFragment -->
+    <string formatted="false" name="fragment_sound_text_description">آواز شامل ڪرڻ لاءِ \"+\" تي ٽيپ ڪريو</string>
+    <string formatted="false" name="sound_select_source">آواز چونڊيو</string>
+    <!--  -->
+    <!-- NfcTagListFragment -->
+    <string formatted="false" name="fragment_nfctag_text_description">NFC ٽيگ شامل ڪرڻ لاءِ انهن کي اسڪين ڪريو</string>
+    <string formatted="false" name="ndef_record_label">هن رڪارڊ قسم طور</string>
+    <string formatted="false" name="brick_set_nfc_tag">لکڻ لاءِ ايندڙ NFC ٽيگ جو انتظار ڪريو</string>
+    <string formatted="false" name="brick_set_nfc_tag_default_value">www.catrobat.org</string>
+    <string formatted="false" name="default_tag_name">NFC ٽيگ</string>
+    <string formatted="false" name="tnf_empty">خالي</string>
+    <string formatted="false" name="tnf_external_type">ٻاهريون قسم</string>
+    <string formatted="false" name="tnf_mime_media">متن</string>
+    <string formatted="false" name="tnf_well_known_http">HTTP</string>
+    <string formatted="false" name="tnf_well_known_https">HTTPS</string>
+    <string formatted="false" name="tnf_well_known_tel">فون نمبر</string>
+    <string formatted="false" name="tnf_well_known_sms">SMS</string>
+    <string formatted="false" name="tnf_well_known_mailto">اي ميل</string>
+    <!--  -->
+    <!-- DataListFragment -->
+    <string formatted="false" name="multiplayer_vars_headline">ڳنڍيل ڊوائيسن لاءِ متغير</string>
+    <string formatted="false" name="global_vars_headline">سڀني ڪردارن ۽ شين لاءِ متغير</string>
+    <string formatted="false" name="local_vars_headline">رڳو هن ڪردار يا شيءِ لاءِ متغير</string>
+    <string formatted="false" name="global_lists_headline">سڀني ڪردارن ۽ شين لاءِ فهرستون</string>
+    <string formatted="false" name="local_lists_headline">رڳو هن ڪردار يا شيءِ لاءِ فهرستون</string>
+    <string formatted="false" name="fragment_data_text_description">متغير يا فهرستون شامل ڪرڻ لاءِ\n\"+\" تي ٽيپ ڪريو</string>
+    <plurals name="user_defined_brick_input_headline">
+        <item quantity="one">هن بلاڪ جو ان پٽ</item>
+        <item quantity="other">هن بلاڪ جا ان پٽ</item>
+    </plurals>
+    <!-- NewDataDialog -->
+    <string formatted="false" name="new_data_for_all_sprites">سڀني منظرن جي سڀني ڪردارن، شين ۽ ڪلونن لاءِ</string>
+    <string formatted="false" name="new_data_for_this_sprite_only">رڳو هن ڪردار، شيءِ يا ان جي ڪنهن ڪلون لاءِ</string>
+    <string formatted="false" name="new_data_for_connected_devices">ڳنڍيل ملٽي پليئر ڊوائيسن تي پروجيڪٽن جي سڀني منظرن جي سڀني ڪردارن، شين ۽ ڪلونن لاءِ</string>
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_title">اوهان جو ٿيلهو</string>
+    <string formatted="false" name="actor_object_title">ڪردار ۽ شيون</string>
+    <string formatted="false" name="pack">ٿيلهي ۾ وجهو</string>
+    <string formatted="false" name="unpack">ٿيلهي مان ڪڍو</string>
+    <!--  -->
+    <!-- NewProjectDialog -->
+    <string name="new_project_title">پروجيڪٽ ٺاهيو</string>
+    <string formatted="false" name="new_project_dialog_example_project">مثالي پروجيڪٽ</string>
+    <string name="new_project_dialog_portrait">عمودي</string>
+    <string name="new_project_dialog_landscape">افقي</string>
+    <string name="new_project_dialog_cast">ڪاسٽ</string>
+    <!--  -->
+    <!-- NewMergedProjectDialog -->
+    <string formatted="false" name="new_merge_project_dialog_title">گڏيل پروجيڪٽ</string>
+    <string formatted="false" name="merging_project_text">اهي ٻئي پروجيڪٽ اڃا گڏ نٿا ڪري سگهجن</string>
+    <!--  -->
+    <!-- NewSpriteDialog -->
+    <string formatted="false" name="new_sprite_dialog_title">نئون ڪردار يا شيءِ</string>
+    <!--  -->
+    <!-- NewLookDialog -->
+    <string formatted="false" name="new_look_dialog_title">روپ شامل ڪريو</string>
+    <string formatted="false" name="add_look_from_camera">ڪئميرا</string>
+    <string formatted="false" name="add_look_object_library">لائبريري</string>
+    <string formatted="false" name="add_look_draw_new_image">تصوير ٺاهيو</string>
+    <string formatted="false" name="add_look_choose_image">گيلري</string>
+    <string formatted="false" name="add_look_media_library">روپ</string>
+    <string formatted="false" name="add_look_from_local_project">ڊوائيس جا پروجيڪٽ</string>
+    <string name="add_look_empty_object">خالي شيءِ</string>
+    <string name="add_look_actors_and_object">ڊوائيس جا ڪردار ۽ شيون</string>
+    <!--  -->
+    <!-- NewSoundDialog -->
+    <string formatted="false" name="new_sound_dialog_title">آواز شامل ڪريو</string>
+    <string formatted="false" name="add_sound_from_recorder">آواز رڪارڊ ڪريو</string>
+    <string formatted="false" name="add_sound_choose_file">فائل چونڊيو</string>
+    <string formatted="false" name="add_sound_music">موسيقي ڪمپوزر</string>
+    <string formatted="false" name="add_sound_choose_sound">آواز</string>
+    <!-- NotePickerDialog -->
+    <string formatted="false" name="note_picker_title">سُر چونڊيو</string>
+    <!--  -->
+    <!-- Rating Dialog -->
+    <string formatted="false" name="rating_dialog_title">ايپ کي ريٽ ڪريو</string>
+    <string formatted="false" name="rating_google_play_dialog_text">جيڪڏهن اوهان کي هي ايپ پسند آهي ته مهرباني ڪري ايپ اسٽور تي اسان کي ريٽ ڪريو.</string>
+    <string formatted="false" name="rating_dialog_rate_now">هاڻي</string>
+    <string formatted="false" name="rating_dialog_rate_later">پوءِ</string>
+    <string formatted="false" name="rating_dialog_rate_never">ڪڏهن به نه</string>
+    <!--  -->
+    <!-- Terms of Use Dialog -->
+    <string formatted="false" name="dialog_terms_of_use_title">استعمال ۽ خدمت جا شرط</string>
+    <string formatted="false" name="dialog_terms_of_use_info">Catrobat پروجيڪٽ پاران ڏنل ايپس ۽ ٻين خدمتن کي استعمال ڪرڻ جي اجازت لاءِ اوهان کي اسان جي استعمال ۽ خدمت جي شرطن سان اتفاق ڪرڻو پوندو. اسان جون ايپس ۽ ٻيون خدمتون استعمال ڪندي اوهان کي انهن شرطن تي سختيءَ سان عمل ڪرڻو پوندو. انهن جي صحيح لفظن لاءِ مهرباني ڪري هيٺ ڏنل لنڪ ڏسو.\n</string>
+    <string formatted="false" name="dialog_terms_of_use_link_text">استعمال ۽ خدمت جا شرط</string>
+    <!--  -->
+    <!-- Privacy Policy -->
+    <string formatted="false" name="disclaimer_privacy_police_header_headline">ڀلي ڪري آيا!</string>
+    <string formatted="false" name="disclaimer_privacy_policy_header">هي ايپ استعمال ڪرڻ لاءِ مهرباني ڪري هي قبول ڪريو:</string>
+    <!-- -->
+    <!-- About Dialog -->
+    <string formatted="false" name="dialog_about_title">هن ايپ بابت</string>
+    <string formatted="false" name="dialog_about_license_info">هي ايپ بصري پروگرامنگ ٻولي Catrobat لاءِ ڪوڊنگ جو ماحول ۽ انٽرپريٽر مهيا ڪري ٿي.\n هن ايپ جو سورس ڪوڊ گهڻو ڪري GNU AGPL v3 لائسنس تحت آهي. لائسنس بابت وڌيڪ تفصيل لاءِ هيٺ ڏنل لنڪ ڏسو.\n</string>
+    <string formatted="false" name="dialog_about_license_link_text">سورس ڪوڊ جو لائسنس</string>
+    <string formatted="false" name="dialog_about_catrobat_link_text">Catrobat بابت</string>
+    <string formatted="false" name="dialog_about_catrobat_language_version">Catrobat ٻولي جو ورزن</string>
+    <string formatted="false" name="dialog_about_version">ورزن:</string>
+    <!--  -->
+    <!-- NetworkAlertDialog -->
+    <string formatted="false" name="error_no_network_title">ڪو نيٽ ورڪ ناهي</string>
+    <!-- UploadProjectDialog -->
+    <string formatted="false" name="upload_project_dialog_title">پروجيڪٽ اپلوڊ ڪريو</string>
+    <string formatted="false" name="upload_description">وضاحت:</string>
+    <string formatted="false" name="upload_notes_and_credits">نوٽس ۽ ڪريڊٽس:</string>
+    <string formatted="false" name="upload_notes_and_credits_explanation">اوهان هي پروجيڪٽ ڪيئن ٺاهيو؟ ڇا اوهان ٻين ماڻهن جا خيال، اسڪرپٽ يا آرٽ ورڪ استعمال ڪيا؟ هتي انهن جو شڪريو ادا ڪريو.</string>
+    <string formatted="false" name="upload_tag_dialog_title">مهرباني ڪري وڌ ۾ وڌ ٽي زمرا چونڊيو</string>
+    <string formatted="false" name="upload_tags_maximum_error">3 کان وڌيڪ ٽيگ چونڊڻ ممڪن ناهي.</string>
+    <!-- Save Project to External Storage -->
+    <string formatted="false" name="save_to_external_storage_button">پروجيڪٽ برآمد ڪريو</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_pending">پروجيڪٽ ٻاهرين اسٽوريج ۾ محفوظ ٿي رهيو آهي.</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_open">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_open">"پروجيڪٽ %1$s ۾ محفوظ ٿي ويو"</string>
+    <string formatted="false" name="save_project_to_external_storage_io_exception_message">پروجيڪٽ محفوظ نه ٿي سگهيو، ڪافي ميموري موجود ناهي!</string>
+    <!--  -->
+    <!-- SoundRecorderActivity -->
+    <string formatted="false" name="soundrecorder_name">آواز رڪارڊر</string>
+    <string formatted="false" name="soundrecorder_error">آواز رڪارڊ نه ٿي سگهيو</string>
+    <string formatted="false" name="soundrecorder_recorded_filename">رڪارڊنگ</string>
+    <string formatted="false" name="soundrecorder_text_view">رڪارڊنگ شروع ڪرڻ ۽ روڪڻ لاءِ مٿي ڏنل آئڪن تي ٽيپ ڪريو.</string>
+    <!--  -->
+    <!-- Brick context dialog -->
+    <string formatted="false" name="brick_context_dialog_move_brick">بلاڪ منتقل ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_move_script">اسڪرپٽ منتقل ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_move_definition">هي وصف منتقل ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_delete_brick">بلاڪ ڊاهيو</string>
+    <string formatted="false" name="brick_context_dialog_copy_brick">بلاڪ ڪاپي ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_copy_script">اسڪرپٽ ڪاپي ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_formula_edit_brick">فارمولا ۾ ترميم ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_delete_script">اسڪرپٽ ڊاهيو</string>
+    <string formatted="false" name="brick_context_dialog_delete_definition">هي وصف ڊاهيو</string>
+    <string formatted="false" name="brick_context_dialog_comment_in">بلاڪ فعال ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_comment_out">بلاڪ غير فعال ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_highlight_brick_parts">بلاڪ جا حصا نمايان ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_comment_in_script">اسڪرپٽ فعال ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_comment_out_script">اسڪرپٽ غير فعال ڪريو</string>
+    <string formatted="false" name="brick_context_dialog_help">مدد</string>
+    <string formatted="false" name="comment_in_out">غير فعال/فعال ڪريو</string>
+    <!--  -->
+    <!-- Play scene dialog -->
+    <string formatted="false" name="play_scene_dialog_title">منظر هلايو:</string>
+    <string formatted="false" name="play_scene_dialog_default">پهريون منظر (%1$s)</string>
+    <string formatted="false" name="play_scene_dialog_current">موجوده منظر (%1$s)</string>
+    <!--  -->
+    <!-- Sign In dialogs -->
+    <string formatted="false" name="sign_in_dialog_title">سائن ان ڪريو</string>
+    <string formatted="false" name="username">يوزرنيم</string>
+    <string formatted="false" name="password">پاسورڊ</string>
+    <string formatted="false" name="reset_password">پاسورڊ ري سيٽ ڪريو</string>
+    <string formatted="false" name="new_user_registered">نئون اڪائونٽ ٺهي ويو</string>
+    <string formatted="false" name="user_logged_in">ڪاميابيءَ سان لاگ ان ٿي ويو</string>
+    <string formatted="false" name="register_error">لاگ ان غلط آهي</string>
+    <string formatted="false" name="register_terms">رجسٽر ٿيڻ سان اوهان اسان جي هن دستاويز سان اتفاق ڪريو ٿا:</string>
+    <string formatted="false" name="register_code_terms_of_use_text">استعمال ۽ خدمت جا شرط</string>
+    <string formatted="false" name="login">لاگ ان</string>
+    <string formatted="false" name="register">رجسٽر ڪريو</string>
+    <string formatted="false" name="password_confirm">پاسورڊ جي تصديق ڪريو</string>
+    <string formatted="false" name="accountName">اي ميل</string>
+    <string formatted="false" name="signin_thanks">سائن اپ ڪرڻ جي مهرباني!</string>
+    <string formatted="false" name="signin_choose_username">مهرباني ڪري پنهنجو يوزرنيم چونڊيو:</string>
+    <string formatted="false" name="signin_choose_username_empty">مهرباني ڪري يوزرنيم داخل ڪريو.</string>
+    <string formatted="false" name="signin_choose_username_hint">يوزرنيم اوهان جو اصل نالو نه هجڻ گهرجي، ۽ نه ئي ڪا اي ميل ايڊريس.</string>
+    <string formatted="false" name="oauth_username_taken">هي نالو اڳ ۾ ئي ڪو ٻيو استعمال ڪري رهيو آهي. مهرباني ڪري ڪو ٻيو نالو چونڊيو!</string>
+    <string formatted="false" name="show_password">پاسورڊ ڏيکاريو</string>
+    <string formatted="false" name="sign_in_error">سائن ان دوران ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_google_plus_sign_in">Google سائن ان ۾ غلطي. اسٽيٽس: %s</string>
+    <string formatted="false" name="error_session_expired">سيشن ختم ٿي ويو، مهرباني ڪري لاگ ان ڪريو.</string>
+    <string formatted="false" name="error_register_empty_username">يوزرنيم خالي آهي</string>
+    <string formatted="false" name="error_register_username_as_email">اي ميل ايڊريس کي يوزرنيم طور استعمال نٿو ڪري سگهجي</string>
+    <string formatted="false" name="error_register_invalid_username">يوزرنيم ۾ رڳو اکر (a–z)، انگ (0–9)، ڊيش (-)، انڊر اسڪور (_) ۽ نقطا (.) هجڻ گهرجن.</string>
+    <string formatted="false" name="error_register_username_start_with">يوزرنيم ڊيش (-)، انڊر اسڪور (_) يا نقطي (.) سان شروع نه ٿيڻ گهرجي.</string>
+    <string formatted="false" name="error_register_invalid_email_format">اي ميل جو فارميٽ غلط آهي</string>
+    <string formatted="false" name="error_register_empty_password">پاسورڊ جو خانو خالي آهي</string>
+    <string formatted="false" name="error_register_password_at_least_6_characters">پاسورڊ گهٽ ۾ گهٽ 6 اکرن جو هجڻ گهرجي</string>
+    <string formatted="false" name="error_register_passwords_mismatch">پاسورڊ هڪجهڙا ناهن</string>
+    <string formatted="false" name="error_register_empty_confirm_password">پاسورڊ جي تصديق جو خانو خالي آهي</string>
+    <string formatted="false" name="error_register_username_already_exists">هي يوزرنيم اڳ ۾ ئي موجود آهي</string>
+    <string formatted="false" name="error_register_email_exists">هي اي ميل ايڊريس اڳ ۾ ئي موجود آهي</string>
+    <!--  -->
+    <!-- OverwriteRenameDialog Strings -->
+    <string formatted="false" name="overwrite_title">پروجيڪٽ موجود آهي.</string>
+    <string formatted="false" name="overwrite_text">هن نالي جو پروجيڪٽ اڳ ۾ ئي موجود آهي.</string>
+    <string formatted="false" name="overwrite_replace">پروجيڪٽ مٿان لکو</string>
+    <string formatted="false" name="overwrite_rename">نئون نالو چونڊيو</string>
+    <!--  -->
+    <!-- Music activity -->
+    <string formatted="false" name="pocket_music_default_project_name">بنا عنوان گيت</string>
+    <string formatted="false" name="pocket_music_default_track_name">ٽريڪ 1</string>
+    <!--  -->
+    <!-- Resource initialization fka PrestageActivity -->
+    <string formatted="false" name="prestage_text_to_speech_engine_not_installed">متن کان آواز وارو انجڻ انسٽال ٿيل ناهي!\nڇا اوهان ان کي انسٽال ڪرڻ چاهيو ٿا؟</string>
+    <string formatted="false" name="prestage_resource_not_available_title">حصو موجود ناهي</string>
+    <string formatted="false" name="prestage_resource_not_available_text">افسوس، هي پروجيڪٽ اوهان جي ڊوائيس تي ڪم نٿو ڪري. هيٺيان حصا موجود ناهن:\n\n</string>
+    <string formatted="false" name="prestage_no_vibration_available">\u2022 وائبريشن\n</string>
+    <string formatted="false" name="prestage_no_acceleration_sensor_available">\u2022 تيزي (ايڪسيليريشن) سينسر\n</string>
+    <string formatted="false" name="prestage_no_inclination_sensor_available">\u2022 جھڪاءُ سينسر\n</string>
+    <string formatted="false" name="prestage_no_compass_sensor_available">\u2022 قطب نما\n</string>
+    <string formatted="false" name="prestage_no_gps_sensor_available">\u2022 جاگرافيائي هنڌ\n</string>
+    <string formatted="false" name="prestage_text_to_speech_error">\u2022 متن کان آواز وارو انجڻ\n</string>
+    <string formatted="false" name="prestage_no_back_camera_available">\u2022 پويون ڪئميرا\n</string>
+    <string formatted="false" name="prestage_no_face_detection_available">\u2022 چهري جي سڃاڻپ\n</string>
+    <string formatted="false" name="prestage_no_face_name_detection_available">\u2022 چهري جي نالي جي سڃاڻپ\n</string>
+    <string formatted="false" name="prestage_no_object_detection_available">\u2022 شين جي سڃاڻپ\n</string>
+    <string formatted="false" name="prestage_no_pose_detection_available">\u2022 جسم جي پوز جي سڃاڻپ\n</string>
+    <string formatted="false" name="prestage_no_text_detection_available">\u2022 متن جي سڃاڻپ\n</string>
+    <string formatted="false" name="prestage_no_front_camera_available">\u2022 اڳيون ڪئميرا\n</string>
+    <string formatted="false" name="prestage_no_camera_available">\u2022 ڪئميرا\n</string>
+    <string formatted="false" name="prestage_no_flash_available">\u2022 فليش لائيٽ\n</string>
+    <string formatted="false" name="prestage_default_resource_not_available">\u2022 اڻڄاتل حصو\n</string>
+    <string formatted="false" name="no_nfc_available">NFC موجود ناهي</string>
+    <string formatted="false" name="nfc_not_activated">مهرباني ڪري NFC فعال ڪريو ۽ ايپ ڏانهن موٽڻ لاءِ \"واپس\" دٻايو.</string>
+    <string formatted="false" name="nfc_facedetection_support">NFC ۽ چهري جي سڃاڻپ هڪ ئي وقت استعمال ڪرڻ سان ڪارڪردگيءَ جا مسئلا ٿي سگهن ٿا.</string>
+    <!--  -->
+    <!-- Stage menu dialog -->
+    <string formatted="false" name="stage_dialog_back">واپس</string>
+    <string formatted="false" name="stage_dialog_resume">جاري رکو</string>
+    <string formatted="false" name="stage_dialog_restart">ٻيهر شروع ڪريو</string>
+    <string formatted="false" name="stage_dialog_axes_on">محور ڏيکاريو</string>
+    <string formatted="false" name="stage_dialog_axes_off">محور لڪايو</string>
+    <string formatted="false" name="stage_dialog_maximize">وڏو ڪريو/\nڇڪيو</string>
+    <string formatted="false" name="stage_dialog_screenshot">پيش منظر</string>
+    <string formatted="false" name="stage_dialog_embroidery">ڪڙهائي</string>
+    <!--  -->
+    <!-- Broadcast spinner -->
+    <string formatted="false" name="dialog_new_broadcast_message_title">نئون پيغام</string>
+    <string formatted="false" name="dialog_broadcast_message_name">پيغام:</string>
+    <string formatted="false" name="dialog_edit_broadcast_message_title">پيغام ۾ ترميم ڪريو</string>
+    <!--  -->
+    <!-- NFC spinner -->
+    <string formatted="false" name="brick_when_nfc_edit_list_of_nfc_tags">NFC ٽيگن جي فهرست ۾ ترميم ڪريو</string>
+    <string formatted="false" name="brick_when_nfc_default_all">سڀ</string>
+    <!-- -->
+    <!-- Brick categories -->
+    <string formatted="false" name="categories">زمرا</string>
+    <string formatted="false" name="category_embroidery">ڪڙهائي</string>
+    <string formatted="false" name="category_motion">حرڪت</string>
+    <string formatted="false" name="category_looks">روپ</string>
+    <string formatted="false" name="category_pen">قلم</string>
+    <string formatted="false" name="category_plot">پلاٽ</string>
+    <string formatted="false" name="category_laser">ليزر ڪٽر</string>
+    <string formatted="false" name="category_sound">آواز</string>
+    <string formatted="false" name="category_control">ڪنٽرول</string>
+    <string formatted="false" name="category_event">واقعا</string>
+    <string formatted="false" name="category_user_bricks">اوهان جا بلاڪ</string>
+    <string formatted="false" name="category_data">ڊيٽا</string>
+    <string formatted="false" name="category_device">ڊوائيس</string>
+    <string formatted="false" name="category_lego_nxt">Lego NXT</string>
+    <string formatted="false" name="category_lego_ev3">Lego EV3</string>
+    <string formatted="false" name="category_drone">AR.Drone 2.0</string>
+    <string formatted="false" name="category_jumping_sumo">Jumping Sumo</string>
+    <string formatted="false" name="category_phiro">Phiro</string>
+    <string formatted="false" name="category_arduino">Arduino</string>
+    <string formatted="false" name="category_cast">Chromecast</string>
+    <string formatted="false" name="category_raspi">Raspberry Pi</string>
+    <string formatted="false" name="category_assertions">ٽيسٽنگ</string>
+    <string formatted="false" name="category_search_bricks">بلاڪ ڳوليو</string>
+    <!--  -->
+    <!-- User Defined Bricks -->
+    <string formatted="false" name="brick_user_defined_add_label">ليبل شامل ڪريو</string>
+    <string formatted="false" name="brick_user_defined_add_input">ان پٽ شامل ڪريو</string>
+    <string formatted="false" name="brick_user_defined_add_input_description">هن بلاڪ لاءِ ان پٽ شامل ڪريو:</string>
+    <string formatted="false" name="brick_user_defined_add_label_description">هن بلاڪ لاءِ ليبل شامل ڪريو:</string>
+    <string formatted="false" name="brick_user_defined_default_input_name">ان پٽ جو نالو</string>
+    <string formatted="false" name="brick_user_defined_default_label">ليبل جو متن</string>
+    <string formatted="false" name="brick_user_defined_already_exists">انهن ليبلن وارو بلاڪ اڳ ۾ ئي موجود آهي. مهرباني ڪري وڌيڪ ليبل يا ان پٽ شامل ڪريو.</string>
+    <string formatted="false" name="brick_user_defined_script_define">وصف ڏيو:</string>
+    <string formatted="false" name="brick_user_defined_script_screen_refresh_as">اسڪرين ريفريش:</string>
+    <string formatted="false" name="brick_user_defined_with_screen_refreshing">سان</string>
+    <string formatted="false" name="brick_user_defined_without_screen_refreshing">کانسواءِ</string>
+    <string formatted="false" name="brick_user_defined_list_empty">پنهنجا نوان بلاڪ شامل ڪرڻ لاءِ \"+\" تي ٽيپ ڪريو.</string>
+    <string formatted="false" name="brick_report">رپورٽ ڪريو:</string>
+    <!--  -->
+    <!-- Motion bricks -->
+    <string formatted="false" name="brick_place_at">"هتي رکو:"</string>
+    <string formatted="false" name="brick_option_place_visually">اسڪرين تي ڏسي رکو</string>
+    <string formatted="false" name="x_label">"x:"</string>
+    <string formatted="false" name="y_label">"y:"</string>
+    <string formatted="false" name="brick_set_x">"x کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_y">"y کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_change_x_by">"x ۾ هيتري تبديلي ڪريو:"</string>
+    <string formatted="false" name="brick_change_y_by">"y ۾ هيتري تبديلي ڪريو:"</string>
+    <string formatted="false" name="brick_go_back">پوئتي وڃو:</string>
+    <string formatted="false" name="brick_set_rotation_style">"گهمڻ جو انداز سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_rotation_style_lr">رڳو کاٻي-ساڄي</string>
+    <string formatted="false" name="brick_set_rotation_style_normal">هر طرف</string>
+    <string formatted="false" name="brick_set_rotation_style_no">نه گهمو</string>
+    <plurals name="brick_go_back_layer_plural">
+        <item quantity="one">پرت</item>
+        <item quantity="other">پرتون</item>
+    </plurals>
+    <string formatted="false" name="brick_come_to_front">سڀ کان اڳيان اچو</string>
+    <string formatted="false" name="brick_if_on_edge_bounce">جيڪڏهن ڪناري تي هجو ته ٽپو ڏئي موٽو</string>
+    <string formatted="false" name="brick_move">هلو:</string>
+    <plurals name="brick_move_n_step_plural">
+        <item quantity="one">قدم</item>
+        <item quantity="other">قدم</item>
+    </plurals>
+    <string formatted="false" name="brick_turn_left">کاٻي پاسي مڙو:</string>
+    <string formatted="false" name="brick_turn_right">ساڄي پاسي مڙو:</string>
+    <string formatted="false" name="brick_point_in_direction">هن رخ ڏانهن منهن ڪريو:</string>
+    <string formatted="false" name="brick_point_to">هن ڏانهن منهن ڪريو:</string>
+    <string formatted="false" name="brick_glide">سرڪو:</string>
+    <string formatted="false" name="brick_glide_to_x">x تائين:</string>
+    <string formatted="false" name="brick_go_to">هتي وڃو:</string>
+    <string formatted="false" name="brick_go_to_touch_position">ٽچ جي جاءِ</string>
+    <string formatted="false" name="brick_go_to_random_position">بي ترتيب جاءِ</string>
+    <!--  -->
+    <!-- Physics -->
+    <string formatted="false" name="brick_set_physics_object_type">پنهنجي حرڪت جو قسم سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_set_physics_object_type_dynamic">ڪشش ثقل هيٺ هلو ۽ ٽپا کائو</string>
+    <string formatted="false" name="brick_set_physics_object_type_fixed">ڪشش ثقل هيٺ نه هلو، پر ٻيا ڪشش ثقل هيٺ اوهان سان ٽڪرائجي ٽپو کائين</string>
+    <string formatted="false" name="brick_set_physics_object_type_no">ڪشش ثقل هيٺ نه هلو ۽ نه ٽپا کائو (ڊفالٽ)</string>
+    <string formatted="false" name="brick_set_mass">"ماس کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_mass_unit">ڪلوگرام</string>
+    <string formatted="false" name="brick_set_gravity_to">"سڀني ڪردارن ۽ شين لاءِ ڪشش ثقل کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_gravity_unit">قدم/سيڪنڊ²</string>
+    <string formatted="false" name="brick_set_velocity_to">"رفتار کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_velocity_unit">قدم/سيڪنڊ</string>
+    <string formatted="false" name="brick_turn_speed_unit">درجا/سيڪنڊ</string>
+    <string formatted="false" name="brick_set_friction">"رڳڙ کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_set_bounce_factor">"ٽپي جي شرح کي هن تي سيٽ ڪريو:"</string>
+    <string formatted="false" name="brick_rotate_left">"کاٻي پاسي گهمو:"</string>
+    <string formatted="false" name="brick_rotate_right">"ساڄي پاسي گهمو:"</string>
+    <!-- Look bricks -->
+    <string formatted="false" name="brick_set_look">هن روپ ۾ بدلجو:</string>
+    <string formatted="false" name="brick_set_look_by_index">هن نمبر واري روپ ۾ بدلجو:</string>
+    <string formatted="false" name="brick_and_wait">۽ انتظار ڪريو</string>
+    <string formatted="false" name="brick_set_background">پس منظر کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_set_background_and_wait">پس منظر سيٽ ڪريو ۽ انتظار ڪريو:</string>
+    <string formatted="false" name="brick_set_background_by_index">پس منظر کي هن نمبر تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_when_background">جڏهن پس منظر هن ۾ بدلجي:</string>
+    <string formatted="false" name="brick_set_size_to">سائيز کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_change_size_by">سائيز ۾ هيتري تبديلي ڪريو:</string>
+    <string formatted="false" name="brick_hide">لڪي وڃو</string>
+    <string formatted="false" name="brick_show">ظاهر ٿيو</string>
+    <string formatted="false" name="brick_set_transparency">"شفافيت"</string>
+    <string formatted="false" name="brick_change_ghost_effect">"شفافيت"</string>
+    <string formatted="false" name="brick_set_brightness">"چمڪ"</string>
+    <string formatted="false" name="brick_change_brightness">"چمڪ"</string>
+    <string formatted="false" name="brick_set_color">"رنگ"</string>
+    <string formatted="false" name="brick_change_color">"رنگ"</string>
+    <string formatted="false" name="by_label">۾ هيتري تبديلي ڪريو:</string>
+    <string formatted="false" name="to_label">کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_clear_graphic_effect">گرافڪ اثر صاف ڪريو</string>
+    <string formatted="false" name="brick_next_look">ايندڙ روپ</string>
+    <string formatted="false" name="brick_next_background">ايندڙ پس منظر</string>
+    <string formatted="false" name="brick_previous_look">پويون روپ</string>
+    <string formatted="false" name="brick_previous_background">پويون پس منظر</string>
+    <string formatted="false" name="brick_edit_look">روپ ۾ ترميم ڪريو</string>
+    <string formatted="false" name="brick_edit_background">پس منظر ۾ ترميم ڪريو</string>
+    <string formatted="false" name="brick_delete_look">روپ ڊاهيو</string>
+    <string formatted="false" name="brick_delete_background">پس منظر ڊاهيو</string>
+    <string formatted="false" name="brick_flash">فليش لائيٽ:</string>
+    <string formatted="false" name="brick_face_name">چهري جا نمونا شامل ڪريو ۽ تربيت ڏيو</string>
+    <string formatted="false" name="brick_flash_on">چالو ڪريو</string>
+    <string formatted="false" name="brick_flash_off">بند ڪريو</string>
+    <string formatted="false" name="brick_vibration">هيترو وقت وائبريٽ ڪريو:</string>
+    <string formatted="false" name="brick_ask_label">پڇو:</string>
+    <string formatted="false" name="brick_ask_store">۽ لکيل جواب هن ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="brick_ask_default_question">اوهان جو نالو ڇا آهي؟</string>
+    <string formatted="false" name="brick_ask_dialog_hint">"پنهنجو جواب داخل ڪريو:"</string>
+    <string formatted="false" name="brick_ask_dialog_submit">جواب موڪليو</string>
+    <string formatted="false" name="brick_ask_speech_label">پڇو:</string>
+    <string formatted="false" name="brick_ask_speech_store">۽ ڳالهايل جواب هن ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="brick_ask_speech_default_question">اوهان جو نالو ڇا آهي؟</string>
+    <string formatted="false" name="brick_paint_new_look">نئون روپ ٺاهيو:</string>
+    <string formatted="false" name="brick_paint_new_background">نئون پس منظر ٺاهيو:</string>
+    <string formatted="false" name="brick_paint_new_look_name">"نئين روپ جو نالو"</string>
+    <string formatted="false" name="brick_copy_look">روپ ڪاپي ڪريو ۽ ان کي هي نالو ڏيو:</string>
+    <string formatted="false" name="brick_copy_look_name">ڪاپي ڪيل روپ جو نالو</string>
+    <string formatted="false" name="brick_copy_background">پس منظر ڪاپي ڪريو ۽ ان کي هي نالو ڏيو:</string>
+    <string formatted="false" name="brick_focus_point">فوڪس پوائنٽ بڻجو، هيتري:</string>
+    <string formatted="false" name="brick_horizontal_and">افقي ۽</string>
+    <string formatted="false" name="brick_vertical_flex">عمودي لچڪ سان</string>
+    <!--  -->
+    <!-- Pen bricks -->
+    <string formatted="false" name="brick_pen_down">قلم هيٺ ڪريو</string>
+    <string formatted="false" name="brick_pen_up">قلم مٿي ڪريو</string>
+    <string formatted="false" name="brick_pen_size">قلم جي سائيز کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_pen_color">قلم جو رنگ هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_clear_background">صاف ڪريو</string>
+    <string formatted="false" name="brick_stamp">ٺپو هڻو</string>
+    <!--  -->
+    <!-- Sound bricks -->
+    <string formatted="false" name="brick_play_sound">آواز شروع ڪريو:</string>
+    <string formatted="false" name="brick_play_sound_and_wait">آواز شروع ڪريو ۽ انتظار ڪريو:</string>
+    <string formatted="false" name="brick_stop_sound">آواز بند ڪريو:</string>
+    <string formatted="false" name="brick_stop_all_sounds">سڀ آواز بند ڪريو</string>
+    <string formatted="false" name="brick_set_volume_to">آواز جي سطح کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_change_volume_by">آواز جي سطح ۾ هيتري تبديلي ڪريو:</string>
+    <string formatted="false" name="brick_speak">ڳالهايو:</string>
+    <string formatted="false" name="brick_speak_default_value">هيلو!</string>
+    <string formatted="false" name="brick_speak_and_wait">۽ انتظار ڪريو</string>
+    <string formatted="false" name="brick_start_listening_to_voice">آواز ٻڌڻ شروع ڪريو ۽ ڳالهايل لفظ هن ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="speech_recognition_not_available">ڳالهائڻ جي سڃاڻپ موجود ناهي.</string>
+    <string formatted="false" name="speech_recognition_offline_mode_error_dialog_title">آف لائن ڊيٽا موجود ناهي</string>
+    <string formatted="false" name="speech_recognition_offline_mode_missing_data_error_dialog_msg">%s لاءِ آف لائن ڳالهائڻ جي سڃاڻپ موجود ناهي يا ان کي اپڊيٽ ڪرڻ جي ضرورت آهي. ڇا اوهان ان کي هاڻي ڊائونلوڊ يا اپڊيٽ ڪرڻ چاهيو ٿا؟</string>
+    <string formatted="false" name="brick_set_listening_language">ٻڌڻ جي ٻولي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="set_instrument_to">ساز کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="set_tempo_to">ٽيمپو کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="change_tempo_by">ٽيمپو ۾ هيتري تبديلي ڪريو:</string>
+    <string formatted="false" name="pause_for">هيتري دير ترسو:</string>
+    <string formatted="false" name="play_drum">ڊرم وڄايو:</string>
+    <string formatted="false" name="beats">بيٽ</string>
+    <string formatted="false" name="play_note">سُر وڄايو:</string>
+    <string formatted="false" name="for_string">هيتري دير:</string>
+    <string formatted="false" name="at_string">هن وقت کان:</string>
+    <string formatted="false" name="seconds_string">سيڪنڊ</string>
+    <!--  -->
+    <!-- Plot bricks -->
+    <string formatted="false" name="brick_save_plot">پلاٽ کي SVG فائل ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="brick_share_plot">پلاٽ کي SVG فائل طور شيئر ڪريو:</string>
+    <string formatted="false" name="brick_stop_plot">پلاٽ ڪرڻ بند ڪريو</string>
+    <string formatted="false" name="brick_start_plot">پلاٽ ڪرڻ شروع ڪريو</string>
+    <string formatted="false" name="brick_stop_cut">ڪٽڻ بند ڪريو</string>
+    <string formatted="false" name="brick_start_cut">ڪٽڻ شروع ڪريو</string>
+    <string formatted="false" name="brick_save_laser">ليزر ڪٽر جو ڊيٽا SVG فائل ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="brick_stop_engrave">اُڪرڻ بند ڪريو</string>
+    <string formatted="false" name="brick_start_engrave">اُڪرڻ شروع ڪريو</string>
+    <string formatted="false" name="brick_default_plot_file">plot.svg</string>
+    <string formatted="false" name="brick_share">شيئر ڪريو</string>
+    <string formatted="false" name="brick_share_laser">ليزر ڪٽر جو ڊيٽا SVG فائل طور شيئر ڪريو:</string>
+    <string formatted="false" name="brick_default_laser_file">laser.svg</string>
+    <!-- Embroidery bricks -->
+    <string formatted="false" name="brick_stitch">ٽانڪو هڻو</string>
+    <string formatted="false" name="brick_running_stitch">سڌو ٽانڪو شروع ڪريو، ڊيگهه:</string>
+    <string formatted="false" name="brick_zigzag_stitch">زگ زيگ ٽانڪو شروع ڪريو، ڊيگهه:</string>
+    <string formatted="false" name="brick_zigzag_stitch_width">۽ ويڪر:</string>
+    <string formatted="false" name="brick_triple_stitch">ٽيڻو ٽانڪو شروع ڪريو، ڊيگهه:</string>
+    <string formatted="false" name="brick_stop_stitch">موجوده ٽانڪو بند ڪريو</string>
+    <string formatted="false" name="brick_write_embroidery">ڪڙهائي جو ڊيٽا هن فائل ۾ لکو:</string>
+    <string formatted="false" name="brick_default_embroidery_file">embroidery.dst</string>
+    <string formatted="false" name="brick_sew_up">سلائي پڪي ڪريو</string>
+    <string formatted="false" name="brick_thread_color">ڌاڳي جو رنگ هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="embroider_arc_direction">قوس جي شڪل ۾ ٽانڪا هڻو، رخ:</string>
+    <string formatted="false" name="embroidery_through">اهڙي قوس ٺاهيو جيڪا هتان لنگهي:</string>
+    <!--  -->
+    <!-- Device bricks -->
+    <string formatted="false" name="brick_reset_timer">ٽائمر ري سيٽ ڪريو</string>
+    <string formatted="false" name="brick_open">کوليو:</string>
+    <string formatted="false" name="brick_in_browser">براؤزر ۾</string>
+    <string formatted="false" name="brick_when_gamepad_button_pressed">دٻايو وڃي</string>
+    <!-- Control bricks -->
+    <string formatted="false" name="brick_when_started">جڏهن منظر شروع ٿئي</string>
+    <string formatted="false" name="brick_when">جڏهن ٽيپ ڪيو وڃي</string>
+    <string formatted="false" name="brick_when_condition_when">جڏهن</string>
+    <string formatted="false" name="brick_when_becomes_true">سچ ٿئي</string>
+    <string formatted="false" name="brick_wait">انتظار ڪريو:</string>
+    <string formatted="false" name="brick_wait_until">انتظار ڪريو جيستائين</string>
+    <string formatted="false" name="brick_wait_until_second_part">سچ نه ٿئي</string>
+    <string formatted="false" name="brick_when_gamepad_button">جڏهن گيم پيڊ جو بٽڻ</string>
+    <string formatted="false" name="brick_when_gamepad_button_tapped">ٽيپ ڪيو وڃي</string>
+    <string formatted="false" name="brick_when_nfc">جڏهن هي NFC ٽيگ اسڪين ٿئي:</string>
+    <string formatted="false" name="brick_stop_script">روڪيو:</string>
+    <string formatted="false" name="brick_stop_this_script">هي اسڪرپٽ</string>
+    <string formatted="false" name="brick_stop_all_scripts">سڀ اسڪرپٽ</string>
+    <string formatted="false" name="brick_stop_other_scripts">هن ڪردار يا شيءِ جا ٻيا اسڪرپٽ</string>
+    <plurals name="second_plural">
+        <item quantity="one">"سيڪنڊ"</item>
+        <item quantity="other">"سيڪنڊ"</item>
+    </plurals>
+    <string formatted="false" name="brick_collision_receive">جڏهن اوهان هن سان ٽڪرائجي ٽپو کائو:</string>
+    <string formatted="false" name="collision_with_anything">ڪو به ڪنارو، ڪردار يا شيءِ</string>
+    <string formatted="false" name="brick_broadcast_receive">جڏهن اوهان کي هي پيغام ملي:</string>
+    <string formatted="false" name="brick_broadcast">سڀني کي هي پيغام موڪليو:</string>
+    <string formatted="false" name="brick_broadcast_wait">سڀني کي هي پيغام موڪليو ۽ انتظار ڪريو:</string>
+    <string formatted="false" name="brick_scene_transition">هي منظر جاري رکو:</string>
+    <string formatted="false" name="brick_scene_start">هي منظر شروع ڪريو:</string>
+    <string formatted="false" name="brick_note">نوٽ</string>
+    <string formatted="false" name="brick_think_bubble">سوچيو:</string>
+    <string formatted="false" name="brick_say_bubble">چئو:</string>
+    <string formatted="false" name="brick_think_say_for_text">هيتري دير:</string>
+    <string formatted="false" name="brick_forever">هميشه ورجايو</string>
+    <string formatted="false" name="brick_loop_for_values_from">هر قدر لاءِ، کان:</string>
+    <string formatted="false" name="brick_loop_for_each_value_from">هن فهرست جي هر قدر لاءِ:</string>
+    <string formatted="false" name="brick_loop_in">هن ۾:</string>
+    <string formatted="false" name="brick_loop_to">تائين:</string>
+    <string formatted="false" name="brick_repeat">ورجايو:</string>
+    <string formatted="false" name="brick_repeat_until">ورجايو جيستائين</string>
+    <string formatted="false" name="brick_when_touched">جڏهن اسٽيج تي ٽيپ ڪيو وڃي</string>
+    <string formatted="false" name="brick_clone">هن جو ڪلون ٺاهيو:</string>
+    <string formatted="false" name="brick_clone_this">پاڻ</string>
+    <string formatted="false" name="brick_when_cloned">جڏهن اوهان ڪلون طور شروع ٿيو</string>
+    <string formatted="false" name="brick_delete_this_clone">هي ڪلون ڊاهيو</string>
+    <string formatted="false" name="brick_assert_that">جانچيو:</string>
+    <string formatted="false" name="brick_is_equal_to">توقع ڪيل قدر جي برابر آهي:</string>
+    <string formatted="false" name="brick_wait_till_idle">انتظار ڪريو جيستائين ٻيا سڀ اسڪرپٽ رڪجي نه وڃن</string>
+    <string formatted="false" name="brick_tap_at">"هڪ ڀيرو ٽيپ ڪريو:"</string>
+    <string formatted="false" name="brick_touch_at">"ٽچ ڪريو:"</string>
+    <string formatted="false" name="brick_tap_for">"هيتري دير:"</string>
+    <string formatted="false" name="brick_touch_slide">"ٽچ ڪري سلائيڊ ڪريو"</string>
+    <string formatted="false" name="brick_touch_from_x">"کان x:"</string>
+    <string formatted="false" name="brick_finish_stage">اسٽيج ختم ڪريو</string>
+    <string formatted="false" name="brick_finish_tests">ٽيسٽ ختم ڪريو</string>
+    <string formatted="false" name="brick_when_stage_exited">جڏهن اسٽيج مان ٻاهر نڪتو وڃي</string>
+    <string formatted="false" name="brick_assert_lists">فهرستون جانچيو</string>
+    <string formatted="false" name="brick_assert_actual">اصل:</string>
+    <string formatted="false" name="brick_assert_expected">توقع ڪيل:</string>
+    <string formatted="false" name="brick_parameterized_assert">جانچيو:</string>
+    <string formatted="false" name="brick_parameterized_equals">هن جي توقع ڪيل آئٽم جي برابر آهي:</string>
+    <string formatted="false" name="brick_simulate_gamepad_button">گيم پيڊ جو بٽڻ سميوليٽ ڪريو</string>
+    <string formatted="false" name="brick_simulate_gamepad_stick">گيم پيڊ جي لٺ سميوليٽ ڪريو</string>
+    <string formatted="false" name="gamepad_stick_left">کاٻي</string>
+    <string formatted="false" name="gamepad_stick_right">ساڄي</string>
+    <string formatted="false" name="gamepad_button_state_pressed">دٻايل</string>
+    <string formatted="false" name="gamepad_button_state_released">ڇڏيل</string>
+    <string formatted="false" name="gamepad_button_up">مٿي</string>
+    <string formatted="false" name="gamepad_button_down">هيٺ</string>
+    <string formatted="false" name="gamepad_button_left">کاٻي</string>
+    <string formatted="false" name="gamepad_button_right">ساڄي</string>
+    <string formatted="false" name="gamepad_button_start">اسٽارٽ</string>
+    <string formatted="false" name="gamepad_button_select">سليڪٽ</string>
+    <string formatted="false" name="gamepad_button_any">ڪوبه</string>
+    <plurals name="brick_parameterized_foreach_plural">
+        <item quantity="one">هن جي هر آئٽم لاءِ:</item>
+        <item quantity="other">هن جي آئٽمن جي هر مجموعي لاءِ:</item>
+    </plurals>
+    <plurals name="brick_parameterized_stored_plural">
+        <item quantity="one">ساڳئي نالي واري متغير ۾ محفوظ</item>
+        <item quantity="other">ساڳين نالن وارن متغيرن ۾ محفوظ</item>
+    </plurals>
+    <plurals name="list_selection_plural">
+        <item quantity="one">%d فهرست چونڊي وئي</item>
+        <item quantity="other">%d فهرستون چونڊيون ويون</item>
+    </plurals>
+    <plurals name="time_plural">
+        <item quantity="one">ڀيرو</item>
+        <item quantity="other">ڀيرا</item>
+    </plurals>
+    <string formatted="false" name="brick_loop_end">لوپ جي پڄاڻي</string>
+    <string formatted="false" name="brick_if_begin">جيڪڏهن</string>
+    <string formatted="false" name="brick_if_begin_second_part">سچ هجي ته</string>
+    <string formatted="false" name="brick_if_else">ٻي صورت ۾</string>
+    <string formatted="false" name="brick_if_end">جيڪڏهن جي پڄاڻي</string>
+    <string formatted="false" name="brick_set_variable">متغير</string>
+    <string formatted="false" name="brick_change_variable">متغير</string>
+    <string formatted="false" name="brick_write_variable_on_device">متغير ڊوائيس تي لکو:</string>
+    <string formatted="false" name="brick_read_variable_from_device">متغير ڊوائيس مان پڙهو:</string>
+    <string formatted="false" name="brick_write_variable_to_file_top">متغير</string>
+    <string formatted="false" name="brick_write_variable_to_file_bottom">کي هن فائل ۾ لکو:</string>
+    <string formatted="false" name="brick_write_variable_to_file_default_value">variable.txt</string>
+    <string formatted="false" name="brick_write_variable_to_file_success">"ڊيٽا ڪاميابيءَ سان %1$s ۾ لکيو ويو"</string>
+    <string formatted="false" name="brick_read_variable_from_file_top">متغير</string>
+    <string formatted="false" name="brick_read_variable_from_file_center">کي هن فائل مان پڙهو:</string>
+    <string formatted="false" name="brick_read_variable_from_file_bottom">۽</string>
+    <string formatted="false" name="brick_read_variable_from_file_keep">فائل رکو</string>
+    <string formatted="false" name="brick_read_variable_from_file_delete">فائل ڊاهيو</string>
+    <string formatted="false" name="brick_write_list_on_device">فهرست ڊوائيس تي لکو:</string>
+    <string formatted="false" name="brick_read_list_from_device">فهرست ڊوائيس مان پڙهو:</string>
+    <string formatted="false" name="brick_note_default_value">هتي تبصرو لکو…</string>
+    <string formatted="false" name="brick_think_bubble_default_value">همممم!</string>
+    <string formatted="false" name="brick_say_bubble_default_value">هيلو!</string>
+    <string formatted="false" name="brick_broadcast_default_value">"نئون پيغام"</string>
+    <string formatted="false" name="brick_add_item_to_userlist_add">شامل ڪريو:</string>
+    <string formatted="false" name="brick_add_item_to_userlist">هن فهرست ۾:</string>
+    <string formatted="false" name="brick_clear_userlist">فهرست جا سڀ آئٽم ڊاهيو:</string>
+    <string formatted="false" name="brick_delete_item_from_userlist_delete">فهرست مان آئٽم ڊاهيو:</string>
+    <string formatted="false" name="brick_delete_item_from_userlist">هن جاءِ تي:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_insert_into">داخل ڪريو:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_into_list">هن فهرست ۾:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_at_position">هن جاءِ تي:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_replace_in_list">فهرست ۾ آئٽم بدلايو:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_item_at_index">هن جاءِ تي:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_with_value">هن سان:</string>
+    <string formatted="false" name="brick_web_request">هن پتي تي ويب درخواست موڪليو:</string>
+    <string formatted="false" name="brick_web_request_default_value">https://share.catrobat.org/brick-defaults/joke.txt</string>
+    <string formatted="false" name="brick_web_request_result">۽ جواب هن ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="web_request_warning_title">ويب تائين رسائي جي اجازت ڏيو؟</string>
+    <string formatted="false" name="web_request_warning_message">رسائي جي اجازت ڏيڻ کان اڳ ڏاڍو محتاط رهو، ڇاڪاڻ ته هي لنڪ اوهان جي ذاتي معلومات، جهڙوڪ اوهان جو صحيح جاگرافيائي هنڌ يا اوهان جو داخل ڪيل ڪو به متن، بدنيت ماڻهن يا عام ماڻهن تائين پهچائي سگهي ٿي. اهو انتهائي خطرناڪ ڇو ٿي سگهي ٿو، ان بابت وڌيڪ معلومات لاءِ اسان جي &lt;a href=%1s&gt;وڪي&lt;/a&gt; ڏسو.</string>
+    <string formatted="false" name="web_request_trust_domain_warning_title">ويب تائين رسائي جي هميشه اجازت ڏيو؟</string>
+    <string formatted="false" name="web_request_trust_domain_warning_message">هميشه اجازت ڏيڻ سان، هن ڊومين جي ويب پتن جي تصديق لاءِ اوهان کان ٻيهر نه پڇيو ويندو.</string>
+    <string formatted="false" name="trusted_domains_edit_hint">جيڪڏهن اوهان پوءِ هي اجازت واپس وٺڻ چاهيو ته هن ايپ جي سيٽنگن ۾ ڀروسي جوڳين ڊومينن جي فهرست مان هي داخلا هٽائي سگهو ٿا.</string>
+    <string formatted="false" name="brick_look_request">هتان تصوير حاصل ڪريو:</string>
+    <string formatted="false" name="brick_look_request_result">۽ ان کي موجوده روپ طور استعمال ڪريو</string>
+    <string formatted="false" name="brick_background_request_result">۽ ان کي موجوده پس منظر طور استعمال ڪريو</string>
+    <string formatted="false" name="look_request_http_error_message">"%1$s مان تصوير حاصل ڪرڻ تي HTTP غلطي %2$s ملي"</string>
+    <string formatted="false" name="look_request_type_error_message">"%1$s مان ڪنهن سڃاتل فارميٽ جي تصوير حاصل نه ٿي سگهي"</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_store">ڪالم</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_of">کي</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_csv">ڪاما سان جدا ڪيل قدرن مان:</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_into">ڪڍي هن فهرست ۾ محفوظ ڪريو:</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_data">ٻلي,پياري\nڪتورو,شرارتي\nآڪٽوپس,هوشيار</string>
+    <!--  -->
+    <!--Instruments-->
+    <string formatted="false" name="piano">پيانو</string>
+    <string formatted="false" name="electric_piano">اليڪٽرڪ پيانو</string>
+    <string formatted="false" name="cello">چيلو</string>
+    <string formatted="false" name="flute">بانسري</string>
+    <string formatted="false" name="vibraphone">وائبرافون</string>
+    <string formatted="false" name="organ">آرگن</string>
+    <string formatted="false" name="guitar">گٽار</string>
+    <string formatted="false" name="electric_guitar">اليڪٽرڪ گٽار</string>
+    <string formatted="false" name="bass">باس</string>
+    <string formatted="false" name="pizzicato">پيزيڪاٽو</string>
+    <string formatted="false" name="synth_pad">سنٿ پيڊ</string>
+    <string formatted="false" name="choir">ڪوئر</string>
+    <string formatted="false" name="synth_lead">سنٿ ليڊ</string>
+    <string formatted="false" name="wooden_flute">ڪاٺ جي بانسري</string>
+    <string formatted="false" name="trombone">ٽرومبون</string>
+    <string formatted="false" name="saxophone">سيڪسوفون</string>
+    <string formatted="false" name="bassoon">باسون</string>
+    <string formatted="false" name="clarinet">ڪليرينيٽ</string>
+    <string formatted="false" name="music_box">ميوزڪ باڪس</string>
+    <string formatted="false" name="steel_drum">اسٽيل ڊرم</string>
+    <string formatted="false" name="marimba">مارمبا</string>
+    <!--  -->
+    <!--Drums-->
+    <string formatted="false" name="snare_drum">اسنيئر ڊرم</string>
+    <string formatted="false" name="bass_drum">باس ڊرم</string>
+    <string formatted="false" name="side_stick">سائيڊ اسٽڪ</string>
+    <string formatted="false" name="crash_cymbal">ڪريش سمبل</string>
+    <string formatted="false" name="open_hi_hat">کليل هائي هيٽ</string>
+    <string formatted="false" name="closed_hi_hat">بند هائي هيٽ</string>
+    <string formatted="false" name="tambourine">دف</string>
+    <string formatted="false" name="hand_clap">تاڙي</string>
+    <string formatted="false" name="claves">ڪليوز</string>
+    <string formatted="false" name="wood_block">ووڊ بلاڪ</string>
+    <string formatted="false" name="cowbell">ڪائو بيل</string>
+    <string formatted="false" name="triangle">ٽرائي اينگل</string>
+    <string formatted="false" name="bongo">بونگو</string>
+    <string formatted="false" name="conga">ڪونگا</string>
+    <string formatted="false" name="cabasa">ڪاباسا</string>
+    <string formatted="false" name="guiro">گوئيرو</string>
+    <string formatted="false" name="vibraslap">وائبرا سليپ</string>
+    <string formatted="false" name="open_cuica">کليل ڪوئيڪا</string>
+    <!--  -->
+    <!-- Default Values -->
+    <string formatted="false" name="default_project_name">منهنجو پروجيڪٽ</string>
+    <string formatted="false" name="default_variable_name">متغير</string>
+    <string formatted="false" name="default_scene_name">منظر</string>
+    <string formatted="false" name="default_script_group_name">اسڪرپٽ گروپ</string>
+    <string formatted="false" name="default_broadcast_message_name">پيغام</string>
+    <string formatted="false" name="default_list_name">فهرست</string>
+    <string formatted="false" name="default_project_background_name">پس منظر</string>
+    <string formatted="false" name="default_project_cloud_name">ڪڪر</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_1">ڪڪر1</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_2">ڪڪر2</string>
+    <string formatted="false" name="default_project_sprites_animal_name">جانور</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_up">پر مٿي</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_down">پر هيٺ</string>
+    <string formatted="false" name="default_project_sprites_tweet_1">چوں چوں1</string>
+    <string formatted="false" name="default_project_sprites_tweet_2">چوں چوں2</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_needle_name">سُئي</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_outer_loop">ٻاهريون لوپ</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_inner_loop">اندريون لوپ</string>
+    <!-- Default ChromeCast Values -->
+    <string formatted="false" name="default_cast_project_background_name">پس منظر</string>
+    <string formatted="false" name="default_cast_project_cloud_name">ڪڪر</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name1">ڪڪر1</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name2">ڪڪر2</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name">پکي</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up">پکي پر مٿي</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down">پکي پر هيٺ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up_left">پکي پر مٿي کاٻي</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down_left">پکي پر هيٺ کاٻي</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_1">چوں چوں1</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_2">چوں چوں2</string>
+    <string formatted="false" name="default_cast_project_var_direction">رخ</string>
+    <string formatted="false" name="default_cast_project_name">منهنجو پهريون Chromecast پروجيڪٽ</string>
+    <!-- Default Drone Values -->
+    <string formatted="false" name="drone_brick_set_text">متن</string>
+    <string formatted="false" name="drone_brick_set_x">X:</string>
+    <!--  -->
+    <!-- Drone config spinner values  -->
+    <string formatted="false" name="drone_config_indoor_with_hull">اندر، حفاظتي خول سان</string>
+    <string formatted="false" name="drone_config_indoor_without_hull">اندر، حفاظتي خول کانسواءِ</string>
+    <string formatted="false" name="drone_config_outdoor_with_hull">ٻاهر، حفاظتي خول سان</string>
+    <string formatted="false" name="drone_config_outdoor_without_hull">ٻاهر، حفاظتي خول کانسواءِ</string>
+    <!-- Drone altitude limit values  -->
+    <string formatted="false" name="drone_set_altitude_max_3m">3 ميٽر</string>
+    <string formatted="false" name="drone_set_altitude_max_5m">5 ميٽر</string>
+    <string formatted="false" name="drone_set_altitude_max_10m">10 ميٽر</string>
+    <string formatted="false" name="drone_set_altitude_max_100m">100 ميٽر</string>
+    <!-- Drone max vertical speed limit values  -->
+    <string formatted="false" name="drone_set_vertical_min">200 ملي ميٽر/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_vertical_indoor">700 ملي ميٽر/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_vertical_outdoor">1000 ملي ميٽر/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_vertical_max">2000 ملي ميٽر/سيڪنڊ</string>
+    <!-- Drone max rotation speed limit values  -->
+    <string formatted="false" name="drone_set_rotation_min">40 درجا/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_rotation_indoor">100 درجا/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_rotation_outdoor">200 درجا/سيڪنڊ</string>
+    <string formatted="false" name="drone_set_rotation_max">350 درجا/سيڪنڊ</string>
+    <!-- Drone max tilt limit values  -->
+    <string formatted="false" name="drone_set_tilt_min">5 درجا</string>
+    <string formatted="false" name="drone_set_tilt_indoor">12 درجا</string>
+    <string formatted="false" name="drone_set_tilt_outdoor">20 درجا</string>
+    <string formatted="false" name="drone_set_tilt_max">30 درجا</string>
+    <!-- Notification Channel -->
+    <string formatted="false" name="channel_description">%1$s نوٽيفڪيشن چينل</string>
+    <!--  -->
+    <!-- Notifications -->
+    <string formatted="false" name="notification_screenshot_ok">پيش منظر جي تصوير محفوظ ٿي وئي</string>
+    <string formatted="false" name="notification_download_project_cancel">پروجيڪٽ جي ڊائونلوڊ رد ڪريو</string>
+    <string formatted="false" name="notification_reconvert_download_program_cancel">پروجيڪٽ جي ڊائونلوڊ/ٻيهر ڪنورزن رد ڪئي وئي</string>
+    <string formatted="false" name="notification_upload_title_pending">"اپلوڊ ٿي رهيو آهي"</string>
+    <string formatted="false" name="notification_upload_title_finished">"هي ڏسو:"</string>
+    <string formatted="false" name="notification_upload_pending">اپلوڊ جاري آهي</string>
+    <string formatted="false" name="notification_upload_finished">اپلوڊ ڪامياب ٿيو</string>
+    <string formatted="false" name="notification_upload_rejected">اپلوڊ ڪيل پروجيڪٽ رد ڪيو ويو</string>
+    <string formatted="false" name="notification_upload_retry">ٻيهر ڪوشش ڪريو</string>
+    <string formatted="false" name="notification_open_play_store">ايپ اسٽور کوليو</string>
+    <string formatted="false" name="notification_download_title_pending">"ڊائونلوڊ ٿي رهيو آهي"</string>
+    <string formatted="false" name="notification_download_pending">ڊائونلوڊ جاري آهي</string>
+    <string formatted="false" name="notification_download_finished">ڊائونلوڊ ڪامياب ٿيو</string>
+    <string formatted="false" name="notification_title_open">"کوليو"</string>
+    <string formatted="false" name="size_of_project">سائيز:</string>
+    <!--  -->
+    <!-- Runtime permission messages -->
+    <string formatted="false" name="runtime_permission_general">هن ايپ کي صحيح نموني ڪم ڪرڻ لاءِ گهربل اجازتن جي ضرورت آهي. مثال طور، ڪئميرا وارو بلاڪ ڊوائيس جي ڪئميرا تائين رسائي گهري ٿو، \"هنڌ\" وارو فارمولا عنصر ڊوائيس جي جاگرافيائي هنڌ واري سينسر تائين رسائي گهري ٿو، ۽ ڊوائيس جي ميموري مان پروجيڪٽ درآمد ۽ ان ۾ برآمد ڪرڻ لاءِ ايپ کي ان کي پڙهڻ ۽ ان ۾ لکڻ جي اجازت گهرجي. اوهان ڪنهن به وقت پنهنجي ڊوائيس جي سيٽنگن ۾ اجازتون بدلائي سگهو ٿا.</string>
+    <!-- Error messages -->
+    <string formatted="false" name="error_project_upload">پروجيڪٽ اپلوڊ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_project_download">پروجيڪٽ ڊائونلوڊ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_project_already_in_queue">"پروجيڪٽ %s اڳ ۾ ئي قطار ۾ آهي."</string>
+    <string formatted="false" name="error_could_not_decode_project_name_from_url">"اوهان جي ڊائونلوڊ شروع نه ٿي سگهي، لڳي ٿو ته اسان جي سرور ۾ ڪو مسئلو آهي."</string>
+    <string formatted="false" name="error_new_project">نئون پروجيڪٽ ٺاهيندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_rename_scene">منظر جو نالو بدلائيندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_load_project">پروجيڪٽ لوڊ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_screenshot_failed">پيش منظر جي تصوير محفوظ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_internet_connection">هڪ اڻڄاتل غلطي ٿي. پنهنجو انٽرنيٽ ڪنيڪشن چيڪ ڪريو.</string>
+    <string formatted="false" name="error_project_compatibility">هي پروجيڪٽ ايپ جي هن ورزن سان مطابقت نٿو رکي.</string>
+    <string formatted="false" name="error_outdated_version">ايپ جو هي ورزن پراڻو آهي. هاڻي اپڊيٽ ڪريو؟</string>
+    <string formatted="false" name="error_upload_project_with_default_name">اوهان \"%s\" نالي وارو پروجيڪٽ اپلوڊ نٿا ڪري سگهو. مهرباني ڪري پروجيڪٽ جو نالو بدلايو.</string>
+    <string formatted="false" name="error_upload_default_project">اوهان بنا تبديليءَ وارو مثالي پروجيڪٽ اپلوڊ نٿا ڪري سگهو. مهرباني ڪري ان ۾ ڪجهه بدلايو ۽ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="error_adding_brick">هي بلاڪ شامل ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_copying_brick">هي بلاڪ ڪاپي ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_embroidery_file_export">ڪڙهائي جي فائل شيئر ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_embroidery_file_write">ڪڙهائي جي فائل لکندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_embroidery_data_not_found">ڪڙهائي موجود ناهي.</string>
+    <string formatted="false" name="error_plot_file_write">SVG پلاٽ فائل لکندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_plot_data_not_found">پلاٽ موجود ناهي.</string>
+    <string formatted="false" name="error_unknown_error">ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_gps_not_available">جاگرافيائي هنڌ جو ڊيٽا موجود ناهي.</string>
+    <string formatted="false" name="error_set_description">نئين وضاحت محفوظ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_set_notes_and_credits">نوان نوٽس ۽ ڪريڊٽس محفوظ ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="error_no_whatsapp">WhatsApp انسٽال ٿيل ناهي</string>
+    <string formatted="false" name="error_unsupported_bricks_chromecast">هي اسڪرپٽ Chromecast پروجيڪٽ ۾ شامل نٿو ڪري سگهجي.</string>
+    <!--  -->
+    <!-- Bluetooth Connection Strings -->
+    <string formatted="false" name="notification_blueth_err">Bluetooth فعال نه ٿي سگهيو، مهرباني ڪري ان کي بند ڪري ٻيهر چالو ڪرڻ جي ڪوشش ڪريو.</string>
+    <string formatted="false" name="title_paired_devices">جوڙيل ڊوائيسون</string>
+    <string formatted="false" name="title_other_devices">موجود ڊوائيسون</string>
+    <string formatted="false" name="bluetooth_connection_title">Bluetooth ڪنيڪشن</string>
+    <string formatted="false" name="skip_bluetooth_connection">ڇڏيو</string>
+    <string formatted="false" name="connecting_please_wait">اوهان جي ڊوائيس سان ڳنڍجي رهيو آهي.\nمهرباني ڪري انتظار ڪريو…</string>
+    <string formatted="false" name="bt_connection_failed">ڊوائيس سان ڪنيڪشن ناڪام ٿيو!</string>
+    <string formatted="false" name="none_found">ڪا به اڻجوڙيل ڊوائيس نه ملي</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information_title">Bluetooth ڪنيڪشن ضروري آهي!</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information">هي راند ملٽي پليئر ۾ کيڏڻ لاءِ Bluetooth ڪنيڪشن ضروري آهي. ڪنيڪشن صحيح ڪم ڪري، ان لاءِ ٻنهي رانديگرن کي راند شروع ڪري هن ئي اسڪرين تي هجڻ گهرجي!</string>
+    <!--  -->
+    <!-- Arduino Bricks -->
+    <string formatted="false" name="brick_arduino_select_digital_value">Arduino جو ڊجيٽل پن</string>
+    <string formatted="false" name="brick_arduino_select_analog_value">Arduino جو PWM~ پن</string>
+    <string formatted="false" name="brick_arduino_set_pin_value_to">کي هن تي سيٽ ڪريو:</string>
+    <!--  -->
+    <!-- Raspi Bricks -->
+    <string formatted="false" name="brick_raspi_select_digital_value">Raspberry Pi جو پن</string>
+    <string formatted="false" name="brick_raspi_set_pin_value_to">کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_raspi_if_begin">جيڪڏهن Raspberry Pi جو پن</string>
+    <string formatted="false" name="brick_raspi_if_begin_second_part">سچ هجي ته</string>
+    <string formatted="false" name="brick_raspi_when_begin">جڏهن Raspberry Pi جو پن</string>
+    <string formatted="false" name="brick_raspi_when_equals">هن ۾ بدلجي:</string>
+    <string formatted="false" name="brick_raspi_pressed_text">هاءِ</string>
+    <string formatted="false" name="brick_raspi_released_text">لو</string>
+    <string formatted="false" name="brick_raspi_set_pwm">Raspberry Pi جو PWM پن</string>
+    <!--  -->
+    <!-- Raspi Settings -->
+    <string formatted="false" name="raspi_settings_title_name">Raspberry Pi جون سيٽنگون</string>
+    <string formatted="false" name="raspi_settings_gpio_version">GPIO ورزن</string>
+    <string formatted="false" name="error_connecting_to">غلطي: %s : %d سان ڳنڍجي نه سگهيو</string>
+    <!--  -->
+    <!-- MQTT Settings -->
+    <string formatted="false" name="preference_title_enable_mqtt_bricks">MQTT ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_mqtt_bricks">ايپ کي MQTT بروڪرن سان ڳنڍڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_title_mqtt_enabled">MQTT بلاڪ فعال ڪريو</string>
+    <string formatted="false" name="preference_description_mqtt_enabled">MQTT لاءِ بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_mqtt_category">MQTT سيٽنگون</string>
+    <string formatted="false" name="preference_title_mqtt_broker_host">بروڪر هوسٽ</string>
+    <string formatted="false" name="preference_description_mqtt_broker_host">MQTT بروڪر جو IP ايڊريس يا هوسٽ جو نالو</string>
+    <string formatted="false" name="preference_title_mqtt_broker_port">بروڪر پورٽ</string>
+    <string formatted="false" name="preference_description_mqtt_broker_port">MQTT بروڪر جو پورٽ نمبر (1–65535)</string>
+    <string formatted="false" name="preference_title_mqtt_use_tls">TLS استعمال ڪريو</string>
+    <string formatted="false" name="preference_title_mqtt_username">يوزرنيم</string>
+    <string formatted="false" name="preference_title_mqtt_password">پاسورڊ</string>
+    <string formatted="false" name="preference_title_mqtt_client_id">ڪلائنٽ ID</string>
+    <string formatted="false" name="preference_mqtt_port_invalid">پورٽ 1 ۽ 65535 جي وچ ۾ ڪو نمبر هجڻ گهرجي</string>
+    <!--  -->
+    <!-- Lego Mindstorms Strings -->
+    <string formatted="false" name="nxt_brick_motor_move">NXT موٽر</string>
+    <string formatted="false" name="nxt_motor_speed_to">کي هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="nxt_motor_speed">رفتار</string>
+    <string formatted="false" name="nxt_brick_motor_turn_angle">NXT موٽر گهمايو:</string>
+    <string formatted="false" name="nxt_motor_move_by">هيترو:</string>
+    <string formatted="false" name="nxt_motor_stop">NXT موٽر روڪيو:</string>
+    <string formatted="false" name="nxt_play_tone">NXT ٽون وڄايو</string>
+    <string formatted="false" name="nxt_tone_duration">مدو:</string>
+    <string formatted="false" name="nxt_tone_frequency">فريڪوئنسي:</string>
+    <string formatted="false" name="nxt_tone_hundred_hz">×100Hz</string>
+    <string formatted="false" name="nxt_motor_a">A</string>
+    <string formatted="false" name="nxt_motor_b">B</string>
+    <string formatted="false" name="nxt_motor_c">C</string>
+    <string formatted="false" name="nxt_motor_b_and_c">B+C</string>
+    <string formatted="false" name="nxt_motor_all">سڀ</string>
+    <string formatted="false" name="nxt_choose_sensor_1">پورٽ 1 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="nxt_choose_sensor_2">پورٽ 2 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="nxt_choose_sensor_3">پورٽ 3 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="nxt_choose_sensor_4">پورٽ 4 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="nxt_no_sensor">ڪو به نه</string>
+    <string formatted="false" name="nxt_sensor_touch">NXT ٽچ سينسر</string>
+    <string formatted="false" name="nxt_sensor_sound">NXT آواز سينسر</string>
+    <string formatted="false" name="nxt_sensor_light">NXT روشني سينسر</string>
+    <string formatted="false" name="nxt_sensor_light_active">NXT روشني سينسر (فعال)</string>
+    <string formatted="false" name="nxt_sensor_ultrasonic">NXT الٽراسونڪ سينسر</string>
+    <string formatted="false" name="nxt_sensor_not_found">سينسر نه مليو!</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_title">NXT سينسر جي ترتيب</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog">معلوماتي ڊائلاگ غير فعال ڪريو</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog_description">پروجيڪٽ کوليندي پروجيڪٽ جون مخصوص NXT سيٽنگون نه ڏيکاريون وينديون.</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors_description">ڪهڙو NXT سينسر ڪهڙي پورٽ سان ڳنڍيل آهي، اهو هر پروجيڪٽ جو الڳ هوندو آهي ۽ رڳو کليل پروجيڪٽن لاءِ ترتيب ڏئي سگهجي ٿو.</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_text">موجوده پروجيڪٽ Lego Mindstorms NXT جا بلاڪ يا سينسر استعمال ڪري ٿو. صحيح ڪم لاءِ مهرباني ڪري سينسرن کي روبوٽ سان هيئن ڳنڍيو</string>
+    <string formatted="false" name="lego_port_1">پورٽ 1</string>
+    <string formatted="false" name="lego_port_2">پورٽ 2</string>
+    <string formatted="false" name="lego_port_3">پورٽ 3</string>
+    <string formatted="false" name="lego_port_4">پورٽ 4</string>
+    <string formatted="false" name="lego_sensor_config_dont_show_again">هي پيغام ٻيهر نه ڏيکاريو.</string>
+    <string formatted="false" name="lego_sensor_port_config_dialog_title">%1$s سان ڳنڍڻ لاءِ پورٽ چونڊيو.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_title">EV3 سينسر جي ترتيب</string>
+    <string formatted="false" name="preference_disable_ev3_info_dialog_description">پروجيڪٽ کوليندي پروجيڪٽ جون مخصوص EV3 سيٽنگون نه ڏيکاريون وينديون.</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors_description">ڪهڙو EV3 سينسر ڪهڙي پورٽ سان ڳنڍيل آهي، اهو هر پروجيڪٽ جو الڳ هوندو آهي ۽ رڳو کليل پروجيڪٽن لاءِ ترتيب ڏئي سگهجي ٿو.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_text">موجوده پروجيڪٽ Lego Mindstorms EV3 جا بلاڪ يا سينسر استعمال ڪري ٿو. صحيح ڪم لاءِ مهرباني ڪري سينسرن کي روبوٽ سان هيئن ڳنڍيو</string>
+    <string formatted="false" name="ev3_choose_sensor_1">پورٽ 1 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="ev3_choose_sensor_2">پورٽ 2 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="ev3_choose_sensor_3">پورٽ 3 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="ev3_choose_sensor_4">پورٽ 4 سان ڳنڍيل سينسر</string>
+    <string formatted="false" name="ev3_no_sensor">ڪو به نه</string>
+    <string formatted="false" name="ev3_sensor_touch">EV3 ٽچ سينسر</string>
+    <string formatted="false" name="ev3_sensor_infrared">EV3 انفراريڊ سينسر</string>
+    <string formatted="false" name="ev3_sensor_color">EV3 رنگ سينسر</string>
+    <string formatted="false" name="ev3_sensor_color_ambient">EV3 رنگ سينسر (آسپاس جي روشني)</string>
+    <string formatted="false" name="ev3_sensor_color_reflected">EV3 رنگ سينسر (موٽندڙ روشني)</string>
+    <string formatted="false" name="ev3_sensor_hitechnic_color">HiTechnic رنگ سينسر</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_c">NXT گرمي پد سينسر (°C)</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_f">NXT گرمي پد سينسر (°F)</string>
+    <string formatted="false" name="ev3_sensor_nxt_light">NXT روشني سينسر</string>
+    <string formatted="false" name="ev3_sensor_nxt_light_active">NXT روشني سينسر (فعال)</string>
+    <string formatted="false" name="ev3_sensor_nxt_sound">NXT آواز سينسر</string>
+    <string formatted="false" name="ev3_sensor_nxt_ultrasonic">NXT الٽراسونڪ سينسر</string>
+    <string formatted="false" name="ev3_motor_a">A</string>
+    <string formatted="false" name="ev3_motor_b">B</string>
+    <string formatted="false" name="ev3_motor_c">C</string>
+    <string formatted="false" name="ev3_motor_d">D</string>
+    <string formatted="false" name="ev3_motor_b_and_c">B+C</string>
+    <string formatted="false" name="ev3_motor_all">سڀ</string>
+    <string formatted="false" name="ev3_play_tone">EV3 ٽون وڄايو</string>
+    <string formatted="false" name="ev3_tone_duration_for">هيتري دير:</string>
+    <string formatted="false" name="ev3_tone_volume">آواز جي سطح:</string>
+    <string formatted="false" name="ev3_tone_percent">%</string>
+    <string formatted="false" name="ev3_motor_stop">EV3 موٽر روڪيو:</string>
+    <string formatted="false" name="ev3_motor_move">EV3 موٽر</string>
+    <string formatted="false" name="ev3_brick_motor_turn_angle">EV3 موٽر گهمايو:</string>
+    <string formatted="false" name="ev3_motor_move_by">هيترو:</string>
+    <string formatted="false" name="ev3_set_led_status">EV3 جي LED جي حالت سيٽ ڪريو:</string>
+    <string formatted="false" name="ev3_led_status_off">بند</string>
+    <string formatted="false" name="ev3_led_status_green">سائو</string>
+    <string formatted="false" name="ev3_led_status_red">ڳاڙهو</string>
+    <string formatted="false" name="ev3_led_status_orange">نارنگي</string>
+    <string formatted="false" name="ev3_led_status_green_flashing">سائو، ٻرندو وسامندو</string>
+    <string formatted="false" name="ev3_led_status_red_flashing">ڳاڙهو، ٻرندو وسامندو</string>
+    <string formatted="false" name="ev3_led_status_orange_flashing">نارنگي، ٻرندو وسامندو</string>
+    <string formatted="false" name="ev3_led_status_green_pulse">سائو، ڌڙڪندڙ</string>
+    <string formatted="false" name="ev3_led_status_red_pulse">ڳاڙهو، ڌڙڪندڙ</string>
+    <string formatted="false" name="ev3_led_status_orange_pulse">نارنگي، ڌڙڪندڙ</string>
+    <!--  -->
+    <!-- Drone Bricks -->
+    <string formatted="false" name="brick_drone_takeoff_land">AR.Drone 2.0 اڏايو / لاهيو</string>
+    <string formatted="false" name="brick_drone_play_led_animation">AR.Drone 2.0 جي فليش اينيميشن هلايو:</string>
+    <string formatted="false" name="brick_drone_flip">AR.Drone 2.0 کي ڦيرايو</string>
+    <string formatted="false" name="brick_drone_move_left">AR.Drone 2.0 کي کاٻي پاسي هلايو:</string>
+    <string formatted="false" name="brick_drone_move_right">AR.Drone 2.0 کي ساڄي پاسي هلايو:</string>
+    <string formatted="false" name="brick_drone_move_forward">AR.Drone 2.0 کي اڳيان هلايو:</string>
+    <string formatted="false" name="brick_drone_move_backward">AR.Drone 2.0 کي پوئتي هلايو:</string>
+    <string formatted="false" name="brick_drone_move_up">AR.Drone 2.0 کي مٿي هلايو:</string>
+    <string formatted="false" name="brick_drone_move_down">AR.Drone 2.0 کي هيٺ هلايو:</string>
+    <string formatted="false" name="brick_drone_emergency">AR.Drone 2.0 ايمرجنسي</string>
+    <string formatted="false" name="brick_drone_turn_right">AR.Drone 2.0 کي ساڄي پاسي موڙيو:</string>
+    <string formatted="false" name="brick_drone_turn_left">AR.Drone 2.0 کي کاٻي پاسي موڙيو:</string>
+    <string formatted="false" name="brick_drone_set_config">AR.Drone 2.0 جي ترتيب سيٽ ڪريو:</string>
+    <string formatted="false" name="brick_drone_switch_camera">AR.Drone 2.0 جو ڪئميرا بدلايو</string>
+    <string formatted="false" name="brick_drone_set_altitude">اوچائي جي حد</string>
+    <string formatted="false" name="brick_drone_set_vertical_speed">عمودي رفتار جي حد</string>
+    <string formatted="false" name="brick_drone_set_rotation_speed">گهمڻ جي رفتار جي حد</string>
+    <string formatted="false" name="brick_drone_set_tilt_limit">جھڪاءَ جي حد</string>
+    <string formatted="false" name="brick_drone_with.">سان</string>
+    <string formatted="false" name="brick_drone_power">طاقت</string>
+    <!--  -->
+    <!-- Drone play led animation strings -->
+    <string formatted="false" name="drone_animation_blinkgreenred">ٻرندو وسامندو سائو ڳاڙهو</string>
+    <string formatted="false" name="drone_animation_blinkgreen">ٻرندو وسامندو سائو</string>
+    <string formatted="false" name="drone_animation_blinkred">ٻرندو وسامندو ڳاڙهو</string>
+    <string formatted="false" name="drone_animation_blinkorange">ٻرندو وسامندو نارنگي</string>
+    <string formatted="false" name="drone_animation_snakegreenred">نانگ سائو ڳاڙهو</string>
+    <string formatted="false" name="drone_animation_fire">باهه</string>
+    <string formatted="false" name="drone_animation_standard">معياري</string>
+    <string formatted="false" name="drone_animation_red">ڳاڙهو</string>
+    <string formatted="false" name="drone_animation_green">سائو</string>
+    <string formatted="false" name="drone_animation_redsnake">ڳاڙهو نانگ</string>
+    <string formatted="false" name="drone_animation_blank">خالي</string>
+    <string formatted="false" name="drone_animation_rightmissile">ساڄو ميزائل</string>
+    <string formatted="false" name="drone_animation_leftmissile">کاٻو ميزائل</string>
+    <string formatted="false" name="drone_animation_doublemissile">ٻٽو ميزائل</string>
+    <string formatted="false" name="drone_animation_frontleftgreenothersred">اڳيون کاٻو سائو، ٻيا ڳاڙها</string>
+    <string formatted="false" name="drone_animation_frontrightgreenothersred">اڳيون ساڄو سائو، ٻيا ڳاڙها</string>
+    <string formatted="false" name="drone_animation_rearrightgreenothersred">پويون ساڄو سائو، ٻيا ڳاڙها</string>
+    <string formatted="false" name="drone_animation_rearleftgreenothersred">پويون کاٻو سائو، ٻيا ڳاڙها</string>
+    <string formatted="false" name="drone_animation_leftgreenrightred">کاٻو سائو، ساڄو ڳاڙهو</string>
+    <string formatted="false" name="drone_animation_leftredrightgreen">کاٻو ڳاڙهو، ساڄو سائو</string>
+    <string formatted="false" name="drone_animation_blinkstandard">ٻرندو وسامندو معياري</string>
+    <!-- Jumping Sumo Bricks -->
+    <string formatted="false" name="brick_jumping_sumo_move_forward">Jumping Sumo کي اڳيان هلايو:</string>
+    <string formatted="false" name="brick_jumping_sumo_move_backward">Jumping Sumo کي پوئتي هلايو:</string>
+    <string formatted="false" name="brick_jumping_sumo_animation">Jumping Sumo جي اينيميشن:</string>
+    <string formatted="false" name="brick_jumping_sumo_no_sound">Jumping Sumo جو آواز بند ڪريو</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_long">Jumping Sumo کان ڊگهو ٽپو ڏياريو</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_high">Jumping Sumo کان اوچو ٽپو ڏياريو</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_left">Jumping Sumo کي کاٻي پاسي موڙيو:</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_right">Jumping Sumo کي ساڄي پاسي موڙيو:</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_text">درجا</string>
+    <string formatted="false" name="brick_jumping_sumo_turn">Jumping Sumo کي ڦيرايو</string>
+    <string formatted="false" name="brick_jumping_sumo_taking_picture">Jumping Sumo سان تصوير ڪڍو</string>
+    <!--  -->
+    <!-- defaultJumpingSumoValues -->
+    <string formatted="false" name="default_jumping_sumo_project_sprites_sound">آواز:</string>
+    <!--  -->
+    <!-- Jumping Sumo animation strings -->
+    <string formatted="false" name="animation_spin">ڦيرو</string>
+    <string formatted="false" name="animation_tab">ٽيپ</string>
+    <string formatted="false" name="animation_slowshake">آهستي لوڏو</string>
+    <string formatted="false" name="animation_metronome">ميٽرونوم</string>
+    <string formatted="false" name="animation_ondulation">لهر</string>
+    <string formatted="false" name="animation_spinjump">ڦيري وارو ٽپو</string>
+    <string formatted="false" name="animation_spiral">ورڪڻو</string>
+    <string formatted="false" name="animation_slalom">سلالم</string>
+    <!-- Jumping Sumo sound strings -->
+    <string formatted="false" name="jumping_sumo_volume">آواز جي سطح:</string>
+    <string formatted="false" name="sound_default">عام</string>
+    <string formatted="false" name="sound_robot">روبوٽ</string>
+    <string formatted="false" name="sound_insect">جيت</string>
+    <string formatted="false" name="sound_monster">ديو</string>
+    <!--  -->
+    <!-- Shared arc and go-through strings -->
+    <string formatted="false" name="direction_left">کاٻي</string>
+    <string formatted="false" name="direction_right">ساڄي</string>
+    <string formatted="false" name="arc_direction">قوس ۾ هلو:</string>
+    <string formatted="false" name="go_through">هتان لنگهو:</string>
+    <string formatted="false" name="go_through_target">پوءِ هتي وڃو:</string>
+    <string formatted="false" name="arc_with_radius">ريڊيس:</string>
+    <string formatted="false" name="arc_for_degrees">زاويو:</string>
+    <!--  -->
+    <!-- Phiro bricks -->
+    <!-- motor -->
+    <string formatted="false" name="phiro_motor_stop">Phiro موٽر روڪيو:</string>
+    <string formatted="false" name="brick_phiro_motor_forward_action">Phiro موٽر اڳيان هلايو:</string>
+    <string formatted="false" name="brick_phiro_motor_backward_action">Phiro موٽر پوئتي هلايو:</string>
+    <string formatted="false" name="phiro_motor_speed">رفتار:</string>
+    <!-- sensor -->
+    <string formatted="false" name="brick_phiro_sensor_begin">جيڪڏهن Phiro جو</string>
+    <string formatted="false" name="brick_phiro_sensor_second_part">فعال هجي ته</string>
+    <!-- tone -->
+    <string formatted="false" name="phiro_play_tone">Phiro موسيقي وڄايو\n</string>
+    <string formatted="false" name="phiro_tone_duration">مدو:</string>
+    <string formatted="false" name="brick_phiro_select_tone">سُر:</string>
+    <string formatted="false" name="phiro_seconds">سيڪنڊ</string>
+    <!-- light -->
+    <string formatted="false" name="brick_phiro_rgb_led_action">Phiro جي روشني سيٽ ڪريو:</string>
+    <string formatted="false" name="phiro_rgb_led_red">ڳاڙهو</string>
+    <string formatted="false" name="phiro_rgb_led_green">سائو</string>
+    <string formatted="false" name="phiro_rgb_led_blue">نيرو</string>
+    <!--  -->
+    <!-- Phiro tone strings -->
+    <string formatted="false" name="phiro_tone_do">ڊو</string>
+    <string formatted="false" name="phiro_tone_re">ري</string>
+    <string formatted="false" name="phiro_tone_mi">مي</string>
+    <string formatted="false" name="phiro_tone_fa">فا</string>
+    <string formatted="false" name="phiro_tone_so">سو</string>
+    <string formatted="false" name="phiro_tone_la">لا</string>
+    <string formatted="false" name="phiro_tone_ti">ٽي</string>
+    <!--  -->
+    <!-- Phiro motor strings -->
+    <string formatted="false" name="phiro_motor_left">کاٻي</string>
+    <string formatted="false" name="phiro_motor_right">ساڄي</string>
+    <string formatted="false" name="phiro_motor_both">ٻئي</string>
+    <!--  -->
+    <!-- Phiro light strings -->
+    <string formatted="false" name="phiro_light_left">کاٻي</string>
+    <string formatted="false" name="phiro_light_right">ساڄي</string>
+    <string formatted="false" name="phiro_light_both">ٻئي</string>
+    <!--  -->
+    <!-- Phiro sensor strings -->
+    <string formatted="false" name="phiro_sensor_front_left">اڳيون کاٻو سينسر</string>
+    <string formatted="false" name="phiro_sensor_front_right">اڳيون ساڄو سينسر</string>
+    <string formatted="false" name="phiro_sensor_side_left">پاسي وارو کاٻو سينسر</string>
+    <string formatted="false" name="phiro_sensor_side_right">پاسي وارو ساڄو سينسر</string>
+    <string formatted="false" name="phiro_sensor_bottom_left">هيٺيون کاٻو سينسر</string>
+    <string formatted="false" name="phiro_sensor_bottom_right">هيٺيون ساڄو سينسر</string>
+    <!--  -->
+    <string formatted="false" name="color_red">ڳاڙهو</string>
+    <string formatted="false" name="color_green">سائو</string>
+    <string formatted="false" name="color_blue">نيرو</string>
+    <!-- -->
+    <!-- Formula editor strings -->
+    <string formatted="false" name="formula_editor_data">ڊيٽا</string>
+    <string formatted="false" name="formula_editor_true">سچ</string>
+    <string formatted="false" name="formula_editor_false">ڪوڙ</string>
+    <string formatted="false" name="formula_editor_decimal_mark">.</string>
+    <string formatted="false" name="formula_editor_title">فارمولا ايڊيٽر</string>
+    <string formatted="false" name="formula_editor_changes_discarded">تبديليون ڇڏي ڏنيون ويون!</string>
+    <string formatted="false" name="formula_editor_parse_fail">فارمولا صحيح ناهي!</string>
+    <string formatted="false" name="formula_nothing_selected">ان پٽ جو قدر مقرر ڪريو</string>
+    <string formatted="false" name="formula_editor_parse_fail_formula_too_long">فارمولا تمام ڊگهو آهي!</string>
+    <string formatted="false" name="formula_editor_choose_object_variable">هن ڪردار يا شيءِ جون خاصيتون</string>
+    <string formatted="false" name="formula_editor_bracket_open">(</string>
+    <string formatted="false" name="formula_editor_bracket_close">)</string>
+    <string formatted="false" name="formula_editor_function_sin">سائن</string>
+    <string formatted="false" name="formula_editor_function_sin_parameter">(90)</string>
+    <string formatted="false" name="formula_editor_function_cos">ڪوسائن</string>
+    <string formatted="false" name="formula_editor_function_cos_parameter">(360)</string>
+    <string formatted="false" name="formula_editor_function_tan">ٽينجنٽ</string>
+    <string formatted="false" name="formula_editor_function_tan_parameter">(45)</string>
+    <string formatted="false" name="formula_editor_function_ln">قدرتي لاگرٿم</string>
+    <string formatted="false" name="formula_editor_function_ln_parameter">(2.718281828459)</string>
+    <string formatted="false" name="formula_editor_function_log">ڏهائي لاگرٿم</string>
+    <string formatted="false" name="formula_editor_function_log_parameter">(10)</string>
+    <string formatted="false" name="formula_editor_function_pi">پائي</string>
+    <string formatted="false" name="formula_editor_function_pi_parameter"></string>
+    <string formatted="false" name="formula_editor_object_color">رنگ</string>
+    <string formatted="false" name="formula_editor_function_sqrt">جذر</string>
+    <string formatted="false" name="formula_editor_function_sqrt_parameter">(4)</string>
+    <string formatted="false" name="formula_editor_function_rand">بي ترتيب قدر، کان تائين</string>
+    <string formatted="false" name="formula_editor_function_rand_parameter">(1,6)</string>
+    <string formatted="false" name="formula_editor_function_abs">مطلق قدر</string>
+    <string formatted="false" name="formula_editor_function_abs_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_round">گول ڪريو</string>
+    <string formatted="false" name="formula_editor_function_round_parameter">(1.6)</string>
+    <string formatted="false" name="formula_editor_function_mod">ماڊيولو</string>
+    <string formatted="false" name="formula_editor_function_mod_parameter">(3,2)</string>
+    <string formatted="false" name="formula_editor_function_arcsin">آرڪ سائن</string>
+    <string formatted="false" name="formula_editor_function_arcsin_parameter">(0.5)</string>
+    <string formatted="false" name="formula_editor_function_arccos">آرڪ ڪوسائن</string>
+    <string formatted="false" name="formula_editor_function_arccos_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_arctan">آرڪ ٽينجنٽ</string>
+    <string formatted="false" name="formula_editor_function_arctan_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_arctan2">آرڪ ٽينجنٽ2</string>
+    <string formatted="false" name="formula_editor_function_arctan2_parameter">(-1, 0)</string>
+    <string formatted="false" name="formula_editor_function_exp">قوت نما</string>
+    <string formatted="false" name="formula_editor_function_exp_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_power">قوت</string>
+    <string formatted="false" name="formula_editor_function_power_parameter">(2,3)</string>
+    <string formatted="false" name="formula_editor_function_floor">هيٺيون پورو انگ</string>
+    <string formatted="false" name="formula_editor_function_floor_parameter">(0.7)</string>
+    <string formatted="false" name="formula_editor_function_ceil">مٿيون پورو انگ</string>
+    <string formatted="false" name="formula_editor_function_ceil_parameter">(0.3)</string>
+    <string formatted="false" name="formula_editor_function_max">سڀ کان وڏو</string>
+    <string formatted="false" name="formula_editor_function_max_parameter">(5,4)</string>
+    <string formatted="false" name="formula_editor_function_min">سڀ کان ننڍو</string>
+    <string formatted="false" name="formula_editor_function_min_parameter">(7,2)</string>
+    <string formatted="false" name="formula_editor_function_if_then_else">جيڪڏهن ته ٻي صورت ۾</string>
+    <string formatted="false" name="formula_editor_function_if_then_else_parameter">(ڪوڙ, 2, 3)</string>
+    <string formatted="false" name="formula_editor_function_true">سچ</string>
+    <string formatted="false" name="formula_editor_function_false">ڪوڙ</string>
+    <string formatted="false" name="formula_editor_function_length">ڊيگهه</string>
+    <string formatted="false" name="formula_editor_function_length_parameter">(\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_letter">اکر</string>
+    <string formatted="false" name="formula_editor_function_letter_parameter">(1,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_subtext">متن جو حصو</string>
+    <string formatted="false" name="formula_editor_function_subtext_parameter">(3,5,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_join">جوڙيو</string>
+    <string formatted="false" name="formula_editor_function_join_parameter">(\'hello\',\' world\')</string>
+    <string formatted="false" name="formula_editor_function_join3">جوڙيو</string>
+    <string formatted="false" name="formula_editor_function_join3_parameter">(\'hello\',\' world\',\'!\')</string>
+    <string formatted="false" name="formula_editor_function_regex">ريگيولر ايڪسپريشن</string>
+    <string formatted="false" name="formula_editor_function_regex_parameter">(\' an? ([^ .]+)\',\'I am a panda.\')</string>
+    <string formatted="false" name="formula_editor_function_regex_assistant">ريگيولر ايڪسپريشن مددگار</string>
+    <string formatted="false" name="formula_editor_dialog_regular_expression_assistant_title">ريگيولر ايڪسپريشن مددگار</string>
+    <string formatted="false" name="formula_editor_function_regex_html_extractor_not_found">ڪي ورڊ نه مليو.</string>
+    <string formatted="false" name="formula_editor_function_regex_json_extractor_title">JSON ايڪسٽريڪٽر</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_digital">Arduino ڊجيٽل پن</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_analog">Arduino اينالاگ پن</string>
+    <string formatted="false" name="formula_editor_function_raspi_read_pin_value_digital">Raspberry Pi پن</string>
+    <string formatted="false" name="formula_editor_function_pin_default_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_finger_x">اسٽيج ٽچ x</string>
+    <string formatted="false" name="formula_editor_function_finger_y">اسٽيج ٽچ y</string>
+    <string formatted="false" name="formula_editor_function_is_finger_touching">اسٽيج کي ٽچ ڪيو ويو</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_x">اسٽيج ٽچ x</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_y">اسٽيج ٽچ y</string>
+    <string formatted="false" name="formula_editor_function_is_multi_finger_touching">اسٽيج کي ٽچ ڪيو ويو</string>
+    <string formatted="false" name="formula_editor_function_index_of_last_finger">آخري اسٽيج ٽچ جو انڊيڪس</string>
+    <string formatted="false" name="formula_editor_function_number_of_current_touches">موجوده ٽچن جو تعداد</string>
+    <string formatted="false" name="formula_editor_function_index_of_current_touch">موجوده ٽچ جو انڊيڪس</string>
+    <string formatted="false" name="formula_editor_function_no_parameter"></string>
+    <string formatted="false" name="formula_editor_function_touch_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_list_item">آئٽم</string>
+    <string formatted="false" name="formula_editor_function_list_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_contains">۾ شامل آهي</string>
+    <string formatted="false" name="formula_editor_function_contains_parameter">(*list name*,1)</string>
+    <string formatted="false" name="formula_editor_function_index_of_item">آئٽم جو انڊيڪس</string>
+    <string formatted="false" name="formula_editor_function_index_of_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_number_of_items">آئٽمن جو تعداد</string>
+    <string formatted="false" name="formula_editor_function_number_of_items_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_flatten">گڏيل متن</string>
+    <string formatted="false" name="formula_editor_function_flatten_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_collision">ڪردار يا شيءِ کي ڇهي ٿو</string>
+    <string formatted="false" name="formula_editor_function_collides_with_edge">ڪناري کي ڇهي ٿو</string>
+    <string formatted="false" name="formula_editor_function_touched">آڱر کي ڇهي ٿو</string>
+    <string formatted="false" name="formula_editor_function_collides_with_color">رنگ کي ڇهي ٿو</string>
+    <string formatted="false" name="formula_editor_function_color_touches_color">رنگ ٻئي رنگ کي ڇهي ٿو</string>
+    <string formatted="false" name="formula_editor_sensor_color_at_x_y">x y تي رنگ</string>
+    <string formatted="false" name="formula_editor_sensor_color_equals_color">رنگ ٻئي رنگ جي برابر آهي، % گنجائش سان</string>
+    <string formatted="false" name="formula_editor_sensor_x_acceleration">تيزي x</string>
+    <string formatted="false" name="formula_editor_sensor_y_acceleration">تيزي y</string>
+    <string formatted="false" name="formula_editor_sensor_z_acceleration">تيزي z</string>
+    <string formatted="false" name="formula_editor_sensor_compass_direction">قطب نما جو رخ</string>
+    <string formatted="false" name="formula_editor_sensor_latitude">ويڪرائي ڦاڪ</string>
+    <string formatted="false" name="formula_editor_sensor_longitude">ڊگهائي ڦاڪ</string>
+    <string formatted="false" name="formula_editor_sensor_location_accuracy">هنڌ جي درستي</string>
+    <string formatted="false" name="formula_editor_sensor_altitude">سمنڊ جي سطح کان اوچائي</string>
+    <string formatted="false" name="formula_editor_sensor_user_language">يوزر جي ٻولي</string>
+    <string formatted="false" name="formula_editor_sensor_x_inclination">جھڪاءُ x</string>
+    <string formatted="false" name="formula_editor_sensor_y_inclination">جھڪاءُ y</string>
+    <string formatted="false" name="formula_editor_sensor_loudness">آواز جي بلندي</string>
+    <string formatted="false" name="formula_editor_sensor_timer">ٽائمر</string>
+    <string formatted="false" name="formula_editor_sensor_date_year">سال</string>
+    <string formatted="false" name="formula_editor_sensor_date_month">مهينو</string>
+    <string formatted="false" name="formula_editor_sensor_date_day">ڏينهن</string>
+    <string formatted="false" name="formula_editor_sensor_date_weekday">هفتي جو ڏينهن</string>
+    <string formatted="false" name="formula_editor_sensor_time_hour">ڪلاڪ</string>
+    <string formatted="false" name="formula_editor_sensor_time_minute">منٽ</string>
+    <string formatted="false" name="formula_editor_sensor_time_second">سيڪنڊ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_battery_status">ڊرون جي بيٽري جي حالت</string>
+    <string formatted="false" name="formula_editor_sensor_drone_emergency_state">ڊرون جي ايمرجنسي حالت</string>
+    <string formatted="false" name="formula_editor_sensor_drone_flying">ڊرون اڏامي رهيو آهي</string>
+    <string formatted="false" name="formula_editor_sensor_drone_initialized">ڊرون تيار ٿي ويو</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_active">ڊرون USB فعال</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_remaining_time">ڊرون USB جو باقي وقت</string>
+    <string formatted="false" name="formula_editor_sensor_drone_camera_ready">ڊرون ڪئميرا تيار</string>
+    <string formatted="false" name="formula_editor_sensor_drone_record_ready">ڊرون رڪارڊنگ لاءِ تيار</string>
+    <string formatted="false" name="formula_editor_sensor_drone_recording">ڊرون ڪئميرا رڪارڊ ڪري رهيو آهي</string>
+    <string formatted="false" name="formula_editor_sensor_drone_num_frames">ڊرون ڪئميرا جي فريمن جو تعداد</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_1">NXT سينسر 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_2">NXT سينسر 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_3">NXT سينسر 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_4">NXT سينسر 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_1">EV3 سينسر 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_2">EV3 سينسر 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_3">EV3 سينسر 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_4">EV3 سينسر 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_touch">NXT ٽچ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_sound">NXT آواز</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light">NXT روشني</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light_active">NXT روشني (فعال)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_ultrasonic">NXT الٽراسونڪ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_touch">EV3 ٽچ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_infrared">EV3 انفراريڊ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color">EV3 رنگ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_ambient">EV3 آسپاس جي روشنيءَ جو رنگ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_reflected">EV3 موٽندڙ رنگ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_hitechnic_color">EV3 HiTechnic رنگ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_c">EV3 NXT گرمي پد °C ۾</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_f">EV3 NXT گرمي پد °F ۾</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light">EV3 NXT روشني</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light_active">EV3 NXT روشني (فعال)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_sound">EV3 NXT آواز</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_ultrasonic">EV3 NXT الٽراسونڪ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_a_pressed">گيم پيڊ A دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_b_pressed">گيم پيڊ B دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_up_pressed">گيم پيڊ مٿي دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_down_pressed">گيم پيڊ هيٺ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_pressed">گيم پيڊ کاٻي دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_pressed">گيم پيڊ ساڄي دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_a_pressed">گيم پيڊ بٽڻ A▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_b_pressed">گيم پيڊ بٽڻ B▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_x_pressed">گيم پيڊ بٽڻ X▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_y_pressed">گيم پيڊ بٽڻ Y▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_up_pressed">گيم پيڊ بٽڻ مٿي▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_down_pressed">گيم پيڊ بٽڻ هيٺ▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_left_pressed">گيم پيڊ بٽڻ کاٻي▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_right_pressed">گيم پيڊ بٽڻ ساڄي▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_start_pressed">گيم پيڊ بٽڻ اسٽارٽ▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_select_pressed">گيم پيڊ بٽڻ سليڪٽ▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l1_pressed">گيم پيڊ بٽڻ L1▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l2_pressed">گيم پيڊ بٽڻ L2▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r1_pressed">گيم پيڊ بٽڻ R1▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r2_pressed">گيم پيڊ بٽڻ R2▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_any_pressed">گيم پيڊ بٽڻ ڪوبه▾ دٻايو ويو</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_x">گيم پيڊ کاٻي لٺ x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_y">گيم پيڊ کاٻي لٺ y</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_x">گيم پيڊ ساڄي لٺ x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_y">گيم پيڊ ساڄي لٺ y</string>
+    <string formatted="false" name="preference_title_enable_physical_gamepad_bricks">گيم پيڊ ايڪسٽينشن</string>
+    <string formatted="false" name="preference_description_physical_gamepad_bricks">فزيڪل گيم پيڊ استعمال ڪرڻ جي اجازت ڏيو</string>
+    <string formatted="false" name="preference_gamepad_enable_bricks">بلاڪ ۽ سينسر فعال ڪريو</string>
+    <string formatted="false" name="preference_title_gamepad_swap_face_buttons">A/B ۽ X/Y مٽايو</string>
+    <string formatted="false" name="preference_description_gamepad_swap_face_buttons">انهن گيم پيڊن لاءِ جيڪي A ۽ B، ۽ X ۽ Y ابتو ٻڌائين ٿا</string>
+    <string formatted="false" name="preference_title_gamepad_detect_face_buttons">بٽڻن جي ترتيب سڃاڻو</string>
+    <string formatted="false" name="preference_description_gamepad_detect_face_buttons">A هڪ ڀيرو دٻائي ڄاڻو ته ڇا A/B ۽ X/Y مٽائڻا آهن</string>
+    <string formatted="false" name="dialog_gamepad_detect_face_buttons">پنهنجي گيم پيڊ تي A لکيل بٽڻ دٻايو، يا جيڪڏهن بٽڻن تي نشان آهن ته هيٺيون بٽڻ دٻايو.</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_as_labeled">A کي A طور ٻڌايو وڃي ٿو، تنهن ڪري A/B ۽ X/Y نه مٽايا وڃن ٿا</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_swapped">A کي B طور ٻڌايو وڃي ٿو، تنهن ڪري A/B ۽ X/Y مٽايا وڃن ٿا</string>
+    <string formatted="false" name="preference_title_gamepad_keylinker">KeyLinker ايپ</string>
+    <string formatted="false" name="preference_description_gamepad_keylinker">ڪجهه گيم پيڊ ShenZhen ZhiXu Technology Co., Ltd. جي KeyLinker ايپ سان سيٽ ڪري سگهجن ٿا، مثال طور بٽڻ ٻيهر مقرر ڪرڻ يا لٺين جو مرڪز ۽ ردعمل وارو وڪر ترتيب ڏيڻ لاءِ.</string>
+    <string formatted="false" name="formula_editor_sensor_stage_width">اسٽيج جي ويڪر</string>
+    <string formatted="false" name="formula_editor_sensor_stage_height">اسٽيج جي اوچائي</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_left">Phiro اڳيون کاٻو سينسر</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_right">Phiro اڳيون ساڄو سينسر</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_left">Phiro پاسي وارو کاٻو سينسر</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_right">Phiro پاسي وارو ساڄو سينسر</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_left">Phiro هيٺيون کاٻو سينسر</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_right">Phiro هيٺيون ساڄو سينسر</string>
+    <string formatted="false" name="formula_editor_nfc_tag_id">NFC ٽيگ ID</string>
+    <string formatted="false" name="formula_editor_nfc_tag_message">NFC ٽيگ پيغام</string>
+    <string formatted="false" name="formula_editor_object_x">جاءِ x</string>
+    <string formatted="false" name="formula_editor_object_y">جاءِ y</string>
+    <string formatted="false" name="formula_editor_object_transparency">شفافيت</string>
+    <string formatted="false" name="formula_editor_object_brightness">چمڪ</string>
+    <string formatted="false" name="formula_editor_object_size">سائيز</string>
+    <string formatted="false" name="formula_editor_object_rotation">حرڪت جو رخ</string>
+    <string formatted="false" name="formula_editor_object_rotation_look">روپ جو رخ</string>
+    <string formatted="false" name="formula_editor_object_layer">پرت</string>
+    <string formatted="false" name="formula_editor_object_x_velocity">x رفتار</string>
+    <string formatted="false" name="formula_editor_object_y_velocity">y رفتار</string>
+    <string formatted="false" name="formula_editor_object_angular_velocity">ڦيري جي رفتار</string>
+    <string formatted="false" name="formula_editor_object_look_number">روپ نمبر</string>
+    <string formatted="false" name="formula_editor_object_look_name">روپ جو نالو</string>
+    <string formatted="false" name="formula_editor_object_number_of_looks">روپن جو تعداد</string>
+    <string formatted="false" name="formula_editor_object_background_number">پس منظر نمبر</string>
+    <string formatted="false" name="formula_editor_object_background_name">پس منظر جو نالو</string>
+    <string formatted="false" name="formula_editor_object_number_of_backgrounds">پس منظرن جو تعداد</string>
+    <string formatted="false" name="formula_editor_object_distance_to">ٽچ جي جاءِ تائين فاصلو</string>
+    <string formatted="false" name="formula_editor_confirm">تصديق ڪريو</string>
+    <string formatted="false" name="formula_editor_object">خاصيتون</string>
+    <string formatted="false" name="formula_editor_functions">فنڪشن</string>
+    <string formatted="false" name="formula_editor_logic">منطق</string>
+    <string formatted="false" name="formula_editor_device">سينسر</string>
+    <string formatted="false" name="formula_editor_device_sensors">ڊوائيس جا سينسر</string>
+    <string formatted="false" name="formula_editor_functions_maths">رياضي</string>
+    <string formatted="false" name="formula_editor_functions_strings">متن</string>
+    <string formatted="false" name="formula_editor_functions_lists">فهرستون</string>
+    <string formatted="false" name="formula_editor_logic_boolean">منطقي (Boolean) آپريٽر ۽ مستقل قدر</string>
+    <string formatted="false" name="formula_editor_logic_comparison">ڀيٽ جا آپريٽر</string>
+    <string formatted="false" name="formula_editor_object_look">روپ جون خاصيتون</string>
+    <string formatted="false" name="formula_editor_object_movement">حرڪت جون خاصيتون</string>
+    <string formatted="false" name="formula_editor_device_face_detection">چهري جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_face_name_detection">چهري جي نالي جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_pose_detection">جسم جي پوز جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_text_recognition">متن جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_object_recognition">شين جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_date_and_time">تاريخ ۽ وقت</string>
+    <string formatted="false" name="formula_editor_device_touch_detection">ٽچ جي سڃاڻپ</string>
+    <string formatted="false" name="formula_editor_device_lego_nxt">Lego Mindstorms NXT</string>
+    <string formatted="false" name="formula_editor_device_lego_ev3">Lego Mindstorms EV3</string>
+    <string formatted="false" name="formula_editor_device_arduino">Arduino</string>
+    <string formatted="false" name="formula_editor_device_phiro">Phiro</string>
+    <string formatted="false" name="formula_editor_device_raspberry">Raspberry Pi</string>
+    <string formatted="false" name="formula_editor_device_drone">ڊرون</string>
+    <string formatted="false" name="formula_editor_device_nfc">NFC</string>
+    <string formatted="false" name="formula_editor_device_cast">Chromecast</string>
+    <string formatted="false" name="formula_editor_device_gamepad">گيم پيڊ</string>
+    <string formatted="false" name="formula_editor_string">ا ب ت</string>
+    <string formatted="false" name="formula_editor_logic_notequal">≠</string>
+    <string formatted="false" name="formula_editor_logic_lesserthan">&lt;</string>
+    <string formatted="false" name="formula_editor_logic_greaterthan">&gt;</string>
+    <string formatted="false" name="formula_editor_logic_and">۽</string>
+    <string formatted="false" name="formula_editor_logic_or">يا</string>
+    <string formatted="false" name="formula_editor_logic_not">نه</string>
+    <string formatted="false" name="formula_editor_logic_greaterequal">≥</string>
+    <string formatted="false" name="formula_editor_logic_leserequal">≤</string>
+    <string formatted="false" name="formula_editor_logic_equal">=</string>
+    <string formatted="false" name="formula_editor_operator_mult">×</string>
+    <string formatted="false" name="formula_editor_operator_plus">+</string>
+    <string formatted="false" name="formula_editor_operator_minus">-</string>
+    <string formatted="false" name="formula_editor_operator_divide">÷</string>
+    <string formatted="false" name="formula_editor_operator_power">^</string>
+    <string formatted="false" name="formula_editor_image_button_description_delete">ڊاهيو</string>
+    <string formatted="false" name="formula_editor_image_button_description_calculate">حساب ڪريو</string>
+    <string formatted="false" name="formula_editor_image_button_description_confirm">تصديق ڪريو</string>
+    <string formatted="false" name="formula_editor_image_button_description_color_picker">رنگ چونڊيندڙ</string>
+    <string formatted="false" name="formula_editor_image_button_description_functions_toggle">فنڪشن ڏيکاريو/لڪايو</string>
+    <string formatted="false" name="formula_editor_variable_dialog_title">نئون متغير</string>
+    <string formatted="false" name="formula_editor_list_dialog_title">نئين فهرست</string>
+    <string formatted="false" name="formula_editor_regex_html_extractor_dialog_title">HTML ايڪسٽريڪٽر</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_message">ڇا اوهان پنهنجون تبديليون محفوظ ڪرڻ چاهيو ٿا؟</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_title">تبديليون محفوظ ڪريو؟</string>
+    <string formatted="false" name="formula_editor_new_string_name">نئون متن</string>
+    <string formatted="false" name="formula_editor_dialog_change_text">متن بدلايو</string>
+    <string formatted="false" name="formula_editor_dialog_change_regular_expression">ريگيولر ايڪسپريشن بدلايو</string>
+    <string formatted="false" name="formula_editor_fragment_data_current_items">موجوده آئٽم</string>
+    <string formatted="false" name="formula_editor_data_dialog_is_list">ان کي فهرست بڻايو</string>
+    <string formatted="false" name="formula_editor_sensor_face_detected">پهريون چهرو نظر اچي ٿو</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold">حد سان سڃاتل چهري جو نالو</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold_parameter">(0.53)</string>
+    <string formatted="false" name="formula_editor_sensor_face_size">پهرئين چهري جي سائيز</string>
+    <string formatted="false" name="formula_editor_sensor_face_x_position">پهرئين چهري جي x جاءِ</string>
+    <string formatted="false" name="formula_editor_sensor_face_y_position">پهرئين چهري جي y جاءِ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_detected">ٻيو چهرو نظر اچي ٿو</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_size">ٻئي چهري جي سائيز</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_x_position">ٻئي چهري جي x جاءِ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_y_position">ٻئي چهري جي y جاءِ</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_x">مٿي جي چوٽي x</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_y">مٿي جي چوٽي y</string>
+    <string formatted="false" name="formula_editor_sensor_neck_x">ڳچي x</string>
+    <string formatted="false" name="formula_editor_sensor_neck_y">ڳچي y</string>
+    <string formatted="false" name="formula_editor_sensor_nose_x">نڪ x</string>
+    <string formatted="false" name="formula_editor_sensor_nose_y">نڪ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_x">کاٻي اک جو اندريون ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_y">کاٻي اک جو اندريون ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_x">کاٻي اک جو وچ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_y">کاٻي اک جو وچ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_x">کاٻي اک جو ٻاهريون ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_y">کاٻي اک جو ٻاهريون ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_x">ساڄي اک جو اندريون ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_y">ساڄي اک جو اندريون ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_x">ساڄي اک جو وچ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_y">ساڄي اک جو وچ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_x">ساڄي اک جو ٻاهريون ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_y">ساڄي اک جو ٻاهريون ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_x">کاٻو ڪن x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_y">کاٻو ڪن y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_x">ساڄو ڪن x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_y">ساڄو ڪن y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_x">وات جو کاٻو ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_y">وات جو کاٻو ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_x">وات جو ساڄو ڪنڊو x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_y">وات جو ساڄو ڪنڊو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_x">کاٻو ڪلهو x</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_y">کاٻو ڪلهو y</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_x">ساڄو ڪلهو x</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_y">ساڄو ڪلهو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_x">کاٻي ٺونٺ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_y">کاٻي ٺونٺ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_x">ساڄي ٺونٺ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_y">ساڄي ٺونٺ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_x">کاٻو ڪرائي x</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_y">کاٻو ڪرائي y</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_x">ساڄو ڪرائي x</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_y">ساڄو ڪرائي y</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_x">کاٻي چيچ جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_y">کاٻي چيچ جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_x">ساڄي چيچ جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_y">ساڄي چيچ جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_x">کاٻي آڱر (شهادت) جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_y">کاٻي آڱر (شهادت) جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_x">ساڄي آڱر (شهادت) جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_y">ساڄي آڱر (شهادت) جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_x">کاٻي آڱوٺي جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_y">کاٻي آڱوٺي جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_x">ساڄي آڱوٺي جو جوڙ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_y">ساڄي آڱوٺي جو جوڙ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_x">کاٻو چيلهه x</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_y">کاٻو چيلهه y</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_x">ساڄو چيلهه x</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_y">ساڄو چيلهه y</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_x">کاٻو گوڏو x</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_y">کاٻو گوڏو y</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_x">ساڄو گوڏو x</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_y">ساڄو گوڏو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_x">کاٻو ڳڻو x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_y">کاٻو ڳڻو y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_x">ساڄو ڳڻو x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_y">ساڄو ڳڻو y</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_x">کاٻي کڙي x</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_y">کاٻي کڙي y</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_x">ساڄي کڙي x</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_y">ساڄي کڙي y</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_x">کاٻي پير جون آڱريون x</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_y">کاٻي پير جون آڱريون y</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_x">ساڄي پير جون آڱريون x</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_y">ساڄي پير جون آڱريون y</string>
+    <string formatted="false" name="formula_editor_sensor_text_from_camera">ڪئميرا مان متن</string>
+    <string formatted="false" name="formula_editor_sensor_text_blocks_number">متن جي حصن جو تعداد</string>
+    <string formatted="false" name="formula_editor_function_text_block_x">ڪئميرا مان متن جو حصو x</string>
+    <string formatted="false" name="formula_editor_function_text_block_y">ڪئميرا مان متن جو حصو y</string>
+    <string formatted="false" name="formula_editor_function_text_block_size">ڪئميرا مان متن جي حصي جي سائيز</string>
+    <string formatted="false" name="formula_editor_function_text_block_from_camera">ڪئميرا مان متن جو حصو</string>
+    <string formatted="false" name="formula_editor_function_text_block_language_from_camera">ڪئميرا مان متن جي حصي جي ٻولي</string>
+    <string formatted="false" name="formula_editor_function_text_block_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_get_id_of_detected_object">سڃاتل شيءِ جي ID</string>
+    <string formatted="false" name="formula_editor_function_object_with_id_visible">هن ID واري شيءِ نظر اچي ٿي</string>
+    <string formatted="false" name="formula_editor_intro_title_formula_editor">فارمولا ايڊيٽر</string>
+    <string formatted="false" name="formula_editor_intro_summary_formula_editor">فارمولا ايڊيٽر سان اوهان رياضياتي ۽ منطقي فارمولا ٺاهي سگهو ٿا، جيڪي پنهنجن بلاڪن ۾ استعمال ڪري سگهو ٿا.\n\n“اڳيون” تي ٽيپ ڪري اڳتي وڌو يا “ڇڏيو” سان ٻاهر نڪرو.</string>
+    <string formatted="false" name="formula_editor_intro_title_input_field">ان پٽ جو خانو</string>
+    <string formatted="false" name="formula_editor_intro_summary_input_field">هتي اوهان پنهنجو فارمولا ڏسي سگهو ٿا ۽ ان ۾ ترميم ڪري سگهو ٿا.</string>
+    <string formatted="false" name="formula_editor_intro_title_keyboard">ڪي بورڊ</string>
+    <string formatted="false" name="formula_editor_intro_summary_keyboard">هتي اوهان پنهنجو فارمولا ٺاهي سگهو ٿا، بلڪل ڪيلڪيوليٽر وانگر.</string>
+    <string formatted="false" name="formula_editor_intro_title_compute">حساب ڪريو</string>
+    <string formatted="false" name="formula_editor_intro_summary_compute">پنهنجي فارمولا جو موجوده نتيجو ڏسڻ لاءِ اوهان \"حساب ڪريو\" استعمال ڪري سگهو ٿا.</string>
+    <string formatted="false" name="formula_editor_intro_title_object">خاصيتون</string>
+    <string formatted="false" name="formula_editor_intro_summary_object">هي انهن قدرن جو مجموعو آهي جيڪي اوهان جي موجوده ڪردار يا شيءِ جون خاصيتون بيان ڪن ٿا، مثال طور x ۽ y ڪوآرڊينيٽ، يا موجوده رفتار.</string>
+    <string formatted="false" name="formula_editor_intro_title_functions">فنڪشن</string>
+    <string formatted="false" name="formula_editor_intro_summary_functions">ڪيلڪيوليٽر وانگر فارمولا ايڊيٽر به گهڻا رياضياتي فنڪشن ڏئي ٿو.\nهتي اوهان کي \"sin\" ۽ \"cos\" جهڙا ٽڪنڊي (ٽرگنوميٽري) فنڪشن، بي ترتيب انگ ٺاهيندڙ، ۽ متن ۽ فهرست جا فنڪشن ملندا.</string>
+    <string formatted="false" name="formula_editor_intro_title_logic">منطق</string>
+    <string formatted="false" name="formula_editor_intro_summary_logic">منطق قدرن جي ڀيٽ ڪرڻ ۽ منطقي فارمولن کي گڏ ڪرڻ لاءِ استعمال ٿئي ٿي.\nقدرن جي ڀيٽ لاءِ اوهان \"&gt;\" (کان وڏو) يا \"=\" (برابر) جهڙا منطقي عمل استعمال ڪري سگهو ٿا.\nمنطقي فارمولن کي گڏ ڪرڻ لاءِ اوهان \"۽\"، \"يا\" ۽ \"نه\" جهڙا منطقي عمل استعمال ڪري سگهو ٿا.</string>
+    <string formatted="false" name="formula_editor_intro_title_device">سينسر</string>
+    <string formatted="false" name="formula_editor_intro_summary_device">\"سينسر\" ۾ اوهان کي اها معلومات ملي ٿي جيڪا اوهان جي ڊوائيس رڪارڊ ڪري ٿي.\nمثال طور، اوهان جي ڊوائيس جو جھڪاءُ، يا اوهان جي آسپاس آواز جي بلندي.</string>
+    <string formatted="false" name="formula_editor_intro_title_data">ڊيٽا</string>
+    <string formatted="false" name="formula_editor_intro_summary_data">اوهان جي پروجيڪٽ ۾ استعمال ٿيندڙ متغير ۽ فهرستون هتي ملن ٿيون. \nاوهان انهن کي آسانيءَ سان پنهنجي فارمولا ۾ داخل ڪري سگهو ٿا، يا نوان شامل ڪري سگهو ٿا.</string>
+    <string formatted="false" name="formula_editor_listening_language_sensor">ٻڌڻ جي ٻولي</string>
+    <string formatted="false" name="formula_editor_speech_recognition">ڳالهائڻ جي سڃاڻپ</string>
+    <string formatted="false" name="camera_error_text_detection">متن جي سڃاڻپ ۾ ڪو مسئلو ٿيو. ٿي سگهي ٿو ته ڪجهه حصا اڃا پس منظر ۾ ڊائونلوڊ ٿي رهيا هجن. مهرباني ڪري پڪ ڪريو ته اوهان انٽرنيٽ سان ڳنڍيل آهيو ۽ پوءِ ٻيهر ڏسو.</string>
+    <string formatted="false" name="warning_formula_recognized">اوهان اهڙو متن داخل ڪيو آهي جيڪو فارمولا جهڙو لڳي ٿو. جيڪڏهن اوهان فنڪشن، سينسر، متغير ۽ فارمولا جا ٻيا عنصر استعمال ڪرڻ چاهيو ٿا ته مهرباني ڪري انهن کي فارمولا ايڊيٽر جي بٽڻن ذريعي چونڊيو.</string>
+    <!--  -->
+    <!-- Brick Data Editor Strings -->
+    <string formatted="false" name="brick_show_variable">متغير ڏيکاريو:</string>
+    <string formatted="false" name="brick_hide_variable">متغير لڪايو:</string>
+    <string formatted="false" name="brick_show_variable_position">هن جاءِ تي:</string>
+    <string formatted="false" name="brick_show_variable_size">سائيز:</string>
+    <string formatted="false" name="brick_show_variable_color">رنگ:</string>
+    <string formatted="false" name="brick_show_variable_aligned">ترتيب:</string>
+    <string formatted="false" name="brick_show_variable_aligned_centered">وچ ۾</string>
+    <string formatted="false" name="brick_show_variable_aligned_left">کاٻي</string>
+    <string formatted="false" name="brick_show_variable_aligned_right">ساڄي</string>
+    <string formatted="false" name="brick_context_dialog_pick_color">رنگ چونڊيو</string>
+    <string formatted="false" name="brick_context_dialog_pick_note">سُر چونڊيو</string>
+    <!-- -->
+    <!-- Camera related strings -->
+    <string formatted="false" name="brick_video">ڪئميرا:</string>
+    <string formatted="false" name="video_brick_camera_on">چالو ڪريو</string>
+    <string formatted="false" name="video_brick_camera_off">بند ڪريو</string>
+    <string formatted="false" name="brick_choose_camera">هي ڪئميرا استعمال ڪريو:</string>
+    <string formatted="false" name="choose_camera_front">اڳيون</string>
+    <string formatted="false" name="choose_camera_back">پويون</string>
+    <string formatted="false" name="camera_error_generic">ڪئميرا استعمال ڪندي ڪجهه غلط ٿي ويو.</string>
+    <string formatted="false" name="camera_error_face_detection">چهري جي سڃاڻپ ۾ ڪو مسئلو ٿيو. ٿي سگهي ٿو ته ڪجهه حصا اڃا پس منظر ۾ ڊائونلوڊ ٿي رهيا هجن. مهرباني ڪري پڪ ڪريو ته اوهان انٽرنيٽ سان ڳنڍيل آهيو ۽ پوءِ ٻيهر ڏسو.</string>
+    <!-- -->
+    <!-- Cast strings -->
+    <string formatted="false" name="cast_gamepad_A">A</string>
+    <string formatted="false" name="cast_gamepad_B">B</string>
+    <string formatted="false" name="cast_gamepad_up">مٿي</string>
+    <string formatted="false" name="cast_gamepad_down">هيٺ</string>
+    <string formatted="false" name="cast_gamepad_left">کاٻي</string>
+    <string formatted="false" name="cast_gamepad_right">ساڄي</string>
+    <string formatted="false" name="cast_error_not_connected_msg">مهرباني ڪري پهرين پنهنجي Chromecast سان ڳنڍيو</string>
+    <string formatted="false" name="cast_error_cast_bricks_in_no_cast_project">اوهان جو پروجيڪٽ Chromecast بلاڪ استعمال ڪري ٿو ۽ ان کي هن ڊوائيس تي شروع نٿو ڪري سگهجي</string>
+    <string formatted="false" name="cast_device_selector_dialog_title">هتي ڪاسٽ ڪريو</string>
+    <string formatted="false" name="cast_button_menu_item_title">ڪاسٽ بٽڻ</string>
+    <string formatted="false" name="cast_ready_to_cast">ڪاسٽ لاءِ تيار:</string>
+    <string formatted="false" name="cast_enable_cast_feature">Chromecast فيچر غير فعال آهن. مهرباني ڪري سيٽنگن ۾ ڪاسٽ فيچر فعال ڪريو.</string>
+    <string formatted="false" name="cast_searching_for_cast_devices">Chromecast ڊوائيسون ڳولهيون پيون وڃن</string>
+    <string formatted="false" name="cast_trouble_finding_devices_tip">.\nاوهان کي پنهنجي ڊوائيس نظر نٿي اچي؟ پنهنجي ڊوائيس جو Wi-Fi بند ڪري ٻيهر چالو ڪري ڏسو.</string>
+    <string formatted="false" name="cast_connection_timout_msg">ڪنيڪشن جو وقت ختم ٿي ويو. مهرباني ڪري ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="cast_screen_pause_text">روڪيل</string>
+    <!-- -->
+    <string formatted="false" name="deletion_alert_title">ڊاهيو؟</string>
+    <string formatted="false" name="deletion_alert_text">اهڙو متغير يا فهرست ڊاهڻ سان، جيڪو اڃا استعمال ۾ هجي، غلطيون ٿي سگهن ٿيون. اوهان هي واپس نه ڪري سگهندا!</string>
+    <!-- Upload progress dialog -->
+    <string formatted="false" name="progress_upload_dialog_message">اوهان جو پروجيڪٽ ايپ جي شيئرنگ سائيٽ تي اپلوڊ ٿئي ٿو، جتي ٻيا ان کي استعمال ۽ ڊائونلوڊ ڪري سگهن ٿا. اوهان پنهنجو پروجيڪٽ هڪ الڳ ايپ طور به ڊائونلوڊ ڪري سگهو ٿا.</string>
+    <string formatted="false" name="progress_upload_dialog_failed">اپلوڊ ناڪام ٿيو. اپلوڊ جي سهولت هن وقت موجود ناهي. مهرباني ڪري پوءِ ٻيهر ڪوشش ڪريو.</string>
+    <string formatted="false" name="progress_upload_dialog_show_program">پروجيڪٽ ڏيکاريو</string>
+    <!--  -->
+    <!-- unchanged upload dialog -->
+    <string formatted="false" name="unchanged_upload_warning">جيڪو پروجيڪٽ اوهان اپلوڊ ڪرڻ جي ڪوشش ڪري رهيا آهيو، اهو ڪميونٽي پليٽ فارم تي بلڪل ساڳئي صورت ۾ اڳ ۾ ئي موجود آهي. پنهنجو ريمڪس ڪيل پروجيڪٽ اپلوڊ ڪرڻ کان اڳ مهرباني ڪري ان ۾ تبديلي ڪريو، بهتر آهي ته ان کي وڌيڪ سٺو بڻائي.</string>
+    <string formatted="false" name="unchanged_upload_info">مهرباني ڪري ڪميونٽي سائيٽ جي ڪريڊٽس واري حصي ۾ يا پروجيڪٽ جي آپشنن ۾ اصل ليکڪ لاءِ ڪجهه سٺا لفظ لکڻ تي غور ڪريو. ياد رکو ته اوهان جي ڪامياب اپلوڊ کانپوءِ ان يوزر کي نوٽيفڪيشن ملندو.</string>
+    <string formatted="false" name="unchanged_upload_url">ريمڪس بابت وڌيڪ ڄاڻڻ لاءِ مهرباني ڪري %1s ڏسو.</string>
+    <!-- -->
+    <!-- Snackbar hints -->
+    <string formatted="false" name="got_it">سمجهي ويس</string>
+    <string formatted="false" name="preference_description_hints">اشارا ڏيکارڻ لاءِ فعال ڪريو</string>
+    <string formatted="false" name="preference_title_enable_hints">اشارا ڏيکاريو</string>
+    <string formatted="false" name="hint_category">سڀ بلاڪ زمرن ۾ ورهايل آهن. جيڪو زمرو اوهان ڳولي رهيا آهيو، اهو چونڊيو.</string>
+    <string formatted="false" name="hint_bricks">پنهنجي اسڪرپٽ ۾ بلاڪ شامل ڪرڻ لاءِ، جيڪو بلاڪ استعمال ڪرڻ چاهيو ٿا، ان تي ٽيپ ڪريو.</string>
+    <string formatted="false" name="hint_scripts">اسڪرپٽ اوهان جي ڪردار يا شيءِ جو رويو طئي ڪري ٿو. اسڪرپٽ ۾ بلاڪ شامل ڪرڻ لاءِ \"+\" نشان تي ٽيپ ڪريو.</string>
+    <string formatted="false" name="hint_looks">هتي اوهان کي پنهنجي ڪردار يا شيءِ جا مختلف روپ ملندا. نئون روپ شامل ڪرڻ لاءِ \"+\" نشان تي ٽيپ ڪريو.</string>
+    <string formatted="false" name="hint_sounds">هتي اوهان پنهنجي ڪردار يا شيءِ ۾ نوان آواز شامل ڪري سگهو ٿا. انهن کي وڄائڻ لاءِ \"آواز\" زمري جو ڪو بلاڪ استعمال ڪرڻ ياد رکو.</string>
+    <string formatted="false" name="hint_objects">اوهان جو پروجيڪٽ مختلف ڪردارن ۽ شين تي مشتمل آهي، جيڪي هڪ ٻئي سان لاڳاپو رکي سگهن ٿا. نئون ڪردار يا شيءِ شامل ڪرڻ لاءِ \"+\" نشان تي ٽيپ ڪريو.</string>
+    <!--  -->
+    <!-- Dialog Disable hints -->
+    <string formatted="false" name="dialog_disable_hints_title">اشارا ڏيکاريو؟</string>
+    <string formatted="false" name="dialog_disable_hints_text">اشارا اوهان کي پنهنجو پهريون پروجيڪٽ ٺاهيندي ڪارآمد معلومات ڏين ٿا.\n\nاشارا ڏيکارڻ يا لڪائڻ سيٽنگن ۾ بدلائي سگهجي ٿو.</string>
+    <string formatted="false" name="dialog_disable_hints_button_hide">لڪايو</string>
+    <string formatted="false" name="dialog_disable_hints_button_show">ڏيکاريو</string>
+    <!--  -->
+    <!-- Crash report dialog -->
+    <!--  -->
+    <!-- Multilingual List -->
+    <string formatted="false" name="device_language">اوهان جي ڊوائيس جي ٻولي</string>
+    <!-- Symbols -->
+    <string formatted="false" name="percent_symbol">%</string>
+    <string formatted="false" name="hertz_symbol">㎐</string>
+    <string formatted="false" name="no_internet_connection">انٽرنيٽ ڪنيڪشن ناهي. پڪ ڪريو ته Wi-Fi يا موبائل ڊيٽا چالو آهي.</string>
+    <string formatted="false" name="edit">ترميم ڪريو</string>
+    <string formatted="false" name="data_value">قدر</string>
+    <string formatted="false" name="category_recently_used">تازو استعمال ٿيل</string>
+    <string formatted="false" name="new_sprite_dialog_place_visually">اسڪرين تي ڏسي رکو</string>
+    <string formatted="false" name="place_visually_text">اوهان کي نئون ڪردار يا شيءِ اسٽيج تي رکڻ لاءِ چيو ويندو.</string>
+    <string formatted="false" name="new_empty_sprite_note">نوٽ: ڪردار يا شيءِ ڪنهن روپ کانسواءِ ٺاهي ويندي.</string>
+    <!-- Information -->
+    <string formatted="false" name="no_variable_selected">ڪو به متغير نه چونڊيو ويو</string>
+    <string formatted="false" name="search">ڳوليو</string>
+    <string formatted="false" name="no_results_found">ڪو به نتيجو نه مليو</string>
+    <string formatted="false" name="query_field_is_empty">ڳولا جو خانو خالي آهي</string>
+    <string formatted="false" name="paste">پيسٽ ڪريو</string>
+    <!-- Particle Effects -->
+    <string formatted="false" name="fade_particle_effect">ذرڙن وارو اثر آهستي آهستي:</string>
+    <string formatted="false" name="particle_effects_fade_in">ظاهر ڪريو</string>
+    <string formatted="false" name="particle_effects_fade_out">غائب ڪريو</string>
+    <string formatted="false" name="turn_particle_effect_additivity">ذرڙن واري اثر جو گڏ ٿيڻ:</string>
+    <string formatted="false" name="particle_effects_additive_on">چالو ڪريو</string>
+    <string formatted="false" name="particle_effects_additive_off">بند ڪريو</string>
+    <string formatted="false" name="set_particle_color_to">ذرڙن جو رنگ هن تي سيٽ ڪريو:</string>
+    <string formatted="false" name="undo_sort">ترتيب ختم ڪريو</string>
+    <string formatted="false" name="sort">ترتيب ڏيو</string>
+    <string formatted="false" name="checkbox">چيڪ باڪس</string>
+    <!-- Shortcut strings -->
+    <string formatted="false" name="pin_to_home_screen">هوم اسڪرين تي پن ڪريو</string>
+    <string formatted="false" name="shortcut_not_supported">هن ڊوائيس تي شارٽ ڪٽ جي سهولت موجود ناهي</string>
+    <string formatted="false" name="project_busy_try_again">پروجيڪٽ مصروف آهي، ٻيهر ڪوشش ڪريو</string>
+    <string formatted="false" name="shortcut_project_not_found">پروجيڪٽ نه مليو، شارٽ ڪٽ غير فعال ڪيو ويو</string>
+    <string formatted="false" name="shortcut_permission_required_message">هن ڊوائيس تي هوم اسڪرين ۾ شارٽ ڪٽ شامل ڪرڻ کان اڳ شارٽ ڪٽ جي اجازت ڏيڻ ضروري آهي. مهرباني ڪري سيٽنگن ۾ اجازت ڏيو.</string>
+    <string formatted="false" name="miui_open_settings">سيٽنگون کوليو</string>
+    <string formatted="false" name="shortcut_already_pinned">هي پروجيڪٽ اڳ ۾ ئي اوهان جي هوم اسڪرين تي پن ٿيل آهي</string>
+    <string formatted="false" name="face_train_title">چهرن جا نالا</string>
+    <string formatted="false" name="face_train_choose_name">فوٽو شامل ڪرڻ لاءِ ڪنهن نالي تي ٽيپ ڪريو</string>
+    <string formatted="false" name="face_train_retrain">چهري جي سڃاڻپ تازه ٿي وئي آهي. هر نالي تي ٽيپ ڪري ان جا فوٽو ٻيهر شامل ڪريو</string>
+    <string formatted="false" name="face_train_add_new_name">نئون نالو شامل ڪريو</string>
+    <string formatted="false" name="face_train_no_names">اڃا ڪو نالو ناهي.</string>
+    <string formatted="false" name="face_train_name_hint">ڪو نالو داخل ڪريو</string>
+    <string formatted="false" name="face_train_name_subtitle">نالو لکو، پوءِ اهي فوٽو چونڊيو جن ۾ رڳو اهو ماڻهو هجي</string>
+    <string formatted="false" name="face_train_delete">ڪو نالو ختم ڪريو</string>
+    <string formatted="false" name="face_train_delete_choose_title">ڪهڙو نالو ختم ڪجي؟</string>
+    <string formatted="false" name="face_train_delete_title">\"%1$s\" ختم ڪجي؟</string>
+    <string formatted="false" name="face_train_progress_title">تربيت جاري آهي</string>
+    <string formatted="false" name="face_train_progress_photo">فوٽو %1$d مان %2$d</string>
+    <string formatted="false" name="face_train_success">ڪاميابيءَ سان تربيت ٿي</string>
+    <string formatted="false" name="face_train_no_face">چونڊيل فوٽوز ۾ ڪو چهرو نه مليو</string>
+    <string formatted="false" name="face_train_several_people">اهي فوٽو چونڊيو جن ۾ رڳو هي ماڻهو هجي</string>
+    <string formatted="false" name="face_train_success_some_skipped">ڪاميابيءَ سان تربيت ٿي. گهڻن ماڻهن وارا فوٽو ڇڏيا ويا</string>
+    <string formatted="false" name="face_train_error">تربيت ناڪام ٿي: %1$s</string>
+    <string formatted="false" name="face_train_no_photos">ڪو فوٽو نه چونڊيو ويو</string>
+    <string formatted="false" name="face_train_no_photo_picker">فوٽو چونڊڻ لاءِ ڪا ايپ نه ملي</string>
+    <string formatted="false" name="face_train_name_rejected">هي نالو استعمال نٿو ٿي سگهي</string>
+    <string formatted="false" name="face_train_not_available">چهري جي سڃاڻپ شروع نه ٿي سگهي</string>
+    <string formatted="false" name="face_train_name_missing">اهو نالو هاڻي فهرست ۾ ناهي</string>
+    <string formatted="false" name="face_train_not_saved">نالا محفوظ نه ٿي سگهيا</string>
+    <string formatted="false" name="face_train_name_line_break">نالي ۾ لائين بريڪ نٿو ٿي سگهي</string>
+</resources>

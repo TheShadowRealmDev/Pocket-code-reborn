@@ -1,0 +1,2083 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General terms -->
+    <string formatted="false" name="stage">Entablado</string>
+    <string formatted="false" name="play">I-play</string>
+    <string formatted="false" name="settings">Mga Setting</string>
+    <string formatted="false" name="redo">I-redo</string>
+    <string formatted="false" name="undo">I-undo</string>
+    <string formatted="false" name="new_option">bago…</string>
+    <string formatted="false" name="edit_option">i-edit…</string>
+    <string formatted="false" name="confirm">Kumpirmahin</string>
+    <string formatted="false" name="ignore">Balewalain</string>
+    <string formatted="false" name="cancel">Kanselahin</string>
+    <string formatted="false" name="save">I-save</string>
+    <string formatted="false" name="help">Tulong</string>
+    <string formatted="false" name="discard">I-discard</string>
+    <string formatted="false" name="next">Susunod</string>
+    <string formatted="false" name="ok">OK</string>
+    <string formatted="false" name="done">Tapos na</string>
+    <string formatted="false" name="close">Isara</string>
+    <string formatted="false" name="assistant">Assistant</string>
+    <string formatted="false" name="yes">Oo</string>
+    <string formatted="false" name="no">Hindi</string>
+    <string formatted="false" name="once">Isang beses</string>
+    <string formatted="false" name="always">Palagi</string>
+    <string formatted="false" name="deny">Huwag payagan</string>
+    <string formatted="false" name="do_not_show_again">HUWAG NANG IPAKITA ULI</string>
+    <string formatted="false" name="accept">Tanggapin</string>
+    <string formatted="false" name="decline">Tanggihan</string>
+    <string formatted="false" name="select_all">Piliin lahat</string>
+    <string formatted="false" name="deselect_all">Alisin ang pagpili sa lahat</string>
+    <string formatted="false" name="skip">laktawan</string>
+    <string formatted="false" name="warning">Babala</string>
+    <string formatted="false" name="error">Error</string>
+    <string formatted="false" name="loading">Naglo-load…</string>
+    <string formatted="false" name="please_wait">Pakihintay</string>
+    <string formatted="false" name="search_hint">Maghanap</string>
+    <string formatted="false" name="backpack_add">Idagdag sa backpack</string>
+    <string formatted="false" name="share_website_text">share.catrobat.org</string>
+    <!-- Security warning dialog -->
+    <string formatted="false" name="security_warning_dialog_msg">Ang proyektong na-download mo ay nakikinig sa boses mo sa background at nagpapadala rin ng data sa internet. Maaaring hindi ito nakakapinsala at kailangan ito para gumana ang proyekto ayon sa layunin nito. Gayunman, siguraduhin mong ligtas ang mga sinasabi mo habang tumatakbo ang proyekto. Kung may pag-aalinlangan ka, i-delete ang na-download na proyekto. Maaari mo ring i-report ang proyekto sa page nito sa Catrobat community platform kung sigurado kang nakakapinsala ito.</string>
+    <!-- Replace Api dialog -->
+    <string formatted="false" name="api_replacement_dialog_neutral">I-upload nang walang pagbabago</string>
+    <string formatted="false" name="api_replacement_dialog_accept">I-upload nang may pinalitang mga key</string>
+    <string formatted="false" name="api_replacement_dialog_warning">May mga block ang proyekto na kumokonekta sa web, at mukhang may mga API key din ito. Tingnan ang %1s kung bakit maaaring mapanganib ang pag-upload ng mga key na ito.</string>
+    <string formatted="false" name="api_replacement">ilagay dito ang API key</string>
+    <!-- -->
+    <!-- Login/Logout Mechanism -->
+    <string formatted="false" name="loading_check_oauth_token">Sinusuri ang datos ng login…</string>
+    <string formatted="false" name="loading_google_exchange_code">Ipinapalitan ang datos ng Google login…</string>
+    <string formatted="false" name="loading_google_login">Tapos na ang Google login sa aming server…</string>
+    <string formatted="false" name="logout_successful">Matagumpay na naka-log out</string>
+    <string formatted="false" name="degrees">digri</string>
+    <string formatted="false" name="background">Background</string>
+    <string formatted="false" name="landscape">pahiga</string>
+    <string formatted="false" name="portrait">patayo</string>
+    <string formatted="false" name="unknown">hindi alam</string>
+    <string formatted="false" name="disconnect">Idiskonekta</string>
+    <!--  -->
+    <!-- Main Menu -->
+    <string formatted="false" name="main_menu_continue">Ituloy ang proyekto</string>
+    <string formatted="false" name="main_menu_new">Bagong proyekto</string>
+    <string formatted="false" name="main_menu_programs">Mga proyekto</string>
+    <string formatted="false" name="main_menu_help">Tulong</string>
+    <string formatted="false" name="main_menu_web">Catrobat</string>
+    <string formatted="false" name="main_menu_upload">I-upload ang proyekto</string>
+    <string formatted="false" name="main_menu_play">I-play ang proyekto</string>
+    <string formatted="false" name="main_menu_rate_app">I-rate kami!</string>
+    <string formatted="false" name="main_menu_terms_of_use">Mga Tuntunin ng Paggamit at Serbisyo</string>
+    <string formatted="false" name="main_menu_privacy_policy">Patakaran sa Privacy</string>
+    <string formatted="false" name="main_menu_about">Tungkol sa app na ito</string>
+    <string formatted="false" name="main_menu_login">Mag-log in</string>
+    <string formatted="false" name="main_menu_logout">Mag-log out</string>
+    <string formatted="false" name="main_menu_scratch_converter">Scratch converter</string>
+    <string formatted="false" name="main_menu_play_store_not_installed">Hindi makita ang app store</string>
+    <!--  -->
+    <!-- Marketing activity -->
+    <string formatted="false" name="marketing_created_with">Ginawa gamit ang</string>
+    <string formatted="false" name="marketing_app_details">Mga detalye tungkol sa app na ito</string>
+    <string formatted="false" name="marketing_more_on_google_play">Iba pang app sa App store</string>
+    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Naku! Hindi mabuksan ang Huawei AppGallery. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
+    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
+    <!-- NFC activity -->
+    <string formatted="false" name="nfc_activity_title">Mga NFC tag</string>
+    <!-- Settings activity -->
+    <string formatted="false" name="preference_title">Mga Setting</string>
+    <string formatted="false" name="preference_title_language">Wika</string>
+    <string formatted="false" name="preference_description_language">Itakda ang wika ng app</string>
+    <string formatted="false" name="preference_title_web_access">Access sa web</string>
+    <string formatted="false" name="preference_description_web_access">I-edit para magdagdag o mag-alis ng mga pinagkakatiwalaang domain</string>
+    <string formatted="false" name="preference_screen_web_access_title">I-edit ang mga pinagkakatiwalaang domain</string>
+    <string formatted="false" name="preference_title_ai">Extension para sa artificial intelligence (AI)</string>
+    <string formatted="false" name="preference_description_ai">I-enable ang mga AI block at sensor</string>
+    <string formatted="false" name="preference_title_ai_speech_recognition">Pagkilala ng pananalita</string>
+    <string formatted="false" name="preference_description_ai_speech_recognition">I-enable ang mga block at sensor para sa pagkilala ng pananalita</string>
+    <string formatted="false" name="preference_title_ai_speech_synthetization">Pagbuo ng pananalita</string>
+    <string formatted="false" name="preference_description_ai_speech_synthetization">I-enable ang mga block at sensor para sa pagbuo ng pananalita</string>
+    <string formatted="false" name="preference_title_ai_face_detection">Pagtukoy ng mukha</string>
+    <string formatted="false" name="preference_title_ai_face_name_detection">Pagtukoy ng pangalan ng mukha</string>
+    <string formatted="false" name="preference_description_ai_face_detection">I-enable ang mga block at sensor para sa pagtukoy ng mukha</string>
+    <string formatted="false" name="preference_description_ai_face_name_detection">I-enable ang mga block at sensor para sa pagtukoy ng pangalan ng mukha</string>
+    <string formatted="false" name="preference_title_ai_pose_detection">Pagtukoy ng tindig</string>
+    <string formatted="false" name="preference_description_ai_pose_detection">I-enable ang mga block at sensor para sa pagtukoy ng tindig</string>
+    <string formatted="false" name="preference_title_ai_text_recognition">Pagkilala ng teksto</string>
+    <string formatted="false" name="preference_description_ai_text_recognition">I-enable ang mga block at sensor para sa pagkilala ng teksto</string>
+    <string formatted="false" name="preference_title_ai_object_recognition">Pagkilala ng mga bagay</string>
+    <string formatted="false" name="preference_description_ai_object_recognition">I-enable ang mga sensor para sa pagkilala at pagsubaybay ng mga bagay</string>
+    <string formatted="false" name="preference_title_accessibility">Accessibility</string>
+    <string formatted="false" name="preference_description_accessibility">Baguhin ang anyo ng app</string>
+    <string formatted="false" name="preference_title_accessibility_profiles">Mga profile ng accessibility</string>
+    <string formatted="false" name="preference_title_accessibility_profile">Mga nakatakdang profile</string>
+    <string formatted="false" name="preference_title_accessibility_profile_headline">Mga profile</string>
+    <string formatted="false" name="preference_title_accessibility_predefined_profile_headline">Mga nakatakdang profile</string>
+    <string formatted="false" name="preference_description_accessibility_profiles">Pumili ng nakatakdang profile ng accessibility</string>
+    <string formatted="false" name="preference_title_accessibility_text_appearance">Anyo ng teksto</string>
+    <string formatted="false" name="preference_title_accessibility_handling">Paggamit</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_big">Malalaking icon</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons_big">Palakihin ang mga icon.</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_high_contrast">Mga icon na mataas ang contrast</string>
+    <string formatted="false" name="preference_title_accessibility_Brick_icons">Mga icon</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons">Ipakita ang mga icon</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons">Magdagdag ng mga icon sa mga kategorya at block.</string>
+    <string formatted="false" name="preference_title_accessibility_high_contrast">Mataas na contrast</string>
+    <string formatted="false" name="preference_description_accessibility_high_contrast">Taasan ang contrast ng teksto.</string>
+    <string formatted="false" name="preference_description_accessibility_large_text">Palakihin ang teksto.</string>
+    <string formatted="false" name="preference_title_accessibility_large_text">Malaking teksto</string>
+    <string formatted="false" name="preference_title_accessibility_element_spacing">Malaking pagitan ng mga elemento</string>
+    <string formatted="false" name="preference_description_accessibility_element_spacing">Palakihin ang pagitan ng mga elemento sa mga listahan.</string>
+    <string formatted="false" name="preference_title_accessibility_dragndrop_delay">Antala sa drag\'n\'drop</string>
+    <string formatted="false" name="preference_description_accessibility_dragndrop_delay">Antala sa drag\'n\'drop ng mga block.</string>
+    <string formatted="false" name="preference_title_accessibility_beginner_bricks">Mode para sa baguhan</string>
+    <string formatted="false" name="preference_description_accessibility_beginner_bricks">Ipakita lang ang mga simpleng feature.</string>
+    <string formatted="false" name="preference_title_accessibility_font_style">Pumili ng uri ng teksto</string>
+    <string formatted="false" name="accessibility_font_regular">Regular</string>
+    <string formatted="false" name="accessibility_font_serif">Serif</string>
+    <string formatted="false" name="accessibility_font_dyslexic">Para sa dyslexia</string>
+    <string formatted="false" name="accessibility_settings_applied">Nailapat na ang mga pagbabago</string>
+    <string formatted="false" name="preference_access_title_profile_default">Default</string>
+    <string formatted="false" name="preference_access_summary_profile_default">Mga default na setting</string>
+    <string formatted="false" name="preference_access_title_profile_custom">Aking sariling profile</string>
+    <string formatted="false" name="preference_access_summary_profile_custom">Aking mga personal na setting</string>
+    <string formatted="false" name="preference_access_title_profile_argus">Argus</string>
+    <string formatted="false" name="preference_access_summary_profile_argus">Mataas na contrast, karagdagang mga icon</string>
+    <string formatted="false" name="preference_access_title_profile_odin">Odin</string>
+    <string formatted="false" name="preference_access_summary_profile_odin">Malaking teksto, malalaking icon, malaking pagitan ng mga elemento, mataas na contrast</string>
+    <string formatted="false" name="preference_access_title_profile_fenrir">Fenrir</string>
+    <string formatted="false" name="preference_access_summary_profile_fenrir">Malaking pagitan ng mga elemento, antala sa drag\'n\'drop</string>
+    <string formatted="false" name="preference_access_title_profile_tiro">Tiro</string>
+    <string formatted="false" name="preference_access_summary_profile_tiro">Mode para sa baguhan</string>
+    <string name="preference_dialog_use_full_features">Gamitin ang lahat ng feature</string>
+    <string name="preference_dialog_appgallery">AppGallery</string>
+    <string name="preference_dialog_google_play">Google Play</string>
+    <string name="preference_lego_dialog_text">Para magamit ang lahat ng feature ng mga Lego Mindstorms extension, gamitin ang Mindstorms Code EV3 NXT app ng Catrobat.</string>
+    <string name="preference_embroidery_dialog_text">Para magamit ang lahat ng feature ng embroidery extension, gamitin ang Embroidery Designer app ng Catrobat.</string>
+    <string name="preference_phiro_dialog_text">Para magamit ang lahat ng feature ng Phiro robotics extension, gamitin ang Phiro Code app ng Catrobat.</string>
+    <!-- Lego/Drone/Raspi/Chromecast/Embroidery -->
+    <string formatted="false" name="preference_title_enable_quadcopter_bricks">Extension para sa Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_description_quadcopter_bricks">Payagan ang app na kontrolin ang mga Parrot AR.Drone 2.0 quadcopter</string>
+    <string formatted="false" name="preference_title_enable_jumpingsumo_bricks">Extension para sa Parrot Jumping Sumo</string>
+    <string formatted="false" name="preference_description_jumpingsumo_bricks">Payagan ang app na kontrolin ang mga Jumping Sumo robot ng Parrot</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_nxt_bricks">Extension para sa Lego Mindstorms NXT</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_ev3_bricks">Extension para sa Lego Mindstorms EV3</string>
+    <string formatted="false" name="preference_description_mindstorms_nxt_bricks">Payagan ang app na kontrolin ang mga Lego Mindstorms NXT robot</string>
+    <string formatted="false" name="preference_description_mindstorms_ev3_bricks">Payagan ang app na kontrolin ang mga Lego Mindstorms EV3 robot</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors">Mga sensor ng Lego NXT</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors">Mga sensor ng Lego EV3</string>
+    <string formatted="false" name="preference_title_drone_config_properties">Configuration ng Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_title_enable_phiro_bricks">Extension para sa Phiro ng RobotixEdu</string>
+    <string formatted="false" name="preference_description_phiro_bricks">Payagan ang app na kontrolin ang mga Phiro robot ng RobotixEdu</string>
+    <string formatted="false" name="preference_title_enable_arduino_bricks">Extension para sa Arduino</string>
+    <string formatted="false" name="preference_description_arduino_bricks">Payagan ang app na kontrolin ang mga Arduino board</string>
+    <string formatted="false" name="preference_title_enable_embroidery_bricks">Extension para sa pagbuburda</string>
+    <string formatted="false" name="preference_description_embroidery_bricks">Gumawa ng mga disenyo para sa mga makinang pantahi</string>
+    <string formatted="false" name="preference_title_cast_feature_globally_enabled">Extension para sa Chromecast</string>
+    <string formatted="false" name="preference_description_cast_feature_globally_enabled">Ipakita ang button para sa cast at i-enable ang mga cast na proyekto</string>
+    <string formatted="false" name="preference_title_enable_plot_bricks">Extension para sa Plot at Laser</string>
+    <string formatted="false" name="preference_description_plot_bricks">Gumawa ng mga disenyo para sa mga plotter at laser cutter</string>
+    <string formatted="false" name="preference_title_enable_nfc_bricks">Extension para sa Near Field Communication</string>
+    <string formatted="false" name="preference_description_nfc_bricks">Payagan ang app na gumamit ng mga NFC tag sa mga proyekto</string>
+    <string formatted="false" name="preference_title_enable_crash_reports">Pagpapadala ng mga anonymous na ulat ng crash</string>
+    <string formatted="false" name="preference_description_crash_reports">Payagan ang app na awtomatikong magpadala ng mga ulat ng crash</string>
+    <!-- -->
+    <string formatted="false" name="preference_title_enable_raspi_bricks">Extension para sa Raspberry Pi</string>
+    <string formatted="false" name="preference_description_raspi_bricks">Payagan ang app na kontrolin ang mga Raspberry Pi na computer</string>
+    <string formatted="false" name="preference_raspi_enable_bricks">I-enable ang mga block at sensor</string>
+    <string formatted="false" name="preference_raspi_help">Tulong / pagsisimula</string>
+    <string formatted="false" name="preference_raspi_help_summary">Kumuha ng tulong kung paano i-configure ang mga setting ng koneksyon</string>
+    <string formatted="false" name="preference_raspi_host">IP-/host-address ng Raspberry Pi</string>
+    <string formatted="false" name="preference_raspi_port">Port ng Raspberry Pi</string>
+    <!--  -->
+    <string formatted="false" name="preference_title_multiplayer_variables_enabled">Extension para sa multiplayer</string>
+    <string formatted="false" name="preference_description_multiplayer_variables_enabled">Payagan ang app na gumamit ng mga multiplayer variable na ibinabahagi sa pamamagitan ng Bluetooth</string>
+    <string formatted="false" name="preference_title_enable_test_bricks">Extension para sa pagsubok</string>
+    <string formatted="false" name="preference_description_test_bricks">Payagang gumawa ng mga pagsubok</string>
+    <!-- Scratch Converter activity -->
+    <string formatted="false" name="beta">BETA</string>
+    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Naku! Mukhang nawala ang proyekto o maaaring wala ka nang access dito.</string>
+    <string formatted="false" name="error_scratch_project_data_not_available">Naku! Mukhang may ilang bahagi ng proyekto na nawawala. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="error_request_timeout">Naku! Hindi sumagot sa oras ang aming server. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="error_scratch_program_conversion_failed">Naku! Hindi na-convert ang proyekto. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Naku! Hindi na-convert ang %1$s. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="error_scratch_converter_outdated_app_version">Luma na ang bersyon mo ng app na ito. Gumagana lang ang aming Scratch converter sa pinakabagong bersyon. Pakii-update ang app.</string>
+    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Hindi ko mabuksan ang proyektong Scratch na ito. Mukhang kinansela mo ang pag-convert/pag-download ng proyektong Scratch, o pinalitan mo ang pangalan o na-delete mo ang proyekto habang hinihintay ito.</string>
+    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Hindi mo pa mabubuksan ang proyekto. Pakihintay hanggang ma-download ito.</string>
+    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Hindi mo pa mabubuksan ang proyekto. I-download mo muna ito at saka buksan.</string>
+    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Hindi ko ma-convert ang %1$s. Mukhang lumang proyektong Scratch ito mula bago ang %2$s. Sumubok ng iba.</string>
+    <plurals name="error_cannot_convert_more_than_x_programs">
+        <item quantity="one">Hindi ka puwedeng mag-convert ng higit sa %d proyekto nang sabay-sabay. Pakihintay munang matapos ang mga kasalukuyang pag-convert.</item>
+        <item quantity="other">Hindi ka puwedeng mag-convert ng higit sa %d proyekto nang sabay-sabay. Pakihintay munang matapos ang mga kasalukuyang pag-convert.</item>
+    </plurals>
+    <string formatted="false" name="error_cannot_open_failed_scratch_program">Hindi mo mabubuksan ang proyekto dahil hindi ito na-convert nang tama. Subukan mo itong i-convert ulit.</string>
+    <string formatted="false" name="search_failed">Walang nahanap. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="connection_lost_or_closed_by_server">Nawala ang koneksyon sa server.</string>
+    <string formatted="false" name="connection_failed">Hindi ka namin maikonekta sa server ngayon. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="authentication_failed">Mukhang may problema sa koneksyon mo sa serbisyo. Makipag-ugnayan sa Catrobat team.</string>
+    <plurals name="scratch_conversion_scheduled_x">
+        <item quantity="one">Naidagdag ang %d proyektong Scratch sa pila…</item>
+        <item quantity="other">Naidagdag ang %d proyektong Scratch sa pila…</item>
+    </plurals>
+    <string formatted="false" name="scratch_conversion_started">Sinimulang i-convert ang proyektong Scratch…</string>
+    <string formatted="false" name="convert">I-convert</string>
+    <string formatted="false" name="converting">Kino-convert…</string>
+    <string formatted="false" name="status_scheduled">Naka-iskedyul</string>
+    <string formatted="false" name="status_waiting_for_worker">Naghahanap ng bakanteng worker… Pakihintay…</string>
+    <string formatted="false" name="status_started">Nagsimula na…</string>
+    <string formatted="false" name="status_conversion_finished">Tapos na ang pag-convert</string>
+    <plurals name="status_in_progress_x_jobs">
+        <item quantity="one">Kasalukuyang ginagawa: %d trabaho</item>
+        <item quantity="other">Kasalukuyang ginagawa: %d trabaho</item>
+    </plurals>
+    <plurals name="status_completed_x_jobs">
+        <item quantity="one">Natapos: %d trabaho</item>
+        <item quantity="other">Natapos: %d trabaho</item>
+    </plurals>
+    <string formatted="false" name="status_conversion_failed">Hindi nagtagumpay ang pag-convert!</string>
+    <string formatted="false" name="status_downloading">Nagda-download…</string>
+    <string formatted="false" name="status_download_finished">Tapos na ang pag-download.</string>
+    <string formatted="false" name="status_download_canceled">Kinansela ang pag-download!</string>
+    <string formatted="false" name="scratch_programs_in_progress_title">Ginagawa pa</string>
+    <string formatted="false" name="scratch_programs_finished_title">Mga na-convert na proyekto</string>
+    <string formatted="false" name="by_x">ni %1$s</string>
+    <string formatted="false" name="warning_program_visibility">BABALA:\nMukhang pribadong proyekto ito. Puwede mong subukang i-convert ito pero baka hindi ito gumana.</string>
+    <string formatted="false" name="instructions">Mga tagubilin</string>
+    <string formatted="false" name="notes_and_credits">Mga Tala at Pagkilala</string>
+    <string formatted="false" name="shared_at_x">Ibinahagi: %1$s</string>
+    <string formatted="false" name="modified_at_x">Binago: %1$s</string>
+    <string formatted="false" name="remixes">Mga remix</string>
+    <!--  -->
+    <string formatted="false" name="author">May-akda:</string>
+    <string formatted="false" name="screen_size">Laki ng entablado:</string>
+    <string formatted="false" name="mode">Mode:</string>
+    <string formatted="false" name="remix_of">Remix ng:</string>
+    <string formatted="false" name="description_hint">I-tap para magdagdag ng paglalarawan</string>
+    <string formatted="false" name="notes_and_credits_hint">I-tap para magdagdag ng mga tala at pagkilala</string>
+    <!-- ScratchReconvertDialog Strings -->
+    <string formatted="false" name="reconvert_text">Na-convert mo ang proyektong ito %1$s na ang nakalipas.</string>
+    <plurals name="minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minuto</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d oras</item>
+        <item quantity="other">%d oras</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d araw</item>
+        <item quantity="other">%d araw</item>
+    </plurals>
+    <string formatted="false" name="reconvert_dialog_download">I-download ulit ang proyekto</string>
+    <string formatted="false" name="reconvert_dialog_reconvert">I-convert ulit ang proyektong ito</string>
+    <!--  -->
+    <!-- ERRORS -->
+    <!-- Terms of Use and Service Error -->
+    <string formatted="false" name="declined_terms_of_use_and_service_alert">Para magamit ang aming app, kailangang tanggapin ang aming Mga Tuntunin ng Paggamit at Serbisyo. Pero kung hindi ka komportableng gawin ito, puwede mong gamitin ang aming libreng web services sa</string>
+    <string formatted="false" name="wtf_error">May hindi inaasahang error: Hindi ko maibalik ang sample na proyekto.</string>
+    <!-- Project Handling Errors -->
+    <string formatted="false" name="error_copy_project">Nagkaroon ng error habang kinokopya ang proyekto</string>
+    <!-- Dialog Errors -->
+    <string formatted="false" name="name_already_exists">Ginagamit na ang pangalang ito. Pumili ng iba.</string>
+    <string formatted="false" name="name_consists_of_spaces_only">Puro espasyo lang ang inilagay mo sa text field. Maglagay ng teksto na may mga titik, numero o iba pang espesyal na character.</string>
+    <string formatted="false" name="name_empty">Maglagay ng teksto</string>
+    <!-- Recycler View -->
+    <string formatted="false" name="am_empty_list">Wala pang item sa listahang ito. Magdagdag muna.</string>
+    <string formatted="false" name="reject_import">Hindi maidagdag ang aktor o bagay.</string>
+    <string formatted="false" name="am_merge_error">Walang napagsama. Eksaktong 2 proyekto ang kailangang piliin para pagsamahin.</string>
+    <string formatted="false" name="am_backpack">Ilagay sa backpack</string>
+    <string formatted="false" name="am_unpack">Ilabas sa backpack</string>
+    <string formatted="false" name="am_copy">Kopyahin</string>
+    <string formatted="false" name="am_delete">I-delete</string>
+    <string formatted="false" name="am_rename">Palitan ang pangalan</string>
+    <string formatted="false" name="am_convert">I-convert</string>
+    <string formatted="false" name="am_merge">Pagsamahin</string>
+    <string formatted="false" name="dialog_confirm_delete">Hindi mo na ito maa-undo!</string>
+    <string formatted="false" name="list_headline_sprites">Mga aktor at bagay</string>
+    <!-- Options Menu Options -->
+    <string formatted="false" name="backpack">Backpack</string>
+    <string formatted="false" name="copy">Kopyahin</string>
+    <string formatted="false" name="delete">I-delete</string>
+    <string formatted="false" name="rename">Palitan ang pangalan</string>
+    <string formatted="false" name="merge">Pagsamahin</string>
+    <string formatted="false" name="show_details">Ipakita ang mga detalye</string>
+    <string formatted="false" name="hide_details">Itago ang mga detalye</string>
+    <string formatted="false" name="project_options">Mga opsyon ng proyekto</string>
+    <string formatted="false" name="from_local">Idagdag mula sa device</string>
+    <string formatted="false" name="sort_projects">I-sort</string>
+    <string formatted="false" name="unsort_projects">Alisin ang pag-sort</string>
+    <string formatted="false" name="import_from_project">Piliin ang proyektong pagkukunan ng import</string>
+    <!-- New Dialog Titles -->
+    <string formatted="false" name="new_scene_dialog">Bagong eksena</string>
+    <!-- Delete Dialog Titles -->
+    <plurals name="delete_projects">
+        <item quantity="one">I-delete ang proyektong ito?</item>
+        <item quantity="other">I-delete ang mga proyektong ito?</item>
+    </plurals>
+    <plurals name="delete_scenes">
+        <item quantity="one">I-delete ang eksenang ito?</item>
+        <item quantity="other">I-delete ang mga eksenang ito?</item>
+    </plurals>
+    <plurals name="delete_sprites">
+        <item quantity="one">I-delete ang aktor o bagay na ito?</item>
+        <item quantity="other">I-delete ang mga aktor o bagay na ito?</item>
+    </plurals>
+    <plurals name="delete_looks">
+        <item quantity="one">I-delete ang itsurang ito?</item>
+        <item quantity="other">I-delete ang mga itsurang ito?</item>
+    </plurals>
+    <plurals name="delete_sounds">
+        <item quantity="one">I-delete ang tunog na ito?</item>
+        <item quantity="other">I-delete ang mga tunog na ito?</item>
+    </plurals>
+    <plurals name="delete_nfc_tags">
+        <item quantity="one">I-delete ang tag na ito?</item>
+        <item quantity="other">I-delete ang mga tag na ito?</item>
+    </plurals>
+    <plurals name="delete_scripts">
+        <item quantity="one">I-delete ang script na ito?</item>
+        <item quantity="other">I-delete ang mga script na ito?</item>
+    </plurals>
+    <!-- Dialog Labels -->
+    <string formatted="false" name="project_name_label">Pangalan ng proyekto</string>
+    <string formatted="false" name="scene_name_label">Pangalan ng eksena</string>
+    <string formatted="false" name="sprite_name_label">Pangalan ng aktor o bagay</string>
+    <string formatted="false" name="sprite_group_name_label">Pangalan ng grupo</string>
+    <string formatted="false" name="script_group_label">Pangalan ng grupo ng script</string>
+    <string formatted="false" name="look_name_label">Pangalan ng itsura</string>
+    <string formatted="false" name="sound_name_label">Pangalan ng tunog</string>
+    <string formatted="false" name="nfc_tag_name_label">Pangalan ng NFC tag</string>
+    <string formatted="false" name="string_label">Teksto</string>
+    <string formatted="false" name="data_label">Pangalan</string>
+    <string formatted="false" name="keyword_label">Maghanap</string>
+    <string formatted="false" name="html_label">Maglagay ng HTML na teksto</string>
+    <string formatted="false" name="Image_format_not_supported">Hindi suportado ang format ng larawan</string>
+    <string formatted="false" name="import_conflicting_variables">Hindi maidagdag ang aktor o bagay.</string>
+    <string formatted="false" name="import_conflicting_variables_reason">Ang dahilan ay nagkakasalungat ang mga sumusunod na pangalan ng variable o listahan, dahil ginagamit ang mga ito para sa lahat ng aktor at bagay at ginagamit din ang parehong pangalan para sa isang aktor o bagay lang:</string>
+    <string formatted="false" name="import_conflicting_variables_try_again">Palitan ang pangalan ng isa sa mga variable o listahang ito at subukan ulit.</string>
+    <!-- Details -->
+    <string formatted="false" name="project_details">Huling pag-access: %s, laki: %s</string>
+    <string formatted="false" name="last_access_today">ngayon, %s</string>
+    <string formatted="false" name="scene_details">Mga aktor at bagay: %d, mga itsura: %d, mga tunog: %d</string>
+    <string formatted="false" name="sprite_details">Mga block: %d, mga itsura: %d, mga tunog: %d</string>
+    <string formatted="false" name="look_details">Resolution: %s, laki: %s</string>
+    <string formatted="false" name="sound_duration">Tagal: %s</string>
+    <string formatted="false" name="sound_details">Tagal: %s, laki: %s</string>
+    <!--  -->
+    <!-- Rename Dialog Titles -->
+    <string formatted="false" name="rename_project">Palitan ang pangalan ng proyekto</string>
+    <string formatted="false" name="rename_scene_dialog">Palitan ang pangalan ng eksena</string>
+    <string formatted="false" name="rename_sprite_dialog">Palitan ang pangalan ng aktor o bagay</string>
+    <string formatted="false" name="rename_look_dialog">Palitan ang pangalan ng itsura</string>
+    <string formatted="false" name="rename_sound_dialog">Palitan ang pangalan ng tunog</string>
+    <string formatted="false" name="rename_nfctag_dialog">Palitan ang pangalan ng NFC tag</string>
+    <string formatted="false" name="rename_data_dialog">Palitan ang pangalan</string>
+    <!-- New Script Group Dialog -->
+    <string formatted="false" name="new_group">Bagong grupo</string>
+    <string formatted="false" name="default_group_name">Grupo</string>
+    <!-- New Scene Menu -->
+    <string formatted="false" name="new_scene">Bagong eksena</string>
+    <!-- Action Toasts -->
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_empty">Walang laman ang backpack. Walang mailalabas.</string>
+    <plurals name="packed_scenes">
+        <item quantity="one">Nailagay sa backpack ang %d eksena.</item>
+        <item quantity="other">Nailagay sa backpack ang %d eksena.</item>
+    </plurals>
+    <plurals name="packed_sprites">
+        <item quantity="one">Nailagay sa backpack ang %d aktor o bagay.</item>
+        <item quantity="other">Nailagay sa backpack ang %d aktor o bagay.</item>
+    </plurals>
+    <plurals name="packed_looks">
+        <item quantity="one">Nailagay sa backpack ang %d itsura.</item>
+        <item quantity="other">Nailagay sa backpack ang %d itsura.</item>
+    </plurals>
+    <plurals name="packed_sounds">
+        <item quantity="one">Nailagay sa backpack ang %d tunog.</item>
+        <item quantity="other">Nailagay sa backpack ang %d tunog.</item>
+    </plurals>
+    <string formatted="false" name="packed_script_group">Nailagay sa backpack ang isang grupo ng script.</string>
+    <!-- Unpack -->
+    <plurals name="unpacked_scenes">
+        <item quantity="one">Nailabas sa backpack ang %d eksena.</item>
+        <item quantity="other">Nailabas sa backpack ang %d eksena.</item>
+    </plurals>
+    <plurals name="unpacked_sprites">
+        <item quantity="one">Nailabas sa backpack ang %d aktor o bagay.</item>
+        <item quantity="other">Nailabas sa backpack ang %d aktor o bagay.</item>
+    </plurals>
+    <plurals name="unpacked_looks">
+        <item quantity="one">Nailabas sa backpack ang %d itsura.</item>
+        <item quantity="other">Nailabas sa backpack ang %d itsura.</item>
+    </plurals>
+    <plurals name="unpacked_sounds">
+        <item quantity="one">Nailabas sa backpack ang %d tunog.</item>
+        <item quantity="other">Nailabas sa backpack ang %d tunog.</item>
+    </plurals>
+    <plurals name="unpacked_scripts">
+        <item quantity="one">Nailabas sa backpack ang %d script.</item>
+        <item quantity="other">Nailabas sa backpack ang %d script.</item>
+    </plurals>
+    <!-- Copy -->
+    <plurals name="copied_scenes">
+        <item quantity="one">Nakopya ang %d eksena.</item>
+        <item quantity="other">Nakopya ang %d eksena.</item>
+    </plurals>
+    <plurals name="copied_sprites">
+        <item quantity="one">Nakopya ang %d aktor o bagay.</item>
+        <item quantity="other">Nakopya ang %d aktor o bagay.</item>
+    </plurals>
+    <plurals name="copied_looks">
+        <item quantity="one">Nakopya ang %d itsura.</item>
+        <item quantity="other">Nakopya ang %d itsura.</item>
+    </plurals>
+    <plurals name="copied_sounds">
+        <item quantity="one">Nakopya ang %d tunog.</item>
+        <item quantity="other">Nakopya ang %d tunog.</item>
+    </plurals>
+    <plurals name="copied_nfc_tags">
+        <item quantity="one">Nakopya ang %d NFC tag.</item>
+        <item quantity="other">Nakopya ang %d NFC tag.</item>
+    </plurals>
+    <!-- Delete -->
+    <plurals name="deleted_projects">
+        <item quantity="one">Na-delete ang %d proyekto.</item>
+        <item quantity="other">Na-delete ang %d proyekto.</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="one">Na-delete ang %d eksena.</item>
+        <item quantity="other">Na-delete ang %d eksena.</item>
+    </plurals>
+    <plurals name="deleted_sprites">
+        <item quantity="one">Na-delete ang %d aktor o bagay.</item>
+        <item quantity="other">Na-delete ang %d aktor o bagay.</item>
+    </plurals>
+    <plurals name="deleted_looks">
+        <item quantity="one">Na-delete ang %d itsura.</item>
+        <item quantity="other">Na-delete ang %d itsura.</item>
+    </plurals>
+    <plurals name="deleted_sounds">
+        <item quantity="one">Na-delete ang %d tunog.</item>
+        <item quantity="other">Na-delete ang %d tunog.</item>
+    </plurals>
+    <plurals name="deleted_nfc_tags">
+        <item quantity="one">Na-delete ang %d NFC tag.</item>
+        <item quantity="other">Na-delete ang %d NFC tag.</item>
+    </plurals>
+    <plurals name="deleted_scripts">
+        <item quantity="one">Na-delete ang %d script.</item>
+        <item quantity="other">Na-delete ang %d script.</item>
+    </plurals>
+    <plurals name="deleted_Items">
+        <item quantity="one">Na-delete ang %d item.</item>
+        <item quantity="other">Na-delete ang %d item.</item>
+    </plurals>
+    <!-- Imported -->
+    <plurals name="imported_projects">
+        <item quantity="one">Na-import ang %d proyekto.</item>
+        <item quantity="other">Na-import ang %d proyekto.</item>
+    </plurals>
+    <!-- Renamed -->
+    <string formatted="false" name="renamed_project">Napalitan ang pangalan ng proyekto</string>
+    <!--  -->
+    <!-- ProjectListActivity and ProjectListFragment -->
+    <string formatted="false" name="project_list_title">Mga proyekto</string>
+    <string formatted="false" name="last_used">Huling pag-access:</string>
+    <string formatted="false" name="size">Laki:</string>
+    <string formatted="false" name="description">Paglalarawan:</string>
+    <string formatted="false" name="set_description">Itakda ang paglalarawan</string>
+    <string formatted="false" name="notes_and_credits_title">Mga tala at pagkilala:</string>
+    <string formatted="false" name="set_notes_and_credits">Itakda ang mga tala at pagkilala</string>
+    <string formatted="false" name="details_date_today">Ngayon</string>
+    <string formatted="false" name="import_project">I-import ang proyekto</string>
+    <string formatted="false" name="export_project">I-export ang proyekto</string>
+    <string formatted="false" name="error_import_project">Nagkaproblema habang ini-import ang mga proyekto.</string>
+    <string formatted="false" name="no_projects_selected">Walang napiling proyekto para i-import</string>
+    <string formatted="false" name="only_select_catrobat_files">Mga file ng proyekto lang ang piliin</string>
+    <string formatted="false" name="error_no_files_found">Walang nahanap na file ng proyekto.</string>
+    <string formatted="false" name="import_sprite_from_project_launcher">Mag-import ng bagay mula sa proyekto sa device</string>
+    <!-- ProjectOptionsFragment -->
+    <string formatted="false" name="project_options_description">Paglalarawan</string>
+    <string formatted="false" name="project_options_notes_and_credits">Mga tala at pagkilala</string>
+    <string formatted="false" name="project_options_tags">Mga tag</string>
+    <string formatted="false" name="project_options_aspect_ratio">Panatilihin ang orihinal na aspect ratio</string>
+    <string formatted="false" name="project_options_more_details">Mga katangian ng proyekto</string>
+    <string formatted="false" name="project_options_delete_project">I-delete ang proyekto</string>
+    <!-- ScriptListFragment -->
+    <string formatted="false" name="fragment_script_text_description">I-tap ang \"+\" para magdagdag ng mga script</string>
+    <!--  -->
+    <!-- SpriteListFragment -->
+    <string formatted="false" name="fragment_sprite_text_description">I-tap ang \"+\" para magdagdag ng mga aktor o bagay</string>
+    <string formatted="false" name="default_sprite_name">Aking aktor o bagay</string>
+    <!--  -->
+    <!-- LookListFragment -->
+    <string formatted="false" name="fragment_look_text_description">I-tap ang \"+\" para magdagdag ng mga itsura</string>
+    <string formatted="false" name="select_look_from_gallery">Pumili ng larawan</string>
+    <string formatted="false" name="select_look_from_camera">Pumili ng litrato</string>
+    <!--  -->
+    <!-- SoundListFragment -->
+    <string formatted="false" name="fragment_sound_text_description">I-tap ang \"+\" para magdagdag ng mga tunog</string>
+    <string formatted="false" name="sound_select_source">Pumili ng tunog</string>
+    <!--  -->
+    <!-- NfcTagListFragment -->
+    <string formatted="false" name="fragment_nfctag_text_description">Mag-scan ng mga NFC tag para idagdag ang mga ito</string>
+    <string formatted="false" name="ndef_record_label">bilang uri ng record</string>
+    <string formatted="false" name="brick_set_nfc_tag">Hintayin ang susunod na NFC tag para sulatan</string>
+    <string formatted="false" name="brick_set_nfc_tag_default_value">www.catrobat.org</string>
+    <string formatted="false" name="default_tag_name">NFC tag</string>
+    <string formatted="false" name="tnf_empty">Walang laman</string>
+    <string formatted="false" name="tnf_external_type">Panlabas na uri</string>
+    <string formatted="false" name="tnf_mime_media">Teksto</string>
+    <string formatted="false" name="tnf_well_known_http">HTTP</string>
+    <string formatted="false" name="tnf_well_known_https">HTTPS</string>
+    <string formatted="false" name="tnf_well_known_tel">Numero ng telepono</string>
+    <string formatted="false" name="tnf_well_known_sms">SMS</string>
+    <string formatted="false" name="tnf_well_known_mailto">E-mail</string>
+    <!--  -->
+    <!-- DataListFragment -->
+    <string formatted="false" name="multiplayer_vars_headline">Mga variable para sa mga nakakonektang device</string>
+    <string formatted="false" name="global_vars_headline">Mga variable para sa lahat ng aktor at bagay</string>
+    <string formatted="false" name="local_vars_headline">Mga variable para lang sa aktor o bagay na ito</string>
+    <string formatted="false" name="global_lists_headline">Mga listahan para sa lahat ng aktor at bagay</string>
+    <string formatted="false" name="local_lists_headline">Mga listahan para lang sa aktor o bagay na ito</string>
+    <string formatted="false" name="fragment_data_text_description">I-tap ang \"+\" para magdagdag ng\nmga variable o listahan</string>
+    <plurals name="user_defined_brick_input_headline">
+        <item quantity="one">Input para sa block na ito</item>
+        <item quantity="other">Mga input para sa block na ito</item>
+    </plurals>
+    <!-- NewDataDialog -->
+    <string formatted="false" name="new_data_for_all_sprites">Para sa lahat ng aktor, bagay at clone sa lahat ng eksena</string>
+    <string formatted="false" name="new_data_for_this_sprite_only">Para lang sa aktor o bagay na ito, o sa isa sa mga clone nito</string>
+    <string formatted="false" name="new_data_for_connected_devices">Para sa lahat ng aktor, bagay at clone sa lahat ng eksena ng mga proyekto sa mga nakakonektang multiplayer device</string>
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_title">Iyong backpack</string>
+    <string formatted="false" name="actor_object_title">Mga aktor at bagay</string>
+    <string formatted="false" name="pack">Ilagay sa backpack</string>
+    <string formatted="false" name="unpack">Ilabas sa backpack</string>
+    <!--  -->
+    <!-- NewProjectDialog -->
+    <string name="new_project_title">Gumawa ng proyekto</string>
+    <string formatted="false" name="new_project_dialog_example_project">Halimbawang proyekto</string>
+    <string name="new_project_dialog_portrait">Patayo</string>
+    <string name="new_project_dialog_landscape">Pahiga</string>
+    <string name="new_project_dialog_cast">Cast</string>
+    <!--  -->
+    <!-- NewMergedProjectDialog -->
+    <string formatted="false" name="new_merge_project_dialog_title">Pinagsamang proyekto</string>
+    <string formatted="false" name="merging_project_text">Hindi pa mapagsasama ang dalawang proyektong ito</string>
+    <!--  -->
+    <!-- NewSpriteDialog -->
+    <string formatted="false" name="new_sprite_dialog_title">Bagong aktor o bagay</string>
+    <!--  -->
+    <!-- NewLookDialog -->
+    <string formatted="false" name="new_look_dialog_title">Magdagdag ng itsura</string>
+    <string formatted="false" name="add_look_from_camera">Camera</string>
+    <string formatted="false" name="add_look_object_library">Library</string>
+    <string formatted="false" name="add_look_draw_new_image">Gumuhit</string>
+    <string formatted="false" name="add_look_choose_image">Gallery</string>
+    <string formatted="false" name="add_look_media_library">Mga itsura</string>
+    <string formatted="false" name="add_look_from_local_project">Mga proyekto sa device</string>
+    <string name="add_look_empty_object">Walang lamang bagay</string>
+    <string name="add_look_actors_and_object">Mga aktor at bagay sa device</string>
+    <!--  -->
+    <!-- NewSoundDialog -->
+    <string formatted="false" name="new_sound_dialog_title">Magdagdag ng tunog</string>
+    <string formatted="false" name="add_sound_from_recorder">Mag-record ng tunog</string>
+    <string formatted="false" name="add_sound_choose_file">Pumili ng file</string>
+    <string formatted="false" name="add_sound_music">Gumawa ng musika</string>
+    <string formatted="false" name="add_sound_choose_sound">Mga tunog</string>
+    <!-- NotePickerDialog -->
+    <string formatted="false" name="note_picker_title">Pumili ng nota</string>
+    <!--  -->
+    <!-- Rating Dialog -->
+    <string formatted="false" name="rating_dialog_title">I-rate ang app</string>
+    <string formatted="false" name="rating_google_play_dialog_text">Kung nag-e-enjoy ka sa app na ito, i-rate mo kami sa App store.</string>
+    <string formatted="false" name="rating_dialog_rate_now">Ngayon</string>
+    <string formatted="false" name="rating_dialog_rate_later">Mamaya</string>
+    <string formatted="false" name="rating_dialog_rate_never">Hindi kailanman</string>
+    <!--  -->
+    <!-- Terms of Use Dialog -->
+    <string formatted="false" name="dialog_terms_of_use_title">Mga Tuntunin ng Paggamit at Serbisyo</string>
+    <string formatted="false" name="dialog_terms_of_use_info">Para mapayagan kang gamitin ang mga app at iba pang serbisyo ng Catrobat project, kailangan mong sumang-ayon sa aming Mga Tuntunin ng Paggamit at Serbisyo. Kailangan mong mahigpit na sundin ang mga tuntuning ito kapag ginagamit mo ang aming mga app at iba pang serbisyo. Tingnan ang link sa ibaba para sa eksaktong pagkakasulat ng mga ito.\n</string>
+    <string formatted="false" name="dialog_terms_of_use_link_text">Mga Tuntunin ng Paggamit at Serbisyo</string>
+    <!--  -->
+    <!-- Privacy Policy -->
+    <string formatted="false" name="disclaimer_privacy_police_header_headline">Maligayang pagdating!</string>
+    <string formatted="false" name="disclaimer_privacy_policy_header">Para magamit ang app na ito, tanggapin ang aming</string>
+    <!-- -->
+    <!-- About Dialog -->
+    <string formatted="false" name="dialog_about_title">Tungkol sa app na ito</string>
+    <string formatted="false" name="dialog_about_license_info">Nag-aalok ang app na ito ng coding environment at interpreter para sa visual programming language na Catrobat.\n Ang source code ng app na ito ay pangunahing lisensyado sa ilalim ng GNU AGPL v3 license. Para sa iba pang detalye tungkol sa lisensya, tingnan ang link sa ibaba.\n</string>
+    <string formatted="false" name="dialog_about_license_link_text">Lisensya ng source code</string>
+    <string formatted="false" name="dialog_about_catrobat_link_text">Tungkol sa Catrobat</string>
+    <string formatted="false" name="dialog_about_catrobat_language_version">Bersyon ng Catrobat language</string>
+    <string formatted="false" name="dialog_about_version">bersyon:</string>
+    <!--  -->
+    <!-- NetworkAlertDialog -->
+    <string formatted="false" name="error_no_network_title">Walang network</string>
+    <!-- UploadProjectDialog -->
+    <string formatted="false" name="upload_project_dialog_title">I-upload ang proyekto</string>
+    <string formatted="false" name="upload_description">Paglalarawan:</string>
+    <string formatted="false" name="upload_notes_and_credits">Mga tala at pagkilala:</string>
+    <string formatted="false" name="upload_notes_and_credits_explanation">Paano mo ginawa ang proyektong ito? Gumamit ka ba ng mga ideya, script o artwork ng ibang tao? Pasalamatan mo sila rito.</string>
+    <string formatted="false" name="upload_tag_dialog_title">Pumili ng hanggang tatlong kategorya</string>
+    <string formatted="false" name="upload_tags_maximum_error">Hindi puwedeng pumili ng higit sa 3 tag.</string>
+    <!-- Save Project to External Storage -->
+    <string formatted="false" name="save_to_external_storage_button">I-export ang proyekto</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_pending">Sine-save ang proyekto sa external storage.</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_open">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_open">"Na-save ang proyekto sa %1$s"</string>
+    <string formatted="false" name="save_project_to_external_storage_io_exception_message">Hindi na-save ang proyekto, kulang ang available na memory!</string>
+    <!--  -->
+    <!-- SoundRecorderActivity -->
+    <string formatted="false" name="soundrecorder_name">Pang-record ng tunog</string>
+    <string formatted="false" name="soundrecorder_error">Hindi nagtagumpay ang pag-record ng tunog</string>
+    <string formatted="false" name="soundrecorder_recorded_filename">recording</string>
+    <string formatted="false" name="soundrecorder_text_view">I-tap ang icon sa itaas para simulan at ihinto ang pag-record.</string>
+    <!--  -->
+    <!-- Brick context dialog -->
+    <string formatted="false" name="brick_context_dialog_move_brick">Ilipat ang block</string>
+    <string formatted="false" name="brick_context_dialog_move_script">Ilipat ang script</string>
+    <string formatted="false" name="brick_context_dialog_move_definition">Ilipat ang depinisyong ito</string>
+    <string formatted="false" name="brick_context_dialog_delete_brick">I-delete ang block</string>
+    <string formatted="false" name="brick_context_dialog_copy_brick">Kopyahin ang block</string>
+    <string formatted="false" name="brick_context_dialog_copy_script">Kopyahin ang script</string>
+    <string formatted="false" name="brick_context_dialog_formula_edit_brick">I-edit ang formula</string>
+    <string formatted="false" name="brick_context_dialog_delete_script">I-delete ang script</string>
+    <string formatted="false" name="brick_context_dialog_delete_definition">I-delete ang depinisyong ito</string>
+    <string formatted="false" name="brick_context_dialog_comment_in">I-enable ang block</string>
+    <string formatted="false" name="brick_context_dialog_comment_out">I-disable ang block</string>
+    <string formatted="false" name="brick_context_dialog_highlight_brick_parts">I-highlight ang mga bahagi ng block</string>
+    <string formatted="false" name="brick_context_dialog_comment_in_script">I-enable ang script</string>
+    <string formatted="false" name="brick_context_dialog_comment_out_script">I-disable ang script</string>
+    <string formatted="false" name="brick_context_dialog_help">Tulong</string>
+    <string formatted="false" name="comment_in_out">I-disable/i-enable</string>
+    <!--  -->
+    <!-- Play scene dialog -->
+    <string formatted="false" name="play_scene_dialog_title">I-play ang eksena:</string>
+    <string formatted="false" name="play_scene_dialog_default">Unang eksena (%1$s)</string>
+    <string formatted="false" name="play_scene_dialog_current">Kasalukuyang eksena (%1$s)</string>
+    <!--  -->
+    <!-- Sign In dialogs -->
+    <string formatted="false" name="sign_in_dialog_title">Mag-log in</string>
+    <string formatted="false" name="username">Username</string>
+    <string formatted="false" name="password">Password</string>
+    <string formatted="false" name="reset_password">I-reset ang password</string>
+    <string formatted="false" name="new_user_registered">Nagawa ang bagong account</string>
+    <string formatted="false" name="user_logged_in">Matagumpay na naka-log in</string>
+    <string formatted="false" name="register_error">Hindi wasto ang login</string>
+    <string formatted="false" name="register_terms">Sa pagpaparehistro, sumasang-ayon ka sa aming</string>
+    <string formatted="false" name="register_code_terms_of_use_text">Mga Tuntunin ng Paggamit at Serbisyo</string>
+    <string formatted="false" name="login">Mag-log in</string>
+    <string formatted="false" name="register">Magparehistro</string>
+    <string formatted="false" name="password_confirm">Kumpirmahin ang password</string>
+    <string formatted="false" name="accountName">E-mail</string>
+    <string formatted="false" name="signin_thanks">Salamat sa pagpaparehistro!</string>
+    <string formatted="false" name="signin_choose_username">Pumili ng iyong username:</string>
+    <string formatted="false" name="signin_choose_username_empty">Maglagay ng username.</string>
+    <string formatted="false" name="signin_choose_username_hint">Hindi dapat ang tunay mong pangalan o isang email address ang username.</string>
+    <string formatted="false" name="oauth_username_taken">Ginagamit na ng iba ang pangalang ito. Pumili ng iba!</string>
+    <string formatted="false" name="show_password">Ipakita ang password</string>
+    <string formatted="false" name="sign_in_error">Nagkaproblema habang nagla-log in.</string>
+    <string formatted="false" name="error_google_plus_sign_in">Error sa Google sign-in. Status: %s</string>
+    <string formatted="false" name="error_session_expired">Nag-expire na ang session. Mag-log in ulit.</string>
+    <string formatted="false" name="error_register_empty_username">Walang username</string>
+    <string formatted="false" name="error_register_username_as_email">Hindi puwedeng gamitin ang email address bilang username</string>
+    <string formatted="false" name="error_register_invalid_username">Mga titik (a–z), numero (0–9), gitling (-), underscore (_) at tuldok (.) lang ang dapat nasa username.</string>
+    <string formatted="false" name="error_register_username_start_with">Hindi dapat magsimula ang username sa gitling (-), underscore (_) o tuldok (.).</string>
+    <string formatted="false" name="error_register_invalid_email_format">Hindi wasto ang format ng email</string>
+    <string formatted="false" name="error_register_empty_password">Walang laman ang field ng password</string>
+    <string formatted="false" name="error_register_password_at_least_6_characters">Dapat hindi bababa sa 6 na character ang password</string>
+    <string formatted="false" name="error_register_passwords_mismatch">Hindi magkatugma ang mga password</string>
+    <string formatted="false" name="error_register_empty_confirm_password">Walang laman ang field ng pagkumpirma ng password</string>
+    <string formatted="false" name="error_register_username_already_exists">May gumagamit na ng username na ito</string>
+    <string formatted="false" name="error_register_email_exists">May gumagamit na ng email address na ito</string>
+    <!--  -->
+    <!-- OverwriteRenameDialog Strings -->
+    <string formatted="false" name="overwrite_title">May proyekto nang ganito.</string>
+    <string formatted="false" name="overwrite_text">May proyekto nang may ganitong pangalan.</string>
+    <string formatted="false" name="overwrite_replace">I-overwrite ang proyekto</string>
+    <string formatted="false" name="overwrite_rename">Pumili ng bagong pangalan</string>
+    <!--  -->
+    <!-- Music activity -->
+    <string formatted="false" name="pocket_music_default_project_name">Kantang walang pamagat</string>
+    <string formatted="false" name="pocket_music_default_track_name">Track 1</string>
+    <!--  -->
+    <!-- Resource initialization fka PrestageActivity -->
+    <string formatted="false" name="prestage_text_to_speech_engine_not_installed">Hindi naka-install ang Text-to-Speech engine!\nGusto mo ba itong i-install?</string>
+    <string formatted="false" name="prestage_resource_not_available_title">Hindi available ang component</string>
+    <string formatted="false" name="prestage_resource_not_available_text">Sa kasamaang-palad, hindi gumagana ang proyektong ito sa device mo. Hindi available ang mga sumusunod na component:\n\n</string>
+    <string formatted="false" name="prestage_no_vibration_available">\u2022 Pag-vibrate\n</string>
+    <string formatted="false" name="prestage_no_acceleration_sensor_available">\u2022 Sensor ng acceleration\n</string>
+    <string formatted="false" name="prestage_no_inclination_sensor_available">\u2022 Sensor ng pagkiling\n</string>
+    <string formatted="false" name="prestage_no_compass_sensor_available">\u2022 Compass\n</string>
+    <string formatted="false" name="prestage_no_gps_sensor_available">\u2022 Lokasyon\n</string>
+    <string formatted="false" name="prestage_text_to_speech_error">\u2022 Text-to-Speech engine\n</string>
+    <string formatted="false" name="prestage_no_back_camera_available">\u2022 Camera sa likod\n</string>
+    <string formatted="false" name="prestage_no_face_detection_available">\u2022 Pagtukoy ng mukha\n</string>
+    <string formatted="false" name="prestage_no_face_name_detection_available">\u2022 Pagtukoy ng pangalan ng mukha\n</string>
+    <string formatted="false" name="prestage_no_object_detection_available">\u2022 Pagkilala ng mga bagay\n</string>
+    <string formatted="false" name="prestage_no_pose_detection_available">\u2022 Pagtukoy ng tindig\n</string>
+    <string formatted="false" name="prestage_no_text_detection_available">\u2022 Pagtukoy ng teksto\n</string>
+    <string formatted="false" name="prestage_no_front_camera_available">\u2022 Camera sa harap\n</string>
+    <string formatted="false" name="prestage_no_camera_available">\u2022 Camera\n</string>
+    <string formatted="false" name="prestage_no_flash_available">\u2022 Flashlight\n</string>
+    <string formatted="false" name="prestage_default_resource_not_available">\u2022 Hindi kilalang component\n</string>
+    <string formatted="false" name="no_nfc_available">Hindi available ang NFC</string>
+    <string formatted="false" name="nfc_not_activated">I-activate ang NFC at pindutin ang Back para bumalik sa app.</string>
+    <string formatted="false" name="nfc_facedetection_support">Ang sabay na paggamit ng NFC at pagtukoy ng mukha ay maaaring magpabagal sa app.</string>
+    <!--  -->
+    <!-- Stage menu dialog -->
+    <string formatted="false" name="stage_dialog_back">Bumalik</string>
+    <string formatted="false" name="stage_dialog_resume">Ituloy</string>
+    <string formatted="false" name="stage_dialog_restart">Simulan ulit</string>
+    <string formatted="false" name="stage_dialog_axes_on">Ipakita ang axes</string>
+    <string formatted="false" name="stage_dialog_axes_off">Itago ang axes</string>
+    <string formatted="false" name="stage_dialog_maximize">I-maximize/\ni-stretch</string>
+    <string formatted="false" name="stage_dialog_screenshot">Preview</string>
+    <string formatted="false" name="stage_dialog_embroidery">Pagbuburda</string>
+    <!--  -->
+    <!-- Broadcast spinner -->
+    <string formatted="false" name="dialog_new_broadcast_message_title">Bagong mensahe</string>
+    <string formatted="false" name="dialog_broadcast_message_name">mensahe:</string>
+    <string formatted="false" name="dialog_edit_broadcast_message_title">I-edit ang mensahe</string>
+    <!--  -->
+    <!-- NFC spinner -->
+    <string formatted="false" name="brick_when_nfc_edit_list_of_nfc_tags">I-edit ang listahan ng mga NFC tag</string>
+    <string formatted="false" name="brick_when_nfc_default_all">lahat</string>
+    <!-- -->
+    <!-- Brick categories -->
+    <string formatted="false" name="categories">Mga kategorya</string>
+    <string formatted="false" name="category_embroidery">Pagbuburda</string>
+    <string formatted="false" name="category_motion">Paggalaw</string>
+    <string formatted="false" name="category_looks">Mga itsura</string>
+    <string formatted="false" name="category_pen">Panulat</string>
+    <string formatted="false" name="category_plot">Plot</string>
+    <string formatted="false" name="category_laser">Laser cutter</string>
+    <string formatted="false" name="category_sound">Tunog</string>
+    <string formatted="false" name="category_control">Kontrol</string>
+    <string formatted="false" name="category_event">Mga event</string>
+    <string formatted="false" name="category_user_bricks">Iyong mga block</string>
+    <string formatted="false" name="category_data">Data</string>
+    <string formatted="false" name="category_device">Device</string>
+    <string formatted="false" name="category_lego_nxt">Lego NXT</string>
+    <string formatted="false" name="category_lego_ev3">Lego EV3</string>
+    <string formatted="false" name="category_drone">AR.Drone 2.0</string>
+    <string formatted="false" name="category_jumping_sumo">Jumping Sumo</string>
+    <string formatted="false" name="category_phiro">Phiro</string>
+    <string formatted="false" name="category_arduino">Arduino</string>
+    <string formatted="false" name="category_cast">Chromecast</string>
+    <string formatted="false" name="category_raspi">Raspberry Pi</string>
+    <string formatted="false" name="category_assertions">Pagsubok</string>
+    <string formatted="false" name="category_search_bricks">Maghanap ng mga block</string>
+    <!--  -->
+    <!-- User Defined Bricks -->
+    <string formatted="false" name="brick_user_defined_add_label">Magdagdag ng label</string>
+    <string formatted="false" name="brick_user_defined_add_input">Magdagdag ng input</string>
+    <string formatted="false" name="brick_user_defined_add_input_description">Magdagdag ng input para sa block na ito:</string>
+    <string formatted="false" name="brick_user_defined_add_label_description">Magdagdag ng label para sa block na ito:</string>
+    <string formatted="false" name="brick_user_defined_default_input_name">Pangalan ng input</string>
+    <string formatted="false" name="brick_user_defined_default_label">Teksto ng label</string>
+    <string formatted="false" name="brick_user_defined_already_exists">May block nang may ganitong mga label. Magdagdag pa ng mga label o input.</string>
+    <string formatted="false" name="brick_user_defined_script_define">Tukuyin</string>
+    <string formatted="false" name="brick_user_defined_script_screen_refresh_as">pag-refresh ng screen bilang</string>
+    <string formatted="false" name="brick_user_defined_with_screen_refreshing">nang may</string>
+    <string formatted="false" name="brick_user_defined_without_screen_refreshing">nang walang</string>
+    <string formatted="false" name="brick_user_defined_list_empty">I-tap ang \"+\" para gumawa ng sarili mong mga bagong block.</string>
+    <string formatted="false" name="brick_report">Iulat</string>
+    <!--  -->
+    <!-- Motion bricks -->
+    <string formatted="false" name="brick_place_at">"Ilagay sa"</string>
+    <string formatted="false" name="brick_option_place_visually">Ilagay nang biswal</string>
+    <string formatted="false" name="x_label">"x:"</string>
+    <string formatted="false" name="y_label">"y:"</string>
+    <string formatted="false" name="brick_set_x">"Itakda ang x sa"</string>
+    <string formatted="false" name="brick_set_y">"Itakda ang y sa"</string>
+    <string formatted="false" name="brick_change_x_by">"Baguhin ang x nang"</string>
+    <string formatted="false" name="brick_change_y_by">"Baguhin ang y nang"</string>
+    <string formatted="false" name="brick_go_back">Umatras nang</string>
+    <string formatted="false" name="brick_set_rotation_style">"Itakda ang istilo ng pag-ikot"</string>
+    <string formatted="false" name="brick_set_rotation_style_lr">kaliwa-kanan lang</string>
+    <string formatted="false" name="brick_set_rotation_style_normal">paikot sa lahat ng direksyon</string>
+    <string formatted="false" name="brick_set_rotation_style_no">huwag umikot</string>
+    <plurals name="brick_go_back_layer_plural">
+        <item quantity="one">layer</item>
+        <item quantity="other">layer</item>
+    </plurals>
+    <string formatted="false" name="brick_come_to_front">Pumunta sa harap</string>
+    <string formatted="false" name="brick_if_on_edge_bounce">Kapag nasa gilid, tumalbog</string>
+    <string formatted="false" name="brick_move">Gumalaw nang</string>
+    <plurals name="brick_move_n_step_plural">
+        <item quantity="one">hakbang</item>
+        <item quantity="other">hakbang</item>
+    </plurals>
+    <string formatted="false" name="brick_turn_left">Pumihit pakaliwa nang</string>
+    <string formatted="false" name="brick_turn_right">Pumihit pakanan nang</string>
+    <string formatted="false" name="brick_point_in_direction">Humarap sa direksyong</string>
+    <string formatted="false" name="brick_point_to">Humarap sa</string>
+    <string formatted="false" name="brick_glide">Dumausdos nang</string>
+    <string formatted="false" name="brick_glide_to_x">papunta sa x:</string>
+    <string formatted="false" name="brick_go_to">Pumunta sa</string>
+    <string formatted="false" name="brick_go_to_touch_position">posisyon ng pagpindot</string>
+    <string formatted="false" name="brick_go_to_random_position">random na posisyon</string>
+    <!--  -->
+    <!-- Physics -->
+    <string formatted="false" name="brick_set_physics_object_type">Itakda ang uri ng paggalaw mo sa</string>
+    <string formatted="false" name="brick_set_physics_object_type_dynamic">gumagalaw at tumatalbog dahil sa gravity</string>
+    <string formatted="false" name="brick_set_physics_object_type_fixed">hindi gumagalaw dahil sa gravity, pero tumatalbog sa iyo ang iba dahil sa gravity</string>
+    <string formatted="false" name="brick_set_physics_object_type_no">hindi gumagalaw o tumatalbog dahil sa gravity (default)</string>
+    <string formatted="false" name="brick_set_mass">"Itakda ang masa sa"</string>
+    <string formatted="false" name="brick_set_mass_unit">kilogram</string>
+    <string formatted="false" name="brick_set_gravity_to">"Itakda ang gravity para sa lahat ng aktor at bagay sa"</string>
+    <string formatted="false" name="brick_set_gravity_unit">hakbang/segundo²</string>
+    <string formatted="false" name="brick_set_velocity_to">"Itakda ang bilis sa"</string>
+    <string formatted="false" name="brick_set_velocity_unit">hakbang/segundo</string>
+    <string formatted="false" name="brick_turn_speed_unit">digri/segundo</string>
+    <string formatted="false" name="brick_set_friction">"Itakda ang friction sa"</string>
+    <string formatted="false" name="brick_set_bounce_factor">"Itakda ang lakas ng talbog sa"</string>
+    <string formatted="false" name="brick_rotate_left">"Umikot pakaliwa"</string>
+    <string formatted="false" name="brick_rotate_right">"Umikot pakanan"</string>
+    <!-- Look bricks -->
+    <string formatted="false" name="brick_set_look">Lumipat sa itsurang</string>
+    <string formatted="false" name="brick_set_look_by_index">Lumipat sa itsurang may numerong</string>
+    <string formatted="false" name="brick_and_wait">at maghintay</string>
+    <string formatted="false" name="brick_set_background">Itakda ang background sa</string>
+    <string formatted="false" name="brick_set_background_and_wait">Itakda ang background (at maghintay) sa</string>
+    <string formatted="false" name="brick_set_background_by_index">Itakda ang background sa numerong</string>
+    <string formatted="false" name="brick_when_background">Kapag lumipat ang background sa</string>
+    <string formatted="false" name="brick_set_size_to">Itakda ang laki sa</string>
+    <string formatted="false" name="brick_change_size_by">Baguhin ang laki nang</string>
+    <string formatted="false" name="brick_hide">Magtago</string>
+    <string formatted="false" name="brick_show">Magpakita</string>
+    <string formatted="false" name="brick_set_transparency">"Itakda ang transparency"</string>
+    <string formatted="false" name="brick_change_ghost_effect">"Baguhin ang transparency"</string>
+    <string formatted="false" name="brick_set_brightness">"Itakda ang liwanag"</string>
+    <string formatted="false" name="brick_change_brightness">"Baguhin ang liwanag"</string>
+    <string formatted="false" name="brick_set_color">"Itakda ang kulay"</string>
+    <string formatted="false" name="brick_change_color">"Baguhin ang kulay"</string>
+    <string formatted="false" name="by_label">nang</string>
+    <string formatted="false" name="to_label">sa</string>
+    <string formatted="false" name="brick_clear_graphic_effect">Alisin ang mga graphic effect</string>
+    <string formatted="false" name="brick_next_look">Susunod na itsura</string>
+    <string formatted="false" name="brick_next_background">Susunod na background</string>
+    <string formatted="false" name="brick_previous_look">Nakaraang itsura</string>
+    <string formatted="false" name="brick_previous_background">Nakaraang background</string>
+    <string formatted="false" name="brick_edit_look">I-edit ang itsura</string>
+    <string formatted="false" name="brick_edit_background">I-edit ang background</string>
+    <string formatted="false" name="brick_delete_look">I-delete ang itsura</string>
+    <string formatted="false" name="brick_delete_background">I-delete ang background</string>
+    <string formatted="false" name="brick_flash">Itakda ang flashlight sa</string>
+    <string formatted="false" name="brick_face_name">Magdagdag ng mga sample ng mukha at sanayin</string>
+    <string formatted="false" name="brick_flash_on">naka-on</string>
+    <string formatted="false" name="brick_flash_off">naka-off</string>
+    <string formatted="false" name="brick_vibration">Mag-vibrate nang</string>
+    <string formatted="false" name="brick_ask_label">Itanong ang</string>
+    <string formatted="false" name="brick_ask_store">at ilagay ang isinulat na sagot sa</string>
+    <string formatted="false" name="brick_ask_default_question">Ano ang pangalan mo?</string>
+    <string formatted="false" name="brick_ask_dialog_hint">"Ilagay ang sagot mo:"</string>
+    <string formatted="false" name="brick_ask_dialog_submit">Ipasa ang sagot</string>
+    <string formatted="false" name="brick_ask_speech_label">Itanong ang</string>
+    <string formatted="false" name="brick_ask_speech_store">at ilagay ang binigkas na sagot sa</string>
+    <string formatted="false" name="brick_ask_speech_default_question">Ano ang pangalan mo?</string>
+    <string formatted="false" name="brick_paint_new_look">Gumuhit ng bagong itsura na</string>
+    <string formatted="false" name="brick_paint_new_background">Gumuhit ng bagong background na</string>
+    <string formatted="false" name="brick_paint_new_look_name">"pangalan ng bagong itsura"</string>
+    <string formatted="false" name="brick_copy_look">Kopyahin ang itsura at pangalanan itong</string>
+    <string formatted="false" name="brick_copy_look_name">pangalan ng kinopyang itsura</string>
+    <string formatted="false" name="brick_copy_background">Kopyahin ang background at pangalanan itong</string>
+    <string formatted="false" name="brick_focus_point">Maging focus point nang may</string>
+    <string formatted="false" name="brick_horizontal_and">pahalang at</string>
+    <string formatted="false" name="brick_vertical_flex">patayong flexibility</string>
+    <!--  -->
+    <!-- Pen bricks -->
+    <string formatted="false" name="brick_pen_down">Ibaba ang panulat</string>
+    <string formatted="false" name="brick_pen_up">Itaas ang panulat</string>
+    <string formatted="false" name="brick_pen_size">Itakda ang laki ng panulat sa</string>
+    <string formatted="false" name="brick_pen_color">Itakda ang kulay ng panulat sa</string>
+    <string formatted="false" name="brick_clear_background">Burahin lahat</string>
+    <string formatted="false" name="brick_stamp">Itatak</string>
+    <!--  -->
+    <!-- Sound bricks -->
+    <string formatted="false" name="brick_play_sound">Simulan ang tunog</string>
+    <string formatted="false" name="brick_play_sound_and_wait">Simulan ang tunog at maghintay</string>
+    <string formatted="false" name="brick_stop_sound">Ihinto ang tunog</string>
+    <string formatted="false" name="brick_stop_all_sounds">Ihinto ang lahat ng tunog</string>
+    <string formatted="false" name="brick_set_volume_to">Itakda ang lakas ng tunog sa</string>
+    <string formatted="false" name="brick_change_volume_by">Baguhin ang lakas ng tunog nang</string>
+    <string formatted="false" name="brick_speak">Sabihin nang malakas ang</string>
+    <string formatted="false" name="brick_speak_default_value">Kumusta!</string>
+    <string formatted="false" name="brick_speak_and_wait">at maghintay</string>
+    <string formatted="false" name="brick_start_listening_to_voice">Simulang makinig sa boses at ilagay ang mga binigkas na salita sa</string>
+    <string formatted="false" name="speech_recognition_not_available">Hindi available ang pagkilala ng pananalita.</string>
+    <string formatted="false" name="speech_recognition_offline_mode_error_dialog_title">Kulang ang offline na data</string>
+    <string formatted="false" name="speech_recognition_offline_mode_missing_data_error_dialog_msg">Wala o kailangang i-update ang offline na pagkilala ng pananalita para sa %s. Gusto mo ba itong i-download o i-update ngayon?</string>
+    <string formatted="false" name="brick_set_listening_language">Itakda ang wika ng pakikinig sa</string>
+    <string formatted="false" name="set_instrument_to">Itakda ang instrumento sa</string>
+    <string formatted="false" name="set_tempo_to">Itakda ang tempo sa</string>
+    <string formatted="false" name="change_tempo_by">Baguhin ang tempo nang</string>
+    <string formatted="false" name="pause_for">Huminto nang</string>
+    <string formatted="false" name="play_drum">Tumugtog ng tambol</string>
+    <string formatted="false" name="beats">beat</string>
+    <string formatted="false" name="play_note">Tumugtog ng nota</string>
+    <string formatted="false" name="for_string">nang</string>
+    <string formatted="false" name="at_string">sa</string>
+    <string formatted="false" name="seconds_string">segundo</string>
+    <!--  -->
+    <!-- Plot bricks -->
+    <string formatted="false" name="brick_save_plot">I-save ang plot bilang SVG</string>
+    <string formatted="false" name="brick_share_plot">Ibahagi ang plot bilang SVG</string>
+    <string formatted="false" name="brick_stop_plot">Ihinto ang pag-plot</string>
+    <string formatted="false" name="brick_start_plot">Simulan ang pag-plot</string>
+    <string formatted="false" name="brick_stop_cut">Ihinto ang pagputol</string>
+    <string formatted="false" name="brick_start_cut">Simulan ang pagputol</string>
+    <string formatted="false" name="brick_save_laser">I-save ang data ng laser cutter bilang SVG</string>
+    <string formatted="false" name="brick_stop_engrave">Ihinto ang pag-ukit</string>
+    <string formatted="false" name="brick_start_engrave">Simulan ang pag-ukit</string>
+    <string formatted="false" name="brick_default_plot_file">plot.svg</string>
+    <string formatted="false" name="brick_share">Ibahagi</string>
+    <string formatted="false" name="brick_share_laser">Ibahagi ang data ng laser cutter bilang SVG</string>
+    <string formatted="false" name="brick_default_laser_file">laser.svg</string>
+    <!-- Embroidery bricks -->
+    <string formatted="false" name="brick_stitch">Tumahi</string>
+    <string formatted="false" name="brick_running_stitch">Simulan ang running stitch na may haba na</string>
+    <string formatted="false" name="brick_zigzag_stitch">Simulan ang zigzag stitch na may haba na</string>
+    <string formatted="false" name="brick_zigzag_stitch_width">at lapad na</string>
+    <string formatted="false" name="brick_triple_stitch">Simulan ang triple stitch na may haba na</string>
+    <string formatted="false" name="brick_stop_stitch">Ihinto ang kasalukuyang tahi</string>
+    <string formatted="false" name="brick_write_embroidery">Isulat ang data ng pagbuburda sa file</string>
+    <string formatted="false" name="brick_default_embroidery_file">embroidery.dst</string>
+    <string formatted="false" name="brick_sew_up">Tapusin ang tahi</string>
+    <string formatted="false" name="brick_thread_color">Itakda ang kulay ng sinulid sa</string>
+    <string formatted="false" name="embroider_arc_direction">Tumahi ng arko papunta sa</string>
+    <string formatted="false" name="embroidery_through">Gumawa ng arko na dumaraan sa</string>
+    <!--  -->
+    <!-- Device bricks -->
+    <string formatted="false" name="brick_reset_timer">I-reset ang timer</string>
+    <string formatted="false" name="brick_open">Buksan ang</string>
+    <string formatted="false" name="brick_in_browser">sa browser</string>
+    <string formatted="false" name="brick_when_gamepad_button_pressed">ay pinindot</string>
+    <!-- Control bricks -->
+    <string formatted="false" name="brick_when_started">Kapag nagsimula ang eksena</string>
+    <string formatted="false" name="brick_when">Kapag na-tap</string>
+    <string formatted="false" name="brick_when_condition_when">Kapag</string>
+    <string formatted="false" name="brick_when_becomes_true">ay naging totoo</string>
+    <string formatted="false" name="brick_wait">Maghintay nang</string>
+    <string formatted="false" name="brick_wait_until">Maghintay hanggang</string>
+    <string formatted="false" name="brick_wait_until_second_part">ay totoo</string>
+    <string formatted="false" name="brick_when_gamepad_button">Kapag ang gamepad button na</string>
+    <string formatted="false" name="brick_when_gamepad_button_tapped">ay na-tap</string>
+    <string formatted="false" name="brick_when_nfc">Kapag NFC tag na</string>
+    <string formatted="false" name="brick_stop_script">Ihinto ang</string>
+    <string formatted="false" name="brick_stop_this_script">script na ito</string>
+    <string formatted="false" name="brick_stop_all_scripts">lahat ng script</string>
+    <string formatted="false" name="brick_stop_other_scripts">ibang script ng aktor o bagay na ito</string>
+    <plurals name="second_plural">
+        <item quantity="one">"segundo"</item>
+        <item quantity="other">"segundo"</item>
+    </plurals>
+    <string formatted="false" name="brick_collision_receive">Kapag tumalbog ka mula sa</string>
+    <string formatted="false" name="collision_with_anything">kahit anong gilid, aktor o bagay</string>
+    <string formatted="false" name="brick_broadcast_receive">Kapag natanggap mo ang</string>
+    <string formatted="false" name="brick_broadcast">Ipadala ang</string>
+    <string formatted="false" name="brick_broadcast_wait">Ipadala at maghintay:</string>
+    <string formatted="false" name="brick_scene_transition">Ituloy ang eksena</string>
+    <string formatted="false" name="brick_scene_start">Simulan ang eksena</string>
+    <string formatted="false" name="brick_note">Tala</string>
+    <string formatted="false" name="brick_think_bubble">Mag-isip ng</string>
+    <string formatted="false" name="brick_say_bubble">Sabihin ang</string>
+    <string formatted="false" name="brick_think_say_for_text">nang</string>
+    <string formatted="false" name="brick_forever">Ulitin magpakailanman</string>
+    <string formatted="false" name="brick_loop_for_values_from">Para sa mga value mula</string>
+    <string formatted="false" name="brick_loop_for_each_value_from">Para sa bawat value mula sa</string>
+    <string formatted="false" name="brick_loop_in">sa</string>
+    <string formatted="false" name="brick_loop_to">hanggang</string>
+    <string formatted="false" name="brick_repeat">Ulitin nang</string>
+    <string formatted="false" name="brick_repeat_until">Ulitin hanggang</string>
+    <string formatted="false" name="brick_when_touched">Kapag na-tap ang entablado</string>
+    <string formatted="false" name="brick_clone">Gumawa ng clone ng</string>
+    <string formatted="false" name="brick_clone_this">sarili mo</string>
+    <string formatted="false" name="brick_when_cloned">Kapag nagsimula ka bilang clone</string>
+    <string formatted="false" name="brick_delete_this_clone">I-delete ang clone na ito</string>
+    <string formatted="false" name="brick_assert_that">Tiyakin na</string>
+    <string formatted="false" name="brick_is_equal_to">ay katumbas ng inaasahang</string>
+    <string formatted="false" name="brick_wait_till_idle">Maghintay hanggang huminto ang lahat ng ibang script</string>
+    <string formatted="false" name="brick_tap_at">"Mag-tap nang isang beses sa"</string>
+    <string formatted="false" name="brick_touch_at">"Pindutin sa"</string>
+    <string formatted="false" name="brick_tap_for">"nang"</string>
+    <string formatted="false" name="brick_touch_slide">"Pindutin at i-slide"</string>
+    <string formatted="false" name="brick_touch_from_x">"mula sa x:"</string>
+    <string formatted="false" name="brick_finish_stage">Tapusin ang entablado</string>
+    <string formatted="false" name="brick_finish_tests">Tapusin ang mga pagsubok</string>
+    <string formatted="false" name="brick_when_stage_exited">Kapag lumabas sa entablado</string>
+    <string formatted="false" name="brick_assert_lists">Tiyakin ang mga listahan</string>
+    <string formatted="false" name="brick_assert_actual">Aktuwal:</string>
+    <string formatted="false" name="brick_assert_expected">Inaasahan:</string>
+    <string formatted="false" name="brick_parameterized_assert">tiyakin na</string>
+    <string formatted="false" name="brick_parameterized_equals">ay katumbas ng inaasahang item ng</string>
+    <string formatted="false" name="brick_simulate_gamepad_button">I-simulate ang gamepad button</string>
+    <string formatted="false" name="brick_simulate_gamepad_stick">I-simulate ang gamepad stick</string>
+    <string formatted="false" name="gamepad_stick_left">Kaliwa</string>
+    <string formatted="false" name="gamepad_stick_right">Kanan</string>
+    <string formatted="false" name="gamepad_button_state_pressed">pinindot</string>
+    <string formatted="false" name="gamepad_button_state_released">binitawan</string>
+    <string formatted="false" name="gamepad_button_up">Pataas</string>
+    <string formatted="false" name="gamepad_button_down">Pababa</string>
+    <string formatted="false" name="gamepad_button_left">Pakaliwa</string>
+    <string formatted="false" name="gamepad_button_right">Pakanan</string>
+    <string formatted="false" name="gamepad_button_start">Start</string>
+    <string formatted="false" name="gamepad_button_select">Select</string>
+    <string formatted="false" name="gamepad_button_any">Kahit alin</string>
+    <plurals name="brick_parameterized_foreach_plural">
+        <item quantity="one">Para sa bawat item ng</item>
+        <item quantity="other">Para sa bawat tuple ng mga item ng</item>
+    </plurals>
+    <plurals name="brick_parameterized_stored_plural">
+        <item quantity="one">na nakalagay sa variable na may parehong pangalan</item>
+        <item quantity="other">na nakalagay sa mga variable na may parehong pangalan</item>
+    </plurals>
+    <plurals name="list_selection_plural">
+        <item quantity="one">%d listahan ang napili</item>
+        <item quantity="other">%d listahan ang napili</item>
+    </plurals>
+    <plurals name="time_plural">
+        <item quantity="one">beses</item>
+        <item quantity="other">beses</item>
+    </plurals>
+    <string formatted="false" name="brick_loop_end">Katapusan ng loop</string>
+    <string formatted="false" name="brick_if_begin">Kung</string>
+    <string formatted="false" name="brick_if_begin_second_part">ay totoo, gawin</string>
+    <string formatted="false" name="brick_if_else">Kung hindi</string>
+    <string formatted="false" name="brick_if_end">Katapusan ng kung</string>
+    <string formatted="false" name="brick_set_variable">Itakda ang variable na</string>
+    <string formatted="false" name="brick_change_variable">Baguhin ang variable na</string>
+    <string formatted="false" name="brick_write_variable_on_device">Isulat ang variable sa device</string>
+    <string formatted="false" name="brick_read_variable_from_device">Basahin ang variable mula sa device</string>
+    <string formatted="false" name="brick_write_variable_to_file_top">Isulat ang variable na</string>
+    <string formatted="false" name="brick_write_variable_to_file_bottom">sa file na</string>
+    <string formatted="false" name="brick_write_variable_to_file_default_value">variable.txt</string>
+    <string formatted="false" name="brick_write_variable_to_file_success">"Matagumpay na naisulat ang data sa %1$s"</string>
+    <string formatted="false" name="brick_read_variable_from_file_top">Basahin ang variable na</string>
+    <string formatted="false" name="brick_read_variable_from_file_center">mula sa file na</string>
+    <string formatted="false" name="brick_read_variable_from_file_bottom">at</string>
+    <string formatted="false" name="brick_read_variable_from_file_keep">panatilihin ang file</string>
+    <string formatted="false" name="brick_read_variable_from_file_delete">i-delete ang file</string>
+    <string formatted="false" name="brick_write_list_on_device">Isulat ang listahan sa device</string>
+    <string formatted="false" name="brick_read_list_from_device">Basahin ang listahan mula sa device</string>
+    <string formatted="false" name="brick_note_default_value">magdagdag ng komento rito…</string>
+    <string formatted="false" name="brick_think_bubble_default_value">Hmmmm!</string>
+    <string formatted="false" name="brick_say_bubble_default_value">Kumusta!</string>
+    <string formatted="false" name="brick_broadcast_default_value">"bagong mensahe"</string>
+    <string formatted="false" name="brick_add_item_to_userlist_add">Idagdag ang</string>
+    <string formatted="false" name="brick_add_item_to_userlist">sa listahang</string>
+    <string formatted="false" name="brick_clear_userlist">I-delete ang lahat ng item sa listahang</string>
+    <string formatted="false" name="brick_delete_item_from_userlist_delete">I-delete ang item sa listahang</string>
+    <string formatted="false" name="brick_delete_item_from_userlist">sa posisyong</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_insert_into">Isingit ang</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_into_list">sa listahang</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_at_position">sa posisyong</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_replace_in_list">Palitan ang item sa listahang</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_item_at_index">sa posisyong</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_with_value">ng</string>
+    <string formatted="false" name="brick_web_request">Magpadala ng web request sa</string>
+    <string formatted="false" name="brick_web_request_default_value">https://share.catrobat.org/brick-defaults/joke.txt</string>
+    <string formatted="false" name="brick_web_request_result">at ilagay ang sagot sa</string>
+    <string formatted="false" name="web_request_warning_title">Payagan ang access sa web?</string>
+    <string formatted="false" name="web_request_warning_message">Mag-ingat nang husto bago payagan ang access, dahil maaaring mailantad ng link ang personal mong impormasyon, gaya ng eksaktong lokasyon mo o anumang tekstong inilagay mo, sa mga taong may masamang balak o sa publiko. Tingnan ang aming &lt;a href=%1s&gt;wiki&lt;/a&gt; para malaman kung bakit ito maaaring maging lubhang mapanganib.</string>
+    <string formatted="false" name="web_request_trust_domain_warning_title">Palaging payagan ang access sa web?</string>
+    <string formatted="false" name="web_request_trust_domain_warning_message">Kapag palagi mong pinayagan ang access, hindi ka na tatanungin ulit para kumpirmahin ang mga web address mula sa domain na ito.</string>
+    <string formatted="false" name="trusted_domains_edit_hint">Kung gusto mong bawiin ang pahintulot na ito mamaya, puwede mong alisin ang entry sa listahan ng mga pinagkakatiwalaang domain sa mga setting ng app na ito.</string>
+    <string formatted="false" name="brick_look_request">Kunin ang larawan mula sa</string>
+    <string formatted="false" name="brick_look_request_result">at gamitin bilang kasalukuyang itsura</string>
+    <string formatted="false" name="brick_background_request_result">at gamitin bilang kasalukuyang background</string>
+    <string formatted="false" name="look_request_http_error_message">"Nagbalik ng HTTP error %2$s ang pagkuha ng larawan mula sa %1$s"</string>
+    <string formatted="false" name="look_request_type_error_message">"Hindi nakakuha ng kilalang format ng larawan mula sa %1$s"</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_store">Ilagay ang column na</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_of">ng</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_csv">mga comma-separated value</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_into">sa listahang</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_data">kuting,cute\ntuta,pilyo\npugita,matalino</string>
+    <!--  -->
+    <!--Instruments-->
+    <string formatted="false" name="piano">piyano</string>
+    <string formatted="false" name="electric_piano">electric piano</string>
+    <string formatted="false" name="cello">cello</string>
+    <string formatted="false" name="flute">plawta</string>
+    <string formatted="false" name="vibraphone">vibraphone</string>
+    <string formatted="false" name="organ">organ</string>
+    <string formatted="false" name="guitar">gitara</string>
+    <string formatted="false" name="electric_guitar">electric guitar</string>
+    <string formatted="false" name="bass">bass</string>
+    <string formatted="false" name="pizzicato">pizzicato</string>
+    <string formatted="false" name="synth_pad">synth pad</string>
+    <string formatted="false" name="choir">koro</string>
+    <string formatted="false" name="synth_lead">synth lead</string>
+    <string formatted="false" name="wooden_flute">plawtang kahoy</string>
+    <string formatted="false" name="trombone">trombone</string>
+    <string formatted="false" name="saxophone">saxophone</string>
+    <string formatted="false" name="bassoon">bassoon</string>
+    <string formatted="false" name="clarinet">clarinet</string>
+    <string formatted="false" name="music_box">music box</string>
+    <string formatted="false" name="steel_drum">steel drum</string>
+    <string formatted="false" name="marimba">marimba</string>
+    <!--  -->
+    <!--Drums-->
+    <string formatted="false" name="snare_drum">snare drum</string>
+    <string formatted="false" name="bass_drum">bass drum</string>
+    <string formatted="false" name="side_stick">side stick</string>
+    <string formatted="false" name="crash_cymbal">crash cymbal</string>
+    <string formatted="false" name="open_hi_hat">bukas na hi-hat</string>
+    <string formatted="false" name="closed_hi_hat">saradong hi-hat</string>
+    <string formatted="false" name="tambourine">tamburin</string>
+    <string formatted="false" name="hand_clap">palakpak</string>
+    <string formatted="false" name="claves">claves</string>
+    <string formatted="false" name="wood_block">wood block</string>
+    <string formatted="false" name="cowbell">cowbell</string>
+    <string formatted="false" name="triangle">triangle</string>
+    <string formatted="false" name="bongo">bongo</string>
+    <string formatted="false" name="conga">conga</string>
+    <string formatted="false" name="cabasa">cabasa</string>
+    <string formatted="false" name="guiro">guiro</string>
+    <string formatted="false" name="vibraslap">vibraslap</string>
+    <string formatted="false" name="open_cuica">bukas na cuica</string>
+    <!--  -->
+    <!-- Default Values -->
+    <string formatted="false" name="default_project_name">Aking proyekto</string>
+    <string formatted="false" name="default_variable_name">Variable</string>
+    <string formatted="false" name="default_scene_name">Eksena</string>
+    <string formatted="false" name="default_script_group_name">Grupo ng script</string>
+    <string formatted="false" name="default_broadcast_message_name">Mensahe</string>
+    <string formatted="false" name="default_list_name">Listahan</string>
+    <string formatted="false" name="default_project_background_name">Background</string>
+    <string formatted="false" name="default_project_cloud_name">Mga ulap</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_1">Mga ulap1</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_2">Mga ulap2</string>
+    <string formatted="false" name="default_project_sprites_animal_name">Hayop</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_up">Pakpak pataas</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_down">Pakpak pababa</string>
+    <string formatted="false" name="default_project_sprites_tweet_1">Huni1</string>
+    <string formatted="false" name="default_project_sprites_tweet_2">Huni2</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_needle_name">Karayom</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_outer_loop">Panlabas na loop</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_inner_loop">Panloob na loop</string>
+    <!-- Default ChromeCast Values -->
+    <string formatted="false" name="default_cast_project_background_name">Background</string>
+    <string formatted="false" name="default_cast_project_cloud_name">Mga ulap</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name1">Mga ulap1</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name2">Mga ulap2</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name">Ibon</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up">Ibon pakpak pataas</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down">Ibon pakpak pababa</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up_left">Ibon pakpak pataas kaliwa</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down_left">Ibon pakpak pababa kaliwa</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_1">Huni1</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_2">Huni2</string>
+    <string formatted="false" name="default_cast_project_var_direction">direksyon</string>
+    <string formatted="false" name="default_cast_project_name">Aking unang Chromecast na proyekto</string>
+    <!-- Default Drone Values -->
+    <string formatted="false" name="drone_brick_set_text">Teksto</string>
+    <string formatted="false" name="drone_brick_set_x">X:</string>
+    <!--  -->
+    <!-- Drone config spinner values  -->
+    <string formatted="false" name="drone_config_indoor_with_hull">sa loob, may hull</string>
+    <string formatted="false" name="drone_config_indoor_without_hull">sa loob, walang hull</string>
+    <string formatted="false" name="drone_config_outdoor_with_hull">sa labas, may hull</string>
+    <string formatted="false" name="drone_config_outdoor_without_hull">sa labas, walang hull</string>
+    <!-- Drone altitude limit values  -->
+    <string formatted="false" name="drone_set_altitude_max_3m">3 metro</string>
+    <string formatted="false" name="drone_set_altitude_max_5m">5 metro</string>
+    <string formatted="false" name="drone_set_altitude_max_10m">10 metro</string>
+    <string formatted="false" name="drone_set_altitude_max_100m">100 metro</string>
+    <!-- Drone max vertical speed limit values  -->
+    <string formatted="false" name="drone_set_vertical_min">200 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_indoor">700 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_outdoor">1000 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_max">2000 mm/s</string>
+    <!-- Drone max rotation speed limit values  -->
+    <string formatted="false" name="drone_set_rotation_min">40 digri/s</string>
+    <string formatted="false" name="drone_set_rotation_indoor">100 digri/s</string>
+    <string formatted="false" name="drone_set_rotation_outdoor">200 digri/s</string>
+    <string formatted="false" name="drone_set_rotation_max">350 digri/s</string>
+    <!-- Drone max tilt limit values  -->
+    <string formatted="false" name="drone_set_tilt_min">5 digri</string>
+    <string formatted="false" name="drone_set_tilt_indoor">12 digri</string>
+    <string formatted="false" name="drone_set_tilt_outdoor">20 digri</string>
+    <string formatted="false" name="drone_set_tilt_max">30 digri</string>
+    <!-- Notification Channel -->
+    <string formatted="false" name="channel_description">Notification channel ng %1$s</string>
+    <!--  -->
+    <!-- Notifications -->
+    <string formatted="false" name="notification_screenshot_ok">Na-save ang preview na larawan</string>
+    <string formatted="false" name="notification_download_project_cancel">Kanselahin ang pag-download ng proyekto</string>
+    <string formatted="false" name="notification_reconvert_download_program_cancel">Kinansela ang pag-download/pag-convert ulit ng proyekto</string>
+    <string formatted="false" name="notification_upload_title_pending">"Ina-upload"</string>
+    <string formatted="false" name="notification_upload_title_finished">"Tingnan ang"</string>
+    <string formatted="false" name="notification_upload_pending">Kasalukuyang nag-a-upload</string>
+    <string formatted="false" name="notification_upload_finished">Matagumpay na na-upload</string>
+    <string formatted="false" name="notification_upload_rejected">Tinanggihan ang na-upload na proyekto</string>
+    <string formatted="false" name="notification_upload_retry">Subukan ulit</string>
+    <string formatted="false" name="notification_open_play_store">Buksan ang App store</string>
+    <string formatted="false" name="notification_download_title_pending">"Nagda-download"</string>
+    <string formatted="false" name="notification_download_pending">Kasalukuyang nagda-download</string>
+    <string formatted="false" name="notification_download_finished">Matagumpay na na-download</string>
+    <string formatted="false" name="notification_title_open">"Buksan"</string>
+    <string formatted="false" name="size_of_project">Laki:</string>
+    <!--  -->
+    <!-- Runtime permission messages -->
+    <string formatted="false" name="runtime_permission_general">Kailangan ng app na ito ang mga hinihinging pahintulot para gumana nang maayos. Halimbawa, kailangan ng Camera block ng access sa camera ng device, kailangan ng formula element na \"lokasyon\" ng access sa geolocation sensor ng device, at para makapag-import at makapag-export ng mga proyekto mula at papunta sa lokal na memory, kailangan ng app ng access para magbasa at magsulat dito. Puwede mong baguhin ang mga pahintulot anumang oras sa mga setting ng device mo.</string>
+    <!-- Error messages -->
+    <string formatted="false" name="error_project_upload">Nagkaproblema habang ina-upload ang proyekto.</string>
+    <string formatted="false" name="error_project_download">Nagkaproblema habang dina-download ang proyekto.</string>
+    <string formatted="false" name="error_project_already_in_queue">"Nasa pila na ang proyektong %s."</string>
+    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Hindi masimulan ang pag-download mo, mukhang may problema sa aming server."</string>
+    <string formatted="false" name="error_new_project">Nagkaproblema habang gumagawa ng bagong proyekto.</string>
+    <string formatted="false" name="error_rename_scene">Nagkaproblema habang pinapalitan ang pangalan ng eksena.</string>
+    <string formatted="false" name="error_load_project">Nagkaproblema habang nilo-load ang proyekto.</string>
+    <string formatted="false" name="error_screenshot_failed">Nagkaproblema habang sine-save ang preview na larawan.</string>
+    <string formatted="false" name="error_internet_connection">May hindi kilalang error. Tingnan ang koneksyon mo sa Internet.</string>
+    <string formatted="false" name="error_project_compatibility">Hindi compatible ang proyekto sa bersyong ito ng app.</string>
+    <string formatted="false" name="error_outdated_version">Luma na ang bersyong ito ng app. I-update ngayon?</string>
+    <string formatted="false" name="error_upload_project_with_default_name">Hindi ka puwedeng mag-upload ng proyektong may pangalang \"%s\". Palitan ang pangalan ng proyekto.</string>
+    <string formatted="false" name="error_upload_default_project">Hindi ka puwedeng mag-upload ng halimbawang proyekto na hindi binago. Baguhin ang isang bagay at subukan ulit.</string>
+    <string formatted="false" name="error_adding_brick">Nagkaproblema habang idinadagdag ang block na ito.</string>
+    <string formatted="false" name="error_copying_brick">Nagkaproblema habang kinokopya ang block na ito.</string>
+    <string formatted="false" name="error_embroidery_file_export">Nagkaproblema habang ibinabahagi ang file ng pagbuburda.</string>
+    <string formatted="false" name="error_embroidery_file_write">Nagkaproblema habang isinusulat ang file ng pagbuburda.</string>
+    <string formatted="false" name="error_embroidery_data_not_found">Walang data ng pagbuburda.</string>
+    <string formatted="false" name="error_plot_file_write">Nagkaproblema habang isinusulat ang SVG plot file.</string>
+    <string formatted="false" name="error_plot_data_not_found">Walang plot.</string>
+    <string formatted="false" name="error_unknown_error">Nagkaproblema.</string>
+    <string formatted="false" name="error_gps_not_available">Hindi available ang data ng lokasyon.</string>
+    <string formatted="false" name="error_set_description">Nagkaproblema habang sine-save ang bagong paglalarawan.</string>
+    <string formatted="false" name="error_set_notes_and_credits">Nagkaproblema habang sine-save ang bagong mga tala at pagkilala.</string>
+    <string formatted="false" name="error_no_whatsapp">Hindi naka-install ang WhatsApp</string>
+    <string formatted="false" name="error_unsupported_bricks_chromecast">Hindi puwedeng idagdag ang script na ito sa isang Chromecast na proyekto.</string>
+    <!--  -->
+    <!-- Bluetooth Connection Strings -->
+    <string formatted="false" name="notification_blueth_err">Hindi ma-enable ang Bluetooth, subukan itong i-off at i-on ulit.</string>
+    <string formatted="false" name="title_paired_devices">Mga naka-pair na device</string>
+    <string formatted="false" name="title_other_devices">Mga available na device</string>
+    <string formatted="false" name="bluetooth_connection_title">Koneksyon sa Bluetooth</string>
+    <string formatted="false" name="skip_bluetooth_connection">Laktawan</string>
+    <string formatted="false" name="connecting_please_wait">Kumokonekta sa device mo.\nPakihintay…</string>
+    <string formatted="false" name="bt_connection_failed">Hindi nakakonekta sa device!</string>
+    <string formatted="false" name="none_found">Walang nahanap na hindi naka-pair na device</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information_title">Kailangan ng koneksyon sa Bluetooth!</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information">Para malaro ang larong ito nang multiplayer, kailangan ng koneksyon sa Bluetooth. Kailangang simulan ng dalawang manlalaro ang laro at nasa screen na ito sila para gumana nang maayos ang koneksyon!</string>
+    <!--  -->
+    <!-- Arduino Bricks -->
+    <string formatted="false" name="brick_arduino_select_digital_value">Itakda ang Arduino digital pin</string>
+    <string formatted="false" name="brick_arduino_select_analog_value">Itakda ang Arduino PWM~ pin</string>
+    <string formatted="false" name="brick_arduino_set_pin_value_to">sa</string>
+    <!--  -->
+    <!-- Raspi Bricks -->
+    <string formatted="false" name="brick_raspi_select_digital_value">Itakda ang Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_set_pin_value_to">sa</string>
+    <string formatted="false" name="brick_raspi_if_begin">Kung ang Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_if_begin_second_part">ay totoo, gawin</string>
+    <string formatted="false" name="brick_raspi_when_begin">Kapag ang Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_when_equals">ay naging</string>
+    <string formatted="false" name="brick_raspi_pressed_text">mataas</string>
+    <string formatted="false" name="brick_raspi_released_text">mababa</string>
+    <string formatted="false" name="brick_raspi_set_pwm">Itakda ang Raspberry Pi PWM pin</string>
+    <!--  -->
+    <!-- Raspi Settings -->
+    <string formatted="false" name="raspi_settings_title_name">Mga setting ng Raspberry Pi</string>
+    <string formatted="false" name="raspi_settings_gpio_version">Bersyon ng GPIO</string>
+    <string formatted="false" name="error_connecting_to">Error: Hindi makakonekta sa %s : %d</string>
+    <!--  -->
+    <!-- MQTT Settings -->
+    <string formatted="false" name="preference_title_enable_mqtt_bricks">Extension para sa MQTT</string>
+    <string formatted="false" name="preference_description_mqtt_bricks">Payagan ang app na kumonekta sa mga MQTT broker</string>
+    <string formatted="false" name="preference_title_mqtt_enabled">I-enable ang mga MQTT block</string>
+    <string formatted="false" name="preference_description_mqtt_enabled">I-enable ang mga block at sensor para sa MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_category">Mga setting ng MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_broker_host">Host ng broker</string>
+    <string formatted="false" name="preference_description_mqtt_broker_host">IP address o hostname ng MQTT broker</string>
+    <string formatted="false" name="preference_title_mqtt_broker_port">Port ng broker</string>
+    <string formatted="false" name="preference_description_mqtt_broker_port">Numero ng port ng MQTT broker (1–65535)</string>
+    <string formatted="false" name="preference_title_mqtt_use_tls">Gumamit ng TLS</string>
+    <string formatted="false" name="preference_title_mqtt_username">Username</string>
+    <string formatted="false" name="preference_title_mqtt_password">Password</string>
+    <string formatted="false" name="preference_title_mqtt_client_id">Client ID</string>
+    <string formatted="false" name="preference_mqtt_port_invalid">Dapat numero mula 1 hanggang 65535 ang port</string>
+    <!--  -->
+    <!-- Lego Mindstorms Strings -->
+    <string formatted="false" name="nxt_brick_motor_move">Itakda ang NXT motor</string>
+    <string formatted="false" name="nxt_motor_speed_to">sa</string>
+    <string formatted="false" name="nxt_motor_speed">bilis</string>
+    <string formatted="false" name="nxt_brick_motor_turn_angle">Paikutin ang NXT motor</string>
+    <string formatted="false" name="nxt_motor_move_by">nang</string>
+    <string formatted="false" name="nxt_motor_stop">Ihinto ang NXT motor</string>
+    <string formatted="false" name="nxt_play_tone">Tumugtog ng NXT tone</string>
+    <string formatted="false" name="nxt_tone_duration">Tagal</string>
+    <string formatted="false" name="nxt_tone_frequency">Dalas</string>
+    <string formatted="false" name="nxt_tone_hundred_hz">×100Hz</string>
+    <string formatted="false" name="nxt_motor_a">A</string>
+    <string formatted="false" name="nxt_motor_b">B</string>
+    <string formatted="false" name="nxt_motor_c">C</string>
+    <string formatted="false" name="nxt_motor_b_and_c">B+C</string>
+    <string formatted="false" name="nxt_motor_all">Lahat</string>
+    <string formatted="false" name="nxt_choose_sensor_1">Sensor na nakakonekta sa port 1</string>
+    <string formatted="false" name="nxt_choose_sensor_2">Sensor na nakakonekta sa port 2</string>
+    <string formatted="false" name="nxt_choose_sensor_3">Sensor na nakakonekta sa port 3</string>
+    <string formatted="false" name="nxt_choose_sensor_4">Sensor na nakakonekta sa port 4</string>
+    <string formatted="false" name="nxt_no_sensor">wala</string>
+    <string formatted="false" name="nxt_sensor_touch">NXT sensor ng pagpindot</string>
+    <string formatted="false" name="nxt_sensor_sound">NXT sensor ng tunog</string>
+    <string formatted="false" name="nxt_sensor_light">NXT sensor ng ilaw</string>
+    <string formatted="false" name="nxt_sensor_light_active">NXT sensor ng ilaw, aktibo</string>
+    <string formatted="false" name="nxt_sensor_ultrasonic">NXT ultrasonic sensor</string>
+    <string formatted="false" name="nxt_sensor_not_found">Hindi nahanap ang sensor!</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_title">Configuration ng NXT sensor</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog">I-disable ang info dialog</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog_description">Hindi ipinapakita ang mga NXT setting ng proyekto kapag binubuksan ang isang proyekto.</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors_description">Nakadepende sa proyekto kung aling NXT sensor ang nasa aling port, at mako-configure lang ito sa mga nakabukas na proyekto.</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_text">Gumagamit ang kasalukuyang proyekto ng mga Lego Mindstorms NXT block o sensor. Para gumana ito nang maayos, ikonekta ang mga sensor sa robot nang ganito</string>
+    <string formatted="false" name="lego_port_1">Port 1</string>
+    <string formatted="false" name="lego_port_2">Port 2</string>
+    <string formatted="false" name="lego_port_3">Port 3</string>
+    <string formatted="false" name="lego_port_4">Port 4</string>
+    <string formatted="false" name="lego_sensor_config_dont_show_again">Huwag nang ipakita ulit ang mensaheng ito.</string>
+    <string formatted="false" name="lego_sensor_port_config_dialog_title">Pumili ng port para kumonekta sa %1$s.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_title">Configuration ng EV3 sensor</string>
+    <string formatted="false" name="preference_disable_ev3_info_dialog_description">Hindi ipinapakita ang mga EV3 setting ng proyekto kapag binubuksan ang isang proyekto.</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors_description">Nakadepende sa proyekto kung aling EV3 sensor ang nasa aling port, at mako-configure lang ito sa mga nakabukas na proyekto.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_text">Gumagamit ang kasalukuyang proyekto ng mga Lego Mindstorms EV3 block o sensor. Para gumana ito nang maayos, ikonekta ang mga sensor sa robot nang ganito</string>
+    <string formatted="false" name="ev3_choose_sensor_1">Sensor na nakakonekta sa port 1</string>
+    <string formatted="false" name="ev3_choose_sensor_2">Sensor na nakakonekta sa port 2</string>
+    <string formatted="false" name="ev3_choose_sensor_3">Sensor na nakakonekta sa port 3</string>
+    <string formatted="false" name="ev3_choose_sensor_4">Sensor na nakakonekta sa port 4</string>
+    <string formatted="false" name="ev3_no_sensor">wala</string>
+    <string formatted="false" name="ev3_sensor_touch">EV3 sensor ng pagpindot</string>
+    <string formatted="false" name="ev3_sensor_infrared">EV3 infrared sensor</string>
+    <string formatted="false" name="ev3_sensor_color">EV3 sensor ng kulay</string>
+    <string formatted="false" name="ev3_sensor_color_ambient">EV3 sensor ng kulay, ambient</string>
+    <string formatted="false" name="ev3_sensor_color_reflected">EV3 sensor ng kulay, reflected</string>
+    <string formatted="false" name="ev3_sensor_hitechnic_color">HiTechnic sensor ng kulay</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_c">NXT sensor ng temperatura (°C)</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_f">NXT sensor ng temperatura (°F)</string>
+    <string formatted="false" name="ev3_sensor_nxt_light">NXT sensor ng ilaw</string>
+    <string formatted="false" name="ev3_sensor_nxt_light_active">NXT sensor ng ilaw, aktibo</string>
+    <string formatted="false" name="ev3_sensor_nxt_sound">NXT sensor ng tunog</string>
+    <string formatted="false" name="ev3_sensor_nxt_ultrasonic">NXT ultrasonic sensor</string>
+    <string formatted="false" name="ev3_motor_a">A</string>
+    <string formatted="false" name="ev3_motor_b">B</string>
+    <string formatted="false" name="ev3_motor_c">C</string>
+    <string formatted="false" name="ev3_motor_d">D</string>
+    <string formatted="false" name="ev3_motor_b_and_c">B+C</string>
+    <string formatted="false" name="ev3_motor_all">Lahat</string>
+    <string formatted="false" name="ev3_play_tone">Tumugtog ng EV3 tone</string>
+    <string formatted="false" name="ev3_tone_duration_for">nang</string>
+    <string formatted="false" name="ev3_tone_volume">Lakas</string>
+    <string formatted="false" name="ev3_tone_percent">%</string>
+    <string formatted="false" name="ev3_motor_stop">Ihinto ang EV3 motor</string>
+    <string formatted="false" name="ev3_motor_move">Itakda ang EV3 motor</string>
+    <string formatted="false" name="ev3_brick_motor_turn_angle">Paikutin ang EV3 motor</string>
+    <string formatted="false" name="ev3_motor_move_by">nang</string>
+    <string formatted="false" name="ev3_set_led_status">Itakda ang status ng EV3 LED</string>
+    <string formatted="false" name="ev3_led_status_off">Naka-off</string>
+    <string formatted="false" name="ev3_led_status_green">Berde</string>
+    <string formatted="false" name="ev3_led_status_red">Pula</string>
+    <string formatted="false" name="ev3_led_status_orange">Kahel</string>
+    <string formatted="false" name="ev3_led_status_green_flashing">Kumikislap na berde</string>
+    <string formatted="false" name="ev3_led_status_red_flashing">Kumikislap na pula</string>
+    <string formatted="false" name="ev3_led_status_orange_flashing">Kumikislap na kahel</string>
+    <string formatted="false" name="ev3_led_status_green_pulse">Pumipintig na berde</string>
+    <string formatted="false" name="ev3_led_status_red_pulse">Pumipintig na pula</string>
+    <string formatted="false" name="ev3_led_status_orange_pulse">Pumipintig na kahel</string>
+    <!--  -->
+    <!-- Drone Bricks -->
+    <string formatted="false" name="brick_drone_takeoff_land">Paliparin / ilapag ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_play_led_animation">I-play ang flash animation ng AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_flip">Ipa-flip ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_left">Igalaw pakaliwa ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_right">Igalaw pakanan ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_forward">Igalaw pasulong ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_backward">Igalaw paatras ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_up">Igalaw pataas ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_down">Igalaw pababa ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_emergency">Emergency na paghinto ng AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_turn_right">Ipihit pakanan ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_turn_left">Ipihit pakaliwa ang AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_set_config">Itakda ang config ng AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_switch_camera">Palitan ang camera ng AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_set_altitude">Limitasyon ng taas</string>
+    <string formatted="false" name="brick_drone_set_vertical_speed">Limitasyon ng patayong bilis</string>
+    <string formatted="false" name="brick_drone_set_rotation_speed">Limitasyon ng bilis ng pag-ikot</string>
+    <string formatted="false" name="brick_drone_set_tilt_limit">Limitasyon ng pagkiling</string>
+    <string formatted="false" name="brick_drone_with.">nang may</string>
+    <string formatted="false" name="brick_drone_power">lakas</string>
+    <!--  -->
+    <!-- Drone play led animation strings -->
+    <string formatted="false" name="drone_animation_blinkgreenred">Kumislap nang berde at pula</string>
+    <string formatted="false" name="drone_animation_blinkgreen">Kumislap nang berde</string>
+    <string formatted="false" name="drone_animation_blinkred">Kumislap nang pula</string>
+    <string formatted="false" name="drone_animation_blinkorange">Kumislap nang kahel</string>
+    <string formatted="false" name="drone_animation_snakegreenred">Ahas na berde at pula</string>
+    <string formatted="false" name="drone_animation_fire">Apoy</string>
+    <string formatted="false" name="drone_animation_standard">Standard</string>
+    <string formatted="false" name="drone_animation_red">Pula</string>
+    <string formatted="false" name="drone_animation_green">Berde</string>
+    <string formatted="false" name="drone_animation_redsnake">Pulang ahas</string>
+    <string formatted="false" name="drone_animation_blank">Walang ilaw</string>
+    <string formatted="false" name="drone_animation_rightmissile">Missile sa kanan</string>
+    <string formatted="false" name="drone_animation_leftmissile">Missile sa kaliwa</string>
+    <string formatted="false" name="drone_animation_doublemissile">Dobleng missile</string>
+    <string formatted="false" name="drone_animation_frontleftgreenothersred">Berde sa harap-kaliwa, pula ang iba</string>
+    <string formatted="false" name="drone_animation_frontrightgreenothersred">Berde sa harap-kanan, pula ang iba</string>
+    <string formatted="false" name="drone_animation_rearrightgreenothersred">Berde sa likod-kanan, pula ang iba</string>
+    <string formatted="false" name="drone_animation_rearleftgreenothersred">Berde sa likod-kaliwa, pula ang iba</string>
+    <string formatted="false" name="drone_animation_leftgreenrightred">Berde sa kaliwa, pula sa kanan</string>
+    <string formatted="false" name="drone_animation_leftredrightgreen">Pula sa kaliwa, berde sa kanan</string>
+    <string formatted="false" name="drone_animation_blinkstandard">Standard na pagkislap</string>
+    <!-- Jumping Sumo Bricks -->
+    <string formatted="false" name="brick_jumping_sumo_move_forward">Igalaw pasulong ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_move_backward">Igalaw paatras ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_animation">Mga animation ng Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_no_sound">Walang tunog ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_long">Patalunin nang malayo ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_high">Patalunin nang mataas ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_left">Ipihit pakaliwa ang Jumping Sumo nang</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_right">Ipihit pakanan ang Jumping Sumo nang</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_text">digri</string>
+    <string formatted="false" name="brick_jumping_sumo_turn">Ipa-flip ang Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_taking_picture">Kumuha ng litrato gamit ang Jumping Sumo</string>
+    <!--  -->
+    <!-- defaultJumpingSumoValues -->
+    <string formatted="false" name="default_jumping_sumo_project_sprites_sound">Tunog</string>
+    <!--  -->
+    <!-- Jumping Sumo animation strings -->
+    <string formatted="false" name="animation_spin">Umikot</string>
+    <string formatted="false" name="animation_tab">Tab</string>
+    <string formatted="false" name="animation_slowshake">Mabagal na pag-alog</string>
+    <string formatted="false" name="animation_metronome">Metronome</string>
+    <string formatted="false" name="animation_ondulation">Pag-alon</string>
+    <string formatted="false" name="animation_spinjump">Talong paikot</string>
+    <string formatted="false" name="animation_spiral">Spiral</string>
+    <string formatted="false" name="animation_slalom">Slalom</string>
+    <!-- Jumping Sumo sound strings -->
+    <string formatted="false" name="jumping_sumo_volume">Lakas ng tunog</string>
+    <string formatted="false" name="sound_default">Normal</string>
+    <string formatted="false" name="sound_robot">Robot</string>
+    <string formatted="false" name="sound_insect">Insekto</string>
+    <string formatted="false" name="sound_monster">Halimaw</string>
+    <!--  -->
+    <!-- Shared arc and go-through strings -->
+    <string formatted="false" name="direction_left">pakaliwa</string>
+    <string formatted="false" name="direction_right">pakanan</string>
+    <string formatted="false" name="arc_direction">Gumalaw nang paarko</string>
+    <string formatted="false" name="go_through">Dumaan sa</string>
+    <string formatted="false" name="go_through_target">at saka papunta sa</string>
+    <string formatted="false" name="arc_with_radius">na may radius na</string>
+    <string formatted="false" name="arc_for_degrees">nang</string>
+    <!--  -->
+    <!-- Phiro bricks -->
+    <!-- motor -->
+    <string formatted="false" name="phiro_motor_stop">Ihinto ang Phiro motor</string>
+    <string formatted="false" name="brick_phiro_motor_forward_action">Igalaw pasulong ang Phiro motor</string>
+    <string formatted="false" name="brick_phiro_motor_backward_action">Igalaw paatras ang Phiro motor</string>
+    <string formatted="false" name="phiro_motor_speed">Bilis</string>
+    <!-- sensor -->
+    <string formatted="false" name="brick_phiro_sensor_begin">Kung ang Phiro</string>
+    <string formatted="false" name="brick_phiro_sensor_second_part">ay naka-activate</string>
+    <!-- tone -->
+    <string formatted="false" name="phiro_play_tone">Tumugtog ng musika sa Phiro\n</string>
+    <string formatted="false" name="phiro_tone_duration">Tagal</string>
+    <string formatted="false" name="brick_phiro_select_tone">tono</string>
+    <string formatted="false" name="phiro_seconds">segundo</string>
+    <!-- light -->
+    <string formatted="false" name="brick_phiro_rgb_led_action">Itakda ang ilaw ng Phiro</string>
+    <string formatted="false" name="phiro_rgb_led_red">Pula</string>
+    <string formatted="false" name="phiro_rgb_led_green">Berde</string>
+    <string formatted="false" name="phiro_rgb_led_blue">Asul</string>
+    <!--  -->
+    <!-- Phiro tone strings -->
+    <string formatted="false" name="phiro_tone_do">Do</string>
+    <string formatted="false" name="phiro_tone_re">Re</string>
+    <string formatted="false" name="phiro_tone_mi">Mi</string>
+    <string formatted="false" name="phiro_tone_fa">Fa</string>
+    <string formatted="false" name="phiro_tone_so">So</string>
+    <string formatted="false" name="phiro_tone_la">La</string>
+    <string formatted="false" name="phiro_tone_ti">Ti</string>
+    <!--  -->
+    <!-- Phiro motor strings -->
+    <string formatted="false" name="phiro_motor_left">Kaliwa</string>
+    <string formatted="false" name="phiro_motor_right">Kanan</string>
+    <string formatted="false" name="phiro_motor_both">Pareho</string>
+    <!--  -->
+    <!-- Phiro light strings -->
+    <string formatted="false" name="phiro_light_left">Kaliwa</string>
+    <string formatted="false" name="phiro_light_right">Kanan</string>
+    <string formatted="false" name="phiro_light_both">Pareho</string>
+    <!--  -->
+    <!-- Phiro sensor strings -->
+    <string formatted="false" name="phiro_sensor_front_left">Sensor sa harap-kaliwa</string>
+    <string formatted="false" name="phiro_sensor_front_right">Sensor sa harap-kanan</string>
+    <string formatted="false" name="phiro_sensor_side_left">Sensor sa gilid-kaliwa</string>
+    <string formatted="false" name="phiro_sensor_side_right">Sensor sa gilid-kanan</string>
+    <string formatted="false" name="phiro_sensor_bottom_left">Sensor sa ilalim-kaliwa</string>
+    <string formatted="false" name="phiro_sensor_bottom_right">Sensor sa ilalim-kanan</string>
+    <!--  -->
+    <string formatted="false" name="color_red">pula</string>
+    <string formatted="false" name="color_green">berde</string>
+    <string formatted="false" name="color_blue">asul</string>
+    <!-- -->
+    <!-- Formula editor strings -->
+    <string formatted="false" name="formula_editor_data">Data</string>
+    <string formatted="false" name="formula_editor_true">totoo</string>
+    <string formatted="false" name="formula_editor_false">mali</string>
+    <string formatted="false" name="formula_editor_decimal_mark">.</string>
+    <string formatted="false" name="formula_editor_title">Formula editor</string>
+    <string formatted="false" name="formula_editor_changes_discarded">Itinapon ang mga pagbabago!</string>
+    <string formatted="false" name="formula_editor_parse_fail">Hindi wasto ang formula!</string>
+    <string formatted="false" name="formula_nothing_selected">Tukuyin ang input value</string>
+    <string formatted="false" name="formula_editor_parse_fail_formula_too_long">Masyadong mahaba ang formula!</string>
+    <string formatted="false" name="formula_editor_choose_object_variable">Mga katangian ng aktor o bagay na ito</string>
+    <string formatted="false" name="formula_editor_bracket_open">(</string>
+    <string formatted="false" name="formula_editor_bracket_close">)</string>
+    <string formatted="false" name="formula_editor_function_sin">sine</string>
+    <string formatted="false" name="formula_editor_function_sin_parameter">(90)</string>
+    <string formatted="false" name="formula_editor_function_cos">cosine</string>
+    <string formatted="false" name="formula_editor_function_cos_parameter">(360)</string>
+    <string formatted="false" name="formula_editor_function_tan">tangent</string>
+    <string formatted="false" name="formula_editor_function_tan_parameter">(45)</string>
+    <string formatted="false" name="formula_editor_function_ln">natural na logarithm</string>
+    <string formatted="false" name="formula_editor_function_ln_parameter">(2.718281828459)</string>
+    <string formatted="false" name="formula_editor_function_log">decimal na logarithm</string>
+    <string formatted="false" name="formula_editor_function_log_parameter">(10)</string>
+    <string formatted="false" name="formula_editor_function_pi">pi</string>
+    <string formatted="false" name="formula_editor_function_pi_parameter"></string>
+    <string formatted="false" name="formula_editor_object_color">kulay</string>
+    <string formatted="false" name="formula_editor_function_sqrt">square root</string>
+    <string formatted="false" name="formula_editor_function_sqrt_parameter">(4)</string>
+    <string formatted="false" name="formula_editor_function_rand">random na value mula hanggang</string>
+    <string formatted="false" name="formula_editor_function_rand_parameter">(1,6)</string>
+    <string formatted="false" name="formula_editor_function_abs">absolute value</string>
+    <string formatted="false" name="formula_editor_function_abs_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_round">i-round</string>
+    <string formatted="false" name="formula_editor_function_round_parameter">(1.6)</string>
+    <string formatted="false" name="formula_editor_function_mod">modulo</string>
+    <string formatted="false" name="formula_editor_function_mod_parameter">(3,2)</string>
+    <string formatted="false" name="formula_editor_function_arcsin">arcsine</string>
+    <string formatted="false" name="formula_editor_function_arcsin_parameter">(0.5)</string>
+    <string formatted="false" name="formula_editor_function_arccos">arccosine</string>
+    <string formatted="false" name="formula_editor_function_arccos_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_arctan">arctangent</string>
+    <string formatted="false" name="formula_editor_function_arctan_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_arctan2">arctangent2</string>
+    <string formatted="false" name="formula_editor_function_arctan2_parameter">(-1, 0)</string>
+    <string formatted="false" name="formula_editor_function_exp">exponent</string>
+    <string formatted="false" name="formula_editor_function_exp_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_power">kapangyarihan</string>
+    <string formatted="false" name="formula_editor_function_power_parameter">(2,3)</string>
+    <string formatted="false" name="formula_editor_function_floor">i-round pababa</string>
+    <string formatted="false" name="formula_editor_function_floor_parameter">(0.7)</string>
+    <string formatted="false" name="formula_editor_function_ceil">i-round pataas</string>
+    <string formatted="false" name="formula_editor_function_ceil_parameter">(0.3)</string>
+    <string formatted="false" name="formula_editor_function_max">pinakamalaki sa</string>
+    <string formatted="false" name="formula_editor_function_max_parameter">(5,4)</string>
+    <string formatted="false" name="formula_editor_function_min">pinakamaliit sa</string>
+    <string formatted="false" name="formula_editor_function_min_parameter">(7,2)</string>
+    <string formatted="false" name="formula_editor_function_if_then_else">kung saka kung hindi</string>
+    <string formatted="false" name="formula_editor_function_if_then_else_parameter">(mali, 2, 3)</string>
+    <string formatted="false" name="formula_editor_function_true">totoo</string>
+    <string formatted="false" name="formula_editor_function_false">mali</string>
+    <string formatted="false" name="formula_editor_function_length">haba</string>
+    <string formatted="false" name="formula_editor_function_length_parameter">(\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_letter">titik</string>
+    <string formatted="false" name="formula_editor_function_letter_parameter">(1,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_subtext">bahagi ng teksto</string>
+    <string formatted="false" name="formula_editor_function_subtext_parameter">(3,5,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_join">pagdugtungin</string>
+    <string formatted="false" name="formula_editor_function_join_parameter">(\'hello\',\' world\')</string>
+    <string formatted="false" name="formula_editor_function_join3">pagdugtungin</string>
+    <string formatted="false" name="formula_editor_function_join3_parameter">(\'hello\',\' world\',\'!\')</string>
+    <string formatted="false" name="formula_editor_function_regex">regular expression</string>
+    <string formatted="false" name="formula_editor_function_regex_parameter">(\' an? ([^ .]+)\',\'I am a panda.\')</string>
+    <string formatted="false" name="formula_editor_function_regex_assistant">Katulong sa regular expression</string>
+    <string formatted="false" name="formula_editor_dialog_regular_expression_assistant_title">Katulong sa regular expression</string>
+    <string formatted="false" name="formula_editor_function_regex_html_extractor_not_found">Hindi nahanap ang keyword.</string>
+    <string formatted="false" name="formula_editor_function_regex_json_extractor_title">JSON extractor</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_digital">arduino digital pin</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_analog">arduino analog pin</string>
+    <string formatted="false" name="formula_editor_function_raspi_read_pin_value_digital">raspberry pi pin</string>
+    <string formatted="false" name="formula_editor_function_pin_default_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_finger_x">x ng pagpindot sa entablado</string>
+    <string formatted="false" name="formula_editor_function_finger_y">y ng pagpindot sa entablado</string>
+    <string formatted="false" name="formula_editor_function_is_finger_touching">pinipindot ang entablado</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_x">x ng pagpindot sa entablado</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_y">y ng pagpindot sa entablado</string>
+    <string formatted="false" name="formula_editor_function_is_multi_finger_touching">pinipindot ang entablado</string>
+    <string formatted="false" name="formula_editor_function_index_of_last_finger">index ng huling pagpindot sa entablado</string>
+    <string formatted="false" name="formula_editor_function_number_of_current_touches">bilang ng kasalukuyang pagpindot</string>
+    <string formatted="false" name="formula_editor_function_index_of_current_touch">index ng kasalukuyang pagpindot</string>
+    <string formatted="false" name="formula_editor_function_no_parameter"></string>
+    <string formatted="false" name="formula_editor_function_touch_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_list_item">item</string>
+    <string formatted="false" name="formula_editor_function_list_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_contains">naglalaman ng</string>
+    <string formatted="false" name="formula_editor_function_contains_parameter">(*list name*,1)</string>
+    <string formatted="false" name="formula_editor_function_index_of_item">index ng item</string>
+    <string formatted="false" name="formula_editor_function_index_of_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_number_of_items">bilang ng mga item</string>
+    <string formatted="false" name="formula_editor_function_number_of_items_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_flatten">pagdugtungin ang mga item</string>
+    <string formatted="false" name="formula_editor_function_flatten_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_collision">dumidikit sa aktor o bagay</string>
+    <string formatted="false" name="formula_editor_function_collides_with_edge">dumidikit sa gilid</string>
+    <string formatted="false" name="formula_editor_function_touched">dumidikit sa daliri</string>
+    <string formatted="false" name="formula_editor_function_collides_with_color">dumidikit sa kulay</string>
+    <string formatted="false" name="formula_editor_function_color_touches_color">kulay na dumidikit sa kulay</string>
+    <string formatted="false" name="formula_editor_sensor_color_at_x_y">kulay sa x y</string>
+    <string formatted="false" name="formula_editor_sensor_color_equals_color">kulay ay katumbas ng kulay nang may % tolerance</string>
+    <string formatted="false" name="formula_editor_sensor_x_acceleration">acceleration x</string>
+    <string formatted="false" name="formula_editor_sensor_y_acceleration">acceleration y</string>
+    <string formatted="false" name="formula_editor_sensor_z_acceleration">acceleration z</string>
+    <string formatted="false" name="formula_editor_sensor_compass_direction">direksyon ng compass</string>
+    <string formatted="false" name="formula_editor_sensor_latitude">latitude</string>
+    <string formatted="false" name="formula_editor_sensor_longitude">longitude</string>
+    <string formatted="false" name="formula_editor_sensor_location_accuracy">katumpakan ng lokasyon</string>
+    <string formatted="false" name="formula_editor_sensor_altitude">altitude</string>
+    <string formatted="false" name="formula_editor_sensor_user_language">wika ng user</string>
+    <string formatted="false" name="formula_editor_sensor_x_inclination">pagkiling x</string>
+    <string formatted="false" name="formula_editor_sensor_y_inclination">pagkiling y</string>
+    <string formatted="false" name="formula_editor_sensor_loudness">lakas ng tunog</string>
+    <string formatted="false" name="formula_editor_sensor_timer">timer</string>
+    <string formatted="false" name="formula_editor_sensor_date_year">taon</string>
+    <string formatted="false" name="formula_editor_sensor_date_month">buwan</string>
+    <string formatted="false" name="formula_editor_sensor_date_day">araw</string>
+    <string formatted="false" name="formula_editor_sensor_date_weekday">araw ng linggo</string>
+    <string formatted="false" name="formula_editor_sensor_time_hour">oras</string>
+    <string formatted="false" name="formula_editor_sensor_time_minute">minuto</string>
+    <string formatted="false" name="formula_editor_sensor_time_second">segundo</string>
+    <string formatted="false" name="formula_editor_sensor_drone_battery_status">status ng baterya ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_emergency_state">emergency state ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_flying">lumilipad ang drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_initialized">naka-initialize ang drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_active">aktibo ang usb ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_remaining_time">natitirang oras ng usb ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_camera_ready">handa ang camera ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_record_ready">handang mag-record ang drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_recording">nagre-record ang camera ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_drone_num_frames">bilang ng frame ng camera ng drone</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_1">NXT sensor 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_2">NXT sensor 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_3">NXT sensor 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_4">NXT sensor 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_1">EV3 sensor 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_2">EV3 sensor 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_3">EV3 sensor 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_4">EV3 sensor 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_touch">NXT pagpindot</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_sound">NXT tunog</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light">NXT ilaw</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light_active">NXT ilaw, aktibo</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_ultrasonic">NXT ultrasonic</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_touch">EV3 pagpindot</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_infrared">EV3 infrared</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color">EV3 kulay</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_ambient">EV3 ambient na kulay</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_reflected">EV3 reflected na kulay</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_hitechnic_color">EV3 HiTechnic na kulay</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_c">EV3 NXT temperatura sa °C</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_f">EV3 NXT temperatura sa °F</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light">EV3 NXT ilaw</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light_active">EV3 NXT ilaw, aktibo</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_sound">EV3 NXT tunog</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_ultrasonic">EV3 NXT ultrasonic</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_a_pressed">pinindot ang gamepad A</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_b_pressed">pinindot ang gamepad B</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_up_pressed">pinindot ang gamepad pataas</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_down_pressed">pinindot ang gamepad pababa</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_pressed">pinindot ang gamepad pakaliwa</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_pressed">pinindot ang gamepad pakanan</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_a_pressed">pinindot ang gamepad button A▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_b_pressed">pinindot ang gamepad button B▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_x_pressed">pinindot ang gamepad button X▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_y_pressed">pinindot ang gamepad button Y▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_up_pressed">pinindot ang gamepad button pataas▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_down_pressed">pinindot ang gamepad button pababa▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_left_pressed">pinindot ang gamepad button pakaliwa▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_right_pressed">pinindot ang gamepad button pakanan▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_start_pressed">pinindot ang gamepad button start▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_select_pressed">pinindot ang gamepad button select▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l1_pressed">pinindot ang gamepad button L1▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l2_pressed">pinindot ang gamepad button L2▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r1_pressed">pinindot ang gamepad button R1▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r2_pressed">pinindot ang gamepad button R2▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_any_pressed">pinindot ang gamepad button kahit alin▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_x">kaliwang stick ng gamepad x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_y">kaliwang stick ng gamepad y</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_x">kanang stick ng gamepad x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_y">kanang stick ng gamepad y</string>
+    <string formatted="false" name="preference_title_enable_physical_gamepad_bricks">Extension para sa gamepad</string>
+    <string formatted="false" name="preference_description_physical_gamepad_bricks">Payagan ang paggamit ng pisikal na gamepad</string>
+    <string formatted="false" name="preference_gamepad_enable_bricks">I-enable ang mga block at sensor</string>
+    <string formatted="false" name="preference_title_gamepad_swap_face_buttons">Pagpalitin ang A/B at X/Y</string>
+    <string formatted="false" name="preference_description_gamepad_swap_face_buttons">Para sa mga gamepad na baligtad mag-ulat ng A at B, at ng X at Y</string>
+    <string formatted="false" name="preference_title_gamepad_detect_face_buttons">Tukuyin ang ayos ng mga button</string>
+    <string formatted="false" name="preference_description_gamepad_detect_face_buttons">Alamin sa isang pindot ng A kung kailangang pagpalitin ang A/B at X/Y</string>
+    <string formatted="false" name="dialog_gamepad_detect_face_buttons">Pindutin ang button na may markang A sa iyong gamepad, o ang ibabang button kung may mga simbolo ang iyong mga button.</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_as_labeled">Iniuulat ang A bilang A, kaya hindi pinagpapalit ang A/B at X/Y</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_swapped">Iniuulat ang A bilang B, kaya pinagpapalit ang A/B at X/Y</string>
+    <string formatted="false" name="preference_title_gamepad_keylinker">KeyLinker app</string>
+    <string formatted="false" name="preference_description_gamepad_keylinker">Maaaring i-set up ang ilang gamepad gamit ang KeyLinker app ng ShenZhen ZhiXu Technology Co., Ltd., halimbawa para i-remap ang mga button o i-adjust ang gitna at response curve ng mga stick.</string>
+    <string formatted="false" name="formula_editor_sensor_stage_width">lapad ng entablado</string>
+    <string formatted="false" name="formula_editor_sensor_stage_height">taas ng entablado</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_left">phiro sensor sa harap-kaliwa</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_right">phiro sensor sa harap-kanan</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_left">phiro sensor sa gilid-kaliwa</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_right">phiro sensor sa gilid-kanan</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_left">phiro sensor sa ilalim-kaliwa</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_right">phiro sensor sa ilalim-kanan</string>
+    <string formatted="false" name="formula_editor_nfc_tag_id">id ng nfc tag</string>
+    <string formatted="false" name="formula_editor_nfc_tag_message">mensahe ng nfc tag</string>
+    <string formatted="false" name="formula_editor_object_x">posisyon x</string>
+    <string formatted="false" name="formula_editor_object_y">posisyon y</string>
+    <string formatted="false" name="formula_editor_object_transparency">transparency</string>
+    <string formatted="false" name="formula_editor_object_brightness">liwanag</string>
+    <string formatted="false" name="formula_editor_object_size">laki</string>
+    <string formatted="false" name="formula_editor_object_rotation">direksyon ng paggalaw</string>
+    <string formatted="false" name="formula_editor_object_rotation_look">direksyon ng itsura</string>
+    <string formatted="false" name="formula_editor_object_layer">layer</string>
+    <string formatted="false" name="formula_editor_object_x_velocity">bilis x</string>
+    <string formatted="false" name="formula_editor_object_y_velocity">bilis y</string>
+    <string formatted="false" name="formula_editor_object_angular_velocity">bilis ng pag-ikot</string>
+    <string formatted="false" name="formula_editor_object_look_number">numero ng itsura</string>
+    <string formatted="false" name="formula_editor_object_look_name">pangalan ng itsura</string>
+    <string formatted="false" name="formula_editor_object_number_of_looks">bilang ng mga itsura</string>
+    <string formatted="false" name="formula_editor_object_background_number">numero ng background</string>
+    <string formatted="false" name="formula_editor_object_background_name">pangalan ng background</string>
+    <string formatted="false" name="formula_editor_object_number_of_backgrounds">bilang ng mga background</string>
+    <string formatted="false" name="formula_editor_object_distance_to">layo sa posisyon ng pagpindot</string>
+    <string formatted="false" name="formula_editor_confirm">Kumpirmahin</string>
+    <string formatted="false" name="formula_editor_object">Mga katangian</string>
+    <string formatted="false" name="formula_editor_functions">Mga function</string>
+    <string formatted="false" name="formula_editor_logic">Lohika</string>
+    <string formatted="false" name="formula_editor_device">Mga sensor</string>
+    <string formatted="false" name="formula_editor_device_sensors">Mga sensor ng device</string>
+    <string formatted="false" name="formula_editor_functions_maths">Matematika</string>
+    <string formatted="false" name="formula_editor_functions_strings">Teksto</string>
+    <string formatted="false" name="formula_editor_functions_lists">Mga listahan</string>
+    <string formatted="false" name="formula_editor_logic_boolean">Mga lohikal (Boolean) na operator at constant</string>
+    <string formatted="false" name="formula_editor_logic_comparison">Mga operator ng paghahambing</string>
+    <string formatted="false" name="formula_editor_object_look">Mga katangian ng itsura</string>
+    <string formatted="false" name="formula_editor_object_movement">Mga katangian ng paggalaw</string>
+    <string formatted="false" name="formula_editor_device_face_detection">Pagtukoy ng mukha</string>
+    <string formatted="false" name="formula_editor_device_face_name_detection">Pagtukoy ng pangalan ng mukha</string>
+    <string formatted="false" name="formula_editor_device_pose_detection">Pagtukoy ng tindig</string>
+    <string formatted="false" name="formula_editor_device_text_recognition">Pagkilala ng teksto</string>
+    <string formatted="false" name="formula_editor_device_object_recognition">Pagkilala ng mga bagay</string>
+    <string formatted="false" name="formula_editor_device_date_and_time">Petsa at oras</string>
+    <string formatted="false" name="formula_editor_device_touch_detection">Pagtukoy ng pagpindot</string>
+    <string formatted="false" name="formula_editor_device_lego_nxt">Lego Mindstorms NXT</string>
+    <string formatted="false" name="formula_editor_device_lego_ev3">Lego Mindstorms EV3</string>
+    <string formatted="false" name="formula_editor_device_arduino">Arduino</string>
+    <string formatted="false" name="formula_editor_device_phiro">Phiro</string>
+    <string formatted="false" name="formula_editor_device_raspberry">Raspberry Pi</string>
+    <string formatted="false" name="formula_editor_device_drone">Drone</string>
+    <string formatted="false" name="formula_editor_device_nfc">NFC</string>
+    <string formatted="false" name="formula_editor_device_cast">Chromecast</string>
+    <string formatted="false" name="formula_editor_device_gamepad">Gamepad</string>
+    <string formatted="false" name="formula_editor_string">Abc</string>
+    <string formatted="false" name="formula_editor_logic_notequal">≠</string>
+    <string formatted="false" name="formula_editor_logic_lesserthan">&lt;</string>
+    <string formatted="false" name="formula_editor_logic_greaterthan">&gt;</string>
+    <string formatted="false" name="formula_editor_logic_and">at</string>
+    <string formatted="false" name="formula_editor_logic_or">o</string>
+    <string formatted="false" name="formula_editor_logic_not">hindi</string>
+    <string formatted="false" name="formula_editor_logic_greaterequal">≥</string>
+    <string formatted="false" name="formula_editor_logic_leserequal">≤</string>
+    <string formatted="false" name="formula_editor_logic_equal">=</string>
+    <string formatted="false" name="formula_editor_operator_mult">×</string>
+    <string formatted="false" name="formula_editor_operator_plus">+</string>
+    <string formatted="false" name="formula_editor_operator_minus">-</string>
+    <string formatted="false" name="formula_editor_operator_divide">÷</string>
+    <string formatted="false" name="formula_editor_operator_power">^</string>
+    <string formatted="false" name="formula_editor_image_button_description_delete">i-delete</string>
+    <string formatted="false" name="formula_editor_image_button_description_calculate">kalkulahin</string>
+    <string formatted="false" name="formula_editor_image_button_description_confirm">kumpirmahin</string>
+    <string formatted="false" name="formula_editor_image_button_description_color_picker">pumili ng kulay</string>
+    <string formatted="false" name="formula_editor_image_button_description_functions_toggle">ipakita/itago ang mga function</string>
+    <string formatted="false" name="formula_editor_variable_dialog_title">Bagong variable</string>
+    <string formatted="false" name="formula_editor_list_dialog_title">Bagong listahan</string>
+    <string formatted="false" name="formula_editor_regex_html_extractor_dialog_title">HTML extractor</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_message">Gusto mo bang i-save ang mga pagbabago?</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_title">I-save ang mga pagbabago?</string>
+    <string formatted="false" name="formula_editor_new_string_name">Bagong teksto</string>
+    <string formatted="false" name="formula_editor_dialog_change_text">Baguhin ang teksto</string>
+    <string formatted="false" name="formula_editor_dialog_change_regular_expression">Baguhin ang regular expression</string>
+    <string formatted="false" name="formula_editor_fragment_data_current_items">mga kasalukuyang item</string>
+    <string formatted="false" name="formula_editor_data_dialog_is_list">Gawin itong listahan</string>
+    <string formatted="false" name="formula_editor_sensor_face_detected">nakikita ang unang mukha</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold">natukoy na pangalan ng mukha na may threshold</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold_parameter">(0.53)</string>
+    <string formatted="false" name="formula_editor_sensor_face_size">laki ng unang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_face_x_position">posisyon x ng unang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_face_y_position">posisyon y ng unang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_detected">nakikita ang ikalawang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_size">laki ng ikalawang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_x_position">posisyon x ng ikalawang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_y_position">posisyon y ng ikalawang mukha</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_x">tuktok ng ulo x</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_y">tuktok ng ulo y</string>
+    <string formatted="false" name="formula_editor_sensor_neck_x">leeg x</string>
+    <string formatted="false" name="formula_editor_sensor_neck_y">leeg y</string>
+    <string formatted="false" name="formula_editor_sensor_nose_x">ilong x</string>
+    <string formatted="false" name="formula_editor_sensor_nose_y">ilong y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_x">loob ng kaliwang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_y">loob ng kaliwang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_x">gitna ng kaliwang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_y">gitna ng kaliwang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_x">labas ng kaliwang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_y">labas ng kaliwang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_x">loob ng kanang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_y">loob ng kanang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_x">gitna ng kanang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_y">gitna ng kanang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_x">labas ng kanang mata x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_y">labas ng kanang mata y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_x">kaliwang tainga x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_y">kaliwang tainga y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_x">kanang tainga x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_y">kanang tainga y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_x">kaliwang sulok ng bibig x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_y">kaliwang sulok ng bibig y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_x">kanang sulok ng bibig x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_y">kanang sulok ng bibig y</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_x">kaliwang balikat x</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_y">kaliwang balikat y</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_x">kanang balikat x</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_y">kanang balikat y</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_x">kaliwang siko x</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_y">kaliwang siko y</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_x">kanang siko x</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_y">kanang siko y</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_x">kaliwang pulso x</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_y">kaliwang pulso y</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_x">kanang pulso x</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_y">kanang pulso y</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_x">buko ng kaliwang hinliliit x</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_y">buko ng kaliwang hinliliit y</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_x">buko ng kanang hinliliit x</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_y">buko ng kanang hinliliit y</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_x">buko ng kaliwang hintuturo x</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_y">buko ng kaliwang hintuturo y</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_x">buko ng kanang hintuturo x</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_y">buko ng kanang hintuturo y</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_x">buko ng kaliwang hinlalaki x</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_y">buko ng kaliwang hinlalaki y</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_x">buko ng kanang hinlalaki x</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_y">buko ng kanang hinlalaki y</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_x">kaliwang balakang x</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_y">kaliwang balakang y</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_x">kanang balakang x</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_y">kanang balakang y</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_x">kaliwang tuhod x</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_y">kaliwang tuhod y</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_x">kanang tuhod x</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_y">kanang tuhod y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_x">kaliwang bukung-bukong x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_y">kaliwang bukung-bukong y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_x">kanang bukung-bukong x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_y">kanang bukung-bukong y</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_x">kaliwang sakong x</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_y">kaliwang sakong y</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_x">kanang sakong x</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_y">kanang sakong y</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_x">dulo ng kaliwang paa x</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_y">dulo ng kaliwang paa y</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_x">dulo ng kanang paa x</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_y">dulo ng kanang paa y</string>
+    <string formatted="false" name="formula_editor_sensor_text_from_camera">teksto mula sa camera</string>
+    <string formatted="false" name="formula_editor_sensor_text_blocks_number">bilang ng mga text block</string>
+    <string formatted="false" name="formula_editor_function_text_block_x">text block x mula sa camera</string>
+    <string formatted="false" name="formula_editor_function_text_block_y">text block y mula sa camera</string>
+    <string formatted="false" name="formula_editor_function_text_block_size">laki ng text block mula sa camera</string>
+    <string formatted="false" name="formula_editor_function_text_block_from_camera">text block mula sa camera</string>
+    <string formatted="false" name="formula_editor_function_text_block_language_from_camera">wika ng text block mula sa camera</string>
+    <string formatted="false" name="formula_editor_function_text_block_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_get_id_of_detected_object">ID ng natukoy na bagay</string>
+    <string formatted="false" name="formula_editor_function_object_with_id_visible">nakikita ang bagay na may ID</string>
+    <string formatted="false" name="formula_editor_intro_title_formula_editor">Formula editor</string>
+    <string formatted="false" name="formula_editor_intro_summary_formula_editor">Gamit ang formula editor, puwede kang gumawa ng mga mathematical at lohikal na formula na magagamit mo sa iyong mga block.\n\nMagpatuloy sa pag-tap ng “SUSUNOD” o lumabas gamit ang “LAKTAWAN”.</string>
+    <string formatted="false" name="formula_editor_intro_title_input_field">Input field</string>
+    <string formatted="false" name="formula_editor_intro_summary_input_field">Dito mo makikita at mae-edit ang formula mo.</string>
+    <string formatted="false" name="formula_editor_intro_title_keyboard">Keyboard</string>
+    <string formatted="false" name="formula_editor_intro_summary_keyboard">Dito mo puwedeng gawin ang formula mo, gaya ng sa calculator.</string>
+    <string formatted="false" name="formula_editor_intro_title_compute">Kalkulahin</string>
+    <string formatted="false" name="formula_editor_intro_summary_compute">Para ipakita ang kasalukuyang resulta ng formula mo, puwede mong gamitin ang \"Kalkulahin\".</string>
+    <string formatted="false" name="formula_editor_intro_title_object">Mga katangian</string>
+    <string formatted="false" name="formula_editor_intro_summary_object">Koleksyon ito ng mga value na naglalarawan sa mga katangian ng kasalukuyan mong aktor o bagay. Halimbawa nito ang mga x- at y-coordinate, o ang kasalukuyang bilis.</string>
+    <string formatted="false" name="formula_editor_intro_title_functions">Mga function</string>
+    <string formatted="false" name="formula_editor_intro_summary_functions">Gaya ng calculator, maraming mathematical na function ang formula editor.\nMakikita mo rito ang mga trigonometric function gaya ng \"sin\" at \"cos\", isang random number generator, at mga function para sa teksto at listahan.</string>
+    <string formatted="false" name="formula_editor_intro_title_logic">Lohika</string>
+    <string formatted="false" name="formula_editor_intro_summary_logic">Ginagamit ang lohika para paghambingin ang mga value at pagsamahin ang mga lohikal na formula.\nPara paghambingin ang mga value, puwede kang gumamit ng mga lohikal na operasyon gaya ng \"&gt;\" (mas malaki sa) o \"=\" (katumbas ng).\nPara pagsamahin ang mga lohikal na formula, puwede kang gumamit ng mga lohikal na operasyon gaya ng \"AT\", \"O\" at \"HINDI\".</string>
+    <string formatted="false" name="formula_editor_intro_title_device">Mga sensor</string>
+    <string formatted="false" name="formula_editor_intro_summary_device">Sa \"Mga sensor\", makikita mo ang impormasyong nire-record ng device mo.\nHalimbawa, ang pagkiling ng device mo, o ang lakas ng tunog sa paligid mo.</string>
+    <string formatted="false" name="formula_editor_intro_title_data">Data</string>
+    <string formatted="false" name="formula_editor_intro_summary_data">Makikita rito ang mga variable at listahang ginagamit sa proyekto mo. \nPuwede mo lang itong ilagay sa formula mo, o magdagdag ng mga bago.</string>
+    <string formatted="false" name="formula_editor_listening_language_sensor">wika ng pakikinig</string>
+    <string formatted="false" name="formula_editor_speech_recognition">Pagkilala ng pananalita</string>
+    <string formatted="false" name="camera_error_text_detection">Nagkaproblema sa pagtukoy ng teksto. Maaaring may ilang component na dina-download pa sa background. Siguraduhing nakakonekta ka sa internet at bumalik mamaya.</string>
+    <string formatted="false" name="warning_formula_recognized">Naglagay ka ng teksto na mukhang formula. Kung gusto mong gumamit ng mga function, sensor, variable at iba pang formula element, piliin na lang ang mga ito gamit ang mga button sa formula editor.</string>
+    <!--  -->
+    <!-- Brick Data Editor Strings -->
+    <string formatted="false" name="brick_show_variable">Ipakita ang variable na</string>
+    <string formatted="false" name="brick_hide_variable">Itago ang variable na</string>
+    <string formatted="false" name="brick_show_variable_position">sa</string>
+    <string formatted="false" name="brick_show_variable_size">laki:</string>
+    <string formatted="false" name="brick_show_variable_color">kulay:</string>
+    <string formatted="false" name="brick_show_variable_aligned">nakahanay</string>
+    <string formatted="false" name="brick_show_variable_aligned_centered">sa gitna</string>
+    <string formatted="false" name="brick_show_variable_aligned_left">pakaliwa</string>
+    <string formatted="false" name="brick_show_variable_aligned_right">pakanan</string>
+    <string formatted="false" name="brick_context_dialog_pick_color">Pumili ng kulay</string>
+    <string formatted="false" name="brick_context_dialog_pick_note">Pumili ng nota</string>
+    <!-- -->
+    <!-- Camera related strings -->
+    <string formatted="false" name="brick_video">Itakda ang camera sa</string>
+    <string formatted="false" name="video_brick_camera_on">naka-on</string>
+    <string formatted="false" name="video_brick_camera_off">naka-off</string>
+    <string formatted="false" name="brick_choose_camera">Gamitin ang camera sa</string>
+    <string formatted="false" name="choose_camera_front">harap</string>
+    <string formatted="false" name="choose_camera_back">likod</string>
+    <string formatted="false" name="camera_error_generic">Nagkaproblema habang sinusubukang gamitin ang camera.</string>
+    <string formatted="false" name="camera_error_face_detection">Nagkaproblema sa pagtukoy ng mukha. Maaaring may ilang component na dina-download pa sa background. Siguraduhing nakakonekta ka sa internet at bumalik mamaya.</string>
+    <!-- -->
+    <!-- Cast strings -->
+    <string formatted="false" name="cast_gamepad_A">A</string>
+    <string formatted="false" name="cast_gamepad_B">B</string>
+    <string formatted="false" name="cast_gamepad_up">pataas</string>
+    <string formatted="false" name="cast_gamepad_down">pababa</string>
+    <string formatted="false" name="cast_gamepad_left">pakaliwa</string>
+    <string formatted="false" name="cast_gamepad_right">pakanan</string>
+    <string formatted="false" name="cast_error_not_connected_msg">Kumonekta muna sa Chromecast mo</string>
+    <string formatted="false" name="cast_error_cast_bricks_in_no_cast_project">Gumagamit ang proyekto mo ng mga Chromecast block at hindi ito masisimulan nang lokal</string>
+    <string formatted="false" name="cast_device_selector_dialog_title">I-cast sa</string>
+    <string formatted="false" name="cast_button_menu_item_title">Button para sa cast</string>
+    <string formatted="false" name="cast_ready_to_cast">Handa nang mag-cast sa</string>
+    <string formatted="false" name="cast_enable_cast_feature">Naka-disable ang mga feature ng Chromecast. I-enable ang mga feature ng cast sa mga setting.</string>
+    <string formatted="false" name="cast_searching_for_cast_devices">Naghahanap ng mga Chromecast device</string>
+    <string formatted="false" name="cast_trouble_finding_devices_tip">.\nHindi mo makita ang device mo? Subukang i-off at i-on ang Wi-Fi ng device mo.</string>
+    <string formatted="false" name="cast_connection_timout_msg">Nag-time out ang koneksyon. Subukan ulit.</string>
+    <string formatted="false" name="cast_screen_pause_text">Naka-pause</string>
+    <!-- -->
+    <string formatted="false" name="deletion_alert_title">I-delete?</string>
+    <string formatted="false" name="deletion_alert_text">Maaaring magdulot ng mga error ang pag-delete ng variable o listahang ginagamit pa. Hindi mo na ito maa-undo!</string>
+    <!-- Upload progress dialog -->
+    <string formatted="false" name="progress_upload_dialog_message">Ina-upload ang proyekto mo sa sharing site ng app, kung saan puwede itong gamitin at i-download ng iba. Puwede mo ring i-download ang proyekto mo bilang hiwalay na app.</string>
+    <string formatted="false" name="progress_upload_dialog_failed">Hindi na-upload. Hindi available ngayon ang pag-upload. Pakisubukan ulit mamaya.</string>
+    <string formatted="false" name="progress_upload_dialog_show_program">Ipakita ang proyekto</string>
+    <!--  -->
+    <!-- unchanged upload dialog -->
+    <string formatted="false" name="unchanged_upload_warning">Ang proyektong sinusubukan mong i-upload ay nasa community platform na nang eksaktong ganito. Baguhin muna ang proyekto mo, mas mabuti kung pagagandahin mo ito, bago i-upload ang remix mo.</string>
+    <string formatted="false" name="unchanged_upload_info">Mainam na magdagdag ng ilang magagandang salita para sa orihinal na may-akda sa seksyong Pagkilala sa community site o sa mga opsyon ng proyekto. Tandaan na makakatanggap ng notification ang user pagkatapos ng matagumpay mong pag-upload.</string>
+    <string formatted="false" name="unchanged_upload_url">Para matuto pa tungkol sa mga remix, bisitahin ang %1s.</string>
+    <!-- -->
+    <!-- Snackbar hints -->
+    <string formatted="false" name="got_it">Sige</string>
+    <string formatted="false" name="preference_description_hints">I-enable para magpakita ng mga tip</string>
+    <string formatted="false" name="preference_title_enable_hints">Ipakita ang mga tip</string>
+    <string formatted="false" name="hint_category">Nakaayos ayon sa kategorya ang lahat ng block. Piliin ang kategoryang hinahanap mo.</string>
+    <string formatted="false" name="hint_bricks">Para magdagdag ng block sa script mo, i-tap ang block na gusto mong gamitin.</string>
+    <string formatted="false" name="hint_scripts">Tinutukoy ng script ang kilos ng aktor o bagay mo. Para magdagdag ng mga block sa script, i-tap ang simbolong \"+\".</string>
+    <string formatted="false" name="hint_looks">Dito mo makikita ang iba\'t ibang itsura ng aktor o bagay mo. Para magdagdag ng bagong itsura, i-tap ang simbolong \"+\".</string>
+    <string formatted="false" name="hint_sounds">Dito ka puwedeng magdagdag ng mga bagong tunog sa aktor o bagay mo. Tandaang gumamit ng block mula sa kategoryang Tunog.</string>
+    <string formatted="false" name="hint_objects">Binubuo ang proyekto mo ng iba\'t ibang aktor at bagay na puwedeng makipag-ugnayan sa isa\'t isa. Para magdagdag ng bagong aktor o bagay, i-tap ang simbolong \"+\".</string>
+    <!--  -->
+    <!-- Dialog Disable hints -->
+    <string formatted="false" name="dialog_disable_hints_title">Ipakita ang mga tip?</string>
+    <string formatted="false" name="dialog_disable_hints_text">Nagbibigay ang mga tip ng kapaki-pakinabang na impormasyon habang ginagawa mo ang una mong proyekto.\n\nPuwedeng baguhin sa mga setting kung ipapakita ang mga tip.</string>
+    <string formatted="false" name="dialog_disable_hints_button_hide">ITAGO</string>
+    <string formatted="false" name="dialog_disable_hints_button_show">IPAKITA</string>
+    <!--  -->
+    <!-- Crash report dialog -->
+    <!--  -->
+    <!-- Multilingual List -->
+    <string formatted="false" name="device_language">Wika ng device mo</string>
+    <!-- Symbols -->
+    <string formatted="false" name="percent_symbol">%</string>
+    <string formatted="false" name="hertz_symbol">㎐</string>
+    <string formatted="false" name="no_internet_connection">Walang koneksyon sa internet. Siguraduhing naka-on ang Wi-Fi o mobile data.</string>
+    <string formatted="false" name="edit">I-edit</string>
+    <string formatted="false" name="data_value">Halaga</string>
+    <string formatted="false" name="category_recently_used">Kamakailang ginamit</string>
+    <string formatted="false" name="new_sprite_dialog_place_visually">Ilagay nang biswal</string>
+    <string formatted="false" name="place_visually_text">Hihilingin sa iyong ilagay ang bagong aktor o bagay sa entablado.</string>
+    <string formatted="false" name="new_empty_sprite_note">Tandaan: Gagawin ang aktor o bagay nang walang itsura.</string>
+    <!-- Information -->
+    <string formatted="false" name="no_variable_selected">Walang napiling variable</string>
+    <string formatted="false" name="search">Maghanap</string>
+    <string formatted="false" name="no_results_found">Walang nahanap na resulta</string>
+    <string formatted="false" name="query_field_is_empty">Walang laman ang field ng paghahanap</string>
+    <string formatted="false" name="paste">I-paste</string>
+    <!-- Particle Effects -->
+    <string formatted="false" name="fade_particle_effect">I-fade ang particle effect</string>
+    <string formatted="false" name="particle_effects_fade_in">papasok</string>
+    <string formatted="false" name="particle_effects_fade_out">palabas</string>
+    <string formatted="false" name="turn_particle_effect_additivity">Itakda ang additivity ng particle effect sa</string>
+    <string formatted="false" name="particle_effects_additive_on">naka-on</string>
+    <string formatted="false" name="particle_effects_additive_off">naka-off</string>
+    <string formatted="false" name="set_particle_color_to">Itakda ang kulay ng particle sa</string>
+    <string formatted="false" name="undo_sort">I-undo ang pag-sort</string>
+    <string formatted="false" name="sort">I-sort</string>
+    <string formatted="false" name="checkbox">checkbox</string>
+    <!-- Shortcut strings -->
+    <string formatted="false" name="pin_to_home_screen">I-pin sa Home screen</string>
+    <string formatted="false" name="shortcut_not_supported">Hindi suportado ang mga shortcut sa device na ito</string>
+    <string formatted="false" name="project_busy_try_again">Abala ang proyekto, subukan ulit</string>
+    <string formatted="false" name="shortcut_project_not_found">Hindi nahanap ang proyekto, na-disable ang shortcut</string>
+    <string formatted="false" name="shortcut_permission_required_message">Kailangan ng device na ito ng pahintulot para sa shortcut bago makapagdagdag ng shortcut sa home screen. Ibigay ang pahintulot sa mga setting.</string>
+    <string formatted="false" name="miui_open_settings">Buksan ang Mga Setting</string>
+    <string formatted="false" name="shortcut_already_pinned">Naka-pin na ang proyektong ito sa home screen mo</string>
+    <string formatted="false" name="face_train_title">Mga pangalan ng mukha</string>
+    <string formatted="false" name="face_train_choose_name">Mag-tap ng pangalan para magdagdag ng mga larawan</string>
+    <string formatted="false" name="face_train_retrain">Na-update ang pagkilala ng mukha. I-tap ang bawat pangalan at idagdag muli ang mga larawan nito</string>
+    <string formatted="false" name="face_train_add_new_name">Magdagdag ng bagong pangalan</string>
+    <string formatted="false" name="face_train_no_names">Wala pang mga pangalan.</string>
+    <string formatted="false" name="face_train_name_hint">Maglagay ng pangalan</string>
+    <string formatted="false" name="face_train_name_subtitle">I-type ang pangalan, tapos pumili ng mga larawang iyon lang na tao ang makikita</string>
+    <string formatted="false" name="face_train_delete">Burahin ang isang pangalan</string>
+    <string formatted="false" name="face_train_delete_choose_title">Aling pangalan ang buburahin?</string>
+    <string formatted="false" name="face_train_delete_title">Burahin ang \"%1$s\"?</string>
+    <string formatted="false" name="face_train_progress_title">Nagsasanay</string>
+    <string formatted="false" name="face_train_progress_photo">Larawan %1$d ng %2$d</string>
+    <string formatted="false" name="face_train_success">Matagumpay na nasanay</string>
+    <string formatted="false" name="face_train_no_face">Walang nakitang mukha sa mga napiling larawan</string>
+    <string formatted="false" name="face_train_several_people">Pumili ng mga larawang ang taong ito lang ang makikita</string>
+    <string formatted="false" name="face_train_success_some_skipped">Matagumpay na nasanay. Nilaktawan ang mga larawang may ilang tao</string>
+    <string formatted="false" name="face_train_error">Hindi nagtagumpay ang pagsasanay: %1$s</string>
+    <string formatted="false" name="face_train_no_photos">Walang napiling larawan</string>
+    <string formatted="false" name="face_train_no_photo_picker">Walang nakitang app para pumili ng mga larawan</string>
+    <string formatted="false" name="face_train_name_rejected">Hindi magagamit ang pangalang ito</string>
+    <string formatted="false" name="face_train_not_available">Hindi masimulan ang pagkilala ng mukha</string>
+    <string formatted="false" name="face_train_name_missing">Wala na sa listahan ang pangalang iyon</string>
+    <string formatted="false" name="face_train_not_saved">Hindi ma-save ang mga pangalan</string>
+    <string formatted="false" name="face_train_name_line_break">Hindi maaaring may line break ang pangalan</string>
+</resources>

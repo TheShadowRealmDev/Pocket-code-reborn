@@ -1,0 +1,2083 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General terms -->
+    <string formatted="false" name="stage">ವೇದಿಕೆ</string>
+    <string formatted="false" name="play">ಪ್ಲೇ ಮಾಡಿ</string>
+    <string formatted="false" name="settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="redo">ಮತ್ತೆ ಮಾಡಿ</string>
+    <string formatted="false" name="undo">ಹಿಂತೆಗೆಯಿರಿ</string>
+    <string formatted="false" name="new_option">ಹೊಸದು…</string>
+    <string formatted="false" name="edit_option">ಎಡಿಟ್ ಮಾಡಿ…</string>
+    <string formatted="false" name="confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string formatted="false" name="ignore">ನಿರ್ಲಕ್ಷಿಸಿ</string>
+    <string formatted="false" name="cancel">ರದ್ದುಮಾಡಿ</string>
+    <string formatted="false" name="save">ಉಳಿಸಿ</string>
+    <string formatted="false" name="help">ಸಹಾಯ</string>
+    <string formatted="false" name="discard">ತ್ಯಜಿಸಿ</string>
+    <string formatted="false" name="next">ಮುಂದೆ</string>
+    <string formatted="false" name="ok">ಸರಿ</string>
+    <string formatted="false" name="done">ಮುಗಿದಿದೆ</string>
+    <string formatted="false" name="close">ಮುಚ್ಚಿ</string>
+    <string formatted="false" name="assistant">ಸಹಾಯಕ</string>
+    <string formatted="false" name="yes">ಹೌದು</string>
+    <string formatted="false" name="no">ಇಲ್ಲ</string>
+    <string formatted="false" name="once">ಒಮ್ಮೆ</string>
+    <string formatted="false" name="always">ಯಾವಾಗಲೂ</string>
+    <string formatted="false" name="deny">ನಿರಾಕರಿಸಿ</string>
+    <string formatted="false" name="do_not_show_again">ಮತ್ತೆ ತೋರಿಸಬೇಡಿ</string>
+    <string formatted="false" name="accept">ಸ್ವೀಕರಿಸಿ</string>
+    <string formatted="false" name="decline">ತಿರಸ್ಕರಿಸಿ</string>
+    <string formatted="false" name="select_all">ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="deselect_all">ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ರದ್ದುಮಾಡಿ</string>
+    <string formatted="false" name="skip">ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="warning">ಎಚ್ಚರಿಕೆ</string>
+    <string formatted="false" name="error">ದೋಷ</string>
+    <string formatted="false" name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string formatted="false" name="please_wait">ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ</string>
+    <string formatted="false" name="search_hint">ಹುಡುಕಿ</string>
+    <string formatted="false" name="backpack_add">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="share_website_text">share.catrobat.org</string>
+    <!-- Security warning dialog -->
+    <string formatted="false" name="security_warning_dialog_msg">ನೀವು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ನಿಮ್ಮ ಧ್ವನಿಯನ್ನು ಆಲಿಸುತ್ತದೆ ಮತ್ತು ಇಂಟರ್ನೆಟ್‌ಗೆ ಡೇಟಾವನ್ನು ಕಳುಹಿಸುತ್ತದೆ. ಇದು ಹಾನಿಕರವಲ್ಲದಿರಬಹುದು ಮತ್ತು ಅದರ ಉದ್ದೇಶಿತ ಕೆಲಸಕ್ಕೆ ಅಗತ್ಯವಾಗಿರಬಹುದು. ಆದರೂ, ಪ್ರಾಜೆಕ್ಟ್ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ನೀವು ಹೇಳುವುದು ಸುರಕ್ಷಿತವಾಗಿದೆಯೇ ಎಂದು ದಯವಿಟ್ಟು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಸಂದೇಹವಿದ್ದರೆ, ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಳಿಸಿ. ಅದು ಹಾನಿಕರ ಎಂದು ನಿಮಗೆ ಖಚಿತವಾಗಿದ್ದರೆ, Catrobat ಸಮುದಾಯ ವೇದಿಕೆಯಲ್ಲಿರುವ ಅದರ ಪುಟದಲ್ಲಿ ಪ್ರಾಜೆಕ್ಟ್ ಬಗ್ಗೆ ವರದಿ ಮಾಡಬಹುದು.</string>
+    <!-- Replace Api dialog -->
+    <string formatted="false" name="api_replacement_dialog_neutral">ಬದಲಾವಣೆ ಇಲ್ಲದೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="api_replacement_dialog_accept">ಕೀಗಳನ್ನು ಬದಲಿಸಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="api_replacement_dialog_warning">ಈ ಪ್ರಾಜೆಕ್ಟ್ ವೆಬ್ ಅನ್ನು ಬಳಸುವ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಹೊಂದಿದೆ ಮತ್ತು API ಕೀಗಳನ್ನೂ ಹೊಂದಿರುವಂತೆ ತೋರುತ್ತದೆ. ಈ ಕೀಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು ಏಕೆ ಅಪಾಯಕಾರಿ ಎಂದು ತಿಳಿಯಲು ದಯವಿಟ್ಟು %1s ನೋಡಿ.</string>
+    <string formatted="false" name="api_replacement">API ಕೀಯನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ</string>
+    <!-- -->
+    <!-- Login/Logout Mechanism -->
+    <string formatted="false" name="loading_check_oauth_token">ಲಾಗಿನ್ ಡೇಟಾವನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string formatted="false" name="loading_google_exchange_code">Google ಲಾಗಿನ್ ಡೇಟಾವನ್ನು ವಿನಿಮಯ ಮಾಡಲಾಗುತ್ತಿದೆ…</string>
+    <string formatted="false" name="loading_google_login">ನಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿ Google ಲಾಗಿನ್ ಪೂರ್ಣಗೊಂಡಿದೆ…</string>
+    <string formatted="false" name="logout_successful">ಲಾಗ್ ಔಟ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="degrees">ಡಿಗ್ರಿ</string>
+    <string formatted="false" name="background">ಹಿನ್ನೆಲೆ</string>
+    <string formatted="false" name="landscape">ಅಡ್ಡ</string>
+    <string formatted="false" name="portrait">ಉದ್ದ</string>
+    <string formatted="false" name="unknown">ಅಜ್ಞಾತ</string>
+    <string formatted="false" name="disconnect">ಸಂಪರ್ಕ ಕಡಿತಗೊಳಿಸಿ</string>
+    <!--  -->
+    <!-- Main Menu -->
+    <string formatted="false" name="main_menu_continue">ಪ್ರಾಜೆಕ್ಟ್ ಮುಂದುವರಿಸಿ</string>
+    <string formatted="false" name="main_menu_new">ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್</string>
+    <string formatted="false" name="main_menu_programs">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
+    <string formatted="false" name="main_menu_help">ಸಹಾಯ</string>
+    <string formatted="false" name="main_menu_web">Catrobat</string>
+    <string formatted="false" name="main_menu_upload">ಪ್ರಾಜೆಕ್ಟ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="main_menu_play">ಪ್ರಾಜೆಕ್ಟ್ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string formatted="false" name="main_menu_rate_app">ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ!</string>
+    <string formatted="false" name="main_menu_terms_of_use">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
+    <string formatted="false" name="main_menu_privacy_policy">ಗೌಪ್ಯತಾ ನೀತಿ</string>
+    <string formatted="false" name="main_menu_about">ಈ ಆ್ಯಪ್ ಕುರಿತು</string>
+    <string formatted="false" name="main_menu_login">ಲಾಗ್ ಇನ್</string>
+    <string formatted="false" name="main_menu_logout">ಲಾಗ್ ಔಟ್</string>
+    <string formatted="false" name="main_menu_scratch_converter">Scratch ಪರಿವರ್ತಕ</string>
+    <string formatted="false" name="main_menu_play_store_not_installed">ಆ್ಯಪ್ ಸ್ಟೋರ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <!--  -->
+    <!-- Marketing activity -->
+    <string formatted="false" name="marketing_created_with">ಇದರಿಂದ ರಚಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="marketing_app_details">ಈ ಆ್ಯಪ್ ಕುರಿತು ವಿವರಗಳು</string>
+    <string formatted="false" name="marketing_more_on_google_play">ಆ್ಯಪ್ ಸ್ಟೋರ್‌ನಲ್ಲಿ ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳು</string>
+    <string formatted="false" name="error_cannot_open_huawei_app_gallery">ಅಯ್ಯೋ! Huawei AppGallery ತೆರೆಯಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
+    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
+    <!-- NFC activity -->
+    <string formatted="false" name="nfc_activity_title">NFC ಟ್ಯಾಗ್‌ಗಳು</string>
+    <!-- Settings activity -->
+    <string formatted="false" name="preference_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_language">ಭಾಷೆ</string>
+    <string formatted="false" name="preference_description_language">ಆ್ಯಪ್‌ನ ಭಾಷೆಯನ್ನು ಹೊಂದಿಸಿ</string>
+    <string formatted="false" name="preference_title_web_access">ವೆಬ್ ಪ್ರವೇಶ</string>
+    <string formatted="false" name="preference_description_web_access">ವಿಶ್ವಾಸಾರ್ಹ ಡೊಮೇನ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಅಥವಾ ತೆಗೆದುಹಾಕಲು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="preference_screen_web_access_title">ವಿಶ್ವಾಸಾರ್ಹ ಡೊಮೇನ್‌ಗಳನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="preference_title_ai">ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ (AI) ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_ai">AI ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_speech_recognition">ಮಾತಿನ ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="preference_description_ai_speech_recognition">ಮಾತಿನ ಗುರುತಿಸುವಿಕೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_speech_synthetization">ಮಾತಿನ ಸಂಶ್ಲೇಷಣೆ</string>
+    <string formatted="false" name="preference_description_ai_speech_synthetization">ಮಾತಿನ ಸಂಶ್ಲೇಷಣೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_face_detection">ಮುಖ ಪತ್ತೆ</string>
+    <string formatted="false" name="preference_title_ai_face_name_detection">ಮುಖದ ಹೆಸರು ಪತ್ತೆ</string>
+    <string formatted="false" name="preference_description_ai_face_detection">ಮುಖ ಪತ್ತೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_description_ai_face_name_detection">ಮುಖದ ಹೆಸರು ಪತ್ತೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_pose_detection">ಭಂಗಿ ಪತ್ತೆ</string>
+    <string formatted="false" name="preference_description_ai_pose_detection">ಭಂಗಿ ಪತ್ತೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_text_recognition">ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="preference_description_ai_text_recognition">ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆಯ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_ai_object_recognition">ವಸ್ತು ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="preference_description_ai_object_recognition">ವಸ್ತು ಗುರುತಿಸುವಿಕೆ ಮತ್ತು ಟ್ರ್ಯಾಕಿಂಗ್ ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_accessibility">ಪ್ರವೇಶಿಸುವಿಕೆ</string>
+    <string formatted="false" name="preference_description_accessibility">ಆ್ಯಪ್‌ನ ತೋರಿಕೆಯನ್ನು ಬದಲಾಯಿಸಿ</string>
+    <string formatted="false" name="preference_title_accessibility_profiles">ಪ್ರವೇಶಿಸುವಿಕೆ ಪ್ರೊಫೈಲ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_accessibility_profile">ಪೂರ್ವನಿರ್ಧರಿತ ಪ್ರೊಫೈಲ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_accessibility_profile_headline">ಪ್ರೊಫೈಲ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_accessibility_predefined_profile_headline">ಪೂರ್ವನಿರ್ಧರಿತ ಪ್ರೊಫೈಲ್‌ಗಳು</string>
+    <string formatted="false" name="preference_description_accessibility_profiles">ಪೂರ್ವನಿರ್ಧರಿತ ಪ್ರವೇಶಿಸುವಿಕೆ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಆರಿಸಿ</string>
+    <string formatted="false" name="preference_title_accessibility_text_appearance">ಪಠ್ಯದ ತೋರಿಕೆ</string>
+    <string formatted="false" name="preference_title_accessibility_handling">ನಿರ್ವಹಣೆ</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_big">ದೊಡ್ಡ ಐಕಾನ್‌ಗಳು</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons_big">ಐಕಾನ್ ಗಾತ್ರವನ್ನು ಹೆಚ್ಚಿಸಿ.</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_high_contrast">ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್ ಐಕಾನ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_accessibility_Brick_icons">ಐಕಾನ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons">ಐಕಾನ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons">ವರ್ಗಗಳು ಮತ್ತು ಬ್ಲಾಕ್‌ಗಳಿಗೆ ಐಕಾನ್‌ಗಳನ್ನು ಸೇರಿಸಿ.</string>
+    <string formatted="false" name="preference_title_accessibility_high_contrast">ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್</string>
+    <string formatted="false" name="preference_description_accessibility_high_contrast">ಪಠ್ಯದ ಕಾಂಟ್ರಾಸ್ಟ್ ಅನ್ನು ಹೆಚ್ಚಿಸಿ.</string>
+    <string formatted="false" name="preference_description_accessibility_large_text">ಪಠ್ಯದ ಗಾತ್ರವನ್ನು ಹೆಚ್ಚಿಸಿ.</string>
+    <string formatted="false" name="preference_title_accessibility_large_text">ದೊಡ್ಡ ಪಠ್ಯ</string>
+    <string formatted="false" name="preference_title_accessibility_element_spacing">ಅಂಶಗಳ ನಡುವೆ ಹೆಚ್ಚು ಅಂತರ</string>
+    <string formatted="false" name="preference_description_accessibility_element_spacing">ಪಟ್ಟಿಗಳಲ್ಲಿ ಅಂಶಗಳ ನಡುವಿನ ಅಂತರವನ್ನು ಹೆಚ್ಚಿಸಿ.</string>
+    <string formatted="false" name="preference_title_accessibility_dragndrop_delay">ಎಳೆದು ಬಿಡುವ ವಿಳಂಬ</string>
+    <string formatted="false" name="preference_description_accessibility_dragndrop_delay">ಬ್ಲಾಕ್‌ಗಳನ್ನು ಎಳೆದು ಬಿಡುವಾಗ ವಿಳಂಬ.</string>
+    <string formatted="false" name="preference_title_accessibility_beginner_bricks">ಆರಂಭಿಕರ ಮೋಡ್</string>
+    <string formatted="false" name="preference_description_accessibility_beginner_bricks">ಸರಳ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸಿ.</string>
+    <string formatted="false" name="preference_title_accessibility_font_style">ಪಠ್ಯದ ಪ್ರಕಾರವನ್ನು ಆರಿಸಿ</string>
+    <string formatted="false" name="accessibility_font_regular">ಸಾಮಾನ್ಯ</string>
+    <string formatted="false" name="accessibility_font_serif">ಸೆರಿಫ್</string>
+    <string formatted="false" name="accessibility_font_dyslexic">ಡಿಸ್ಲೆಕ್ಸಿಯಾ ಸ್ನೇಹಿ</string>
+    <string formatted="false" name="accessibility_settings_applied">ಬದಲಾವಣೆಗಳನ್ನು ಅನ್ವಯಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="preference_access_title_profile_default">ಡೀಫಾಲ್ಟ್</string>
+    <string formatted="false" name="preference_access_summary_profile_default">ಡೀಫಾಲ್ಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="preference_access_title_profile_custom">ನನ್ನ ಕಸ್ಟಮ್ ಪ್ರೊಫೈಲ್</string>
+    <string formatted="false" name="preference_access_summary_profile_custom">ನನ್ನ ವೈಯಕ್ತಿಕ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="preference_access_title_profile_argus">Argus</string>
+    <string formatted="false" name="preference_access_summary_profile_argus">ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್, ಹೆಚ್ಚುವರಿ ಐಕಾನ್‌ಗಳು</string>
+    <string formatted="false" name="preference_access_title_profile_odin">Odin</string>
+    <string formatted="false" name="preference_access_summary_profile_odin">ದೊಡ್ಡ ಪಠ್ಯ, ದೊಡ್ಡ ಐಕಾನ್‌ಗಳು, ಅಂಶಗಳ ನಡುವೆ ಹೆಚ್ಚು ಅಂತರ, ಹೆಚ್ಚಿನ ಕಾಂಟ್ರಾಸ್ಟ್</string>
+    <string formatted="false" name="preference_access_title_profile_fenrir">Fenrir</string>
+    <string formatted="false" name="preference_access_summary_profile_fenrir">ಅಂಶಗಳ ನಡುವೆ ಹೆಚ್ಚು ಅಂತರ, ಎಳೆದು ಬಿಡುವ ವಿಳಂಬ</string>
+    <string formatted="false" name="preference_access_title_profile_tiro">Tiro</string>
+    <string formatted="false" name="preference_access_summary_profile_tiro">ಆರಂಭಿಕರ ಮೋಡ್</string>
+    <string name="preference_dialog_use_full_features">ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಿ</string>
+    <string name="preference_dialog_appgallery">AppGallery</string>
+    <string name="preference_dialog_google_play">Google Play</string>
+    <string name="preference_lego_dialog_text">Lego Mindstorms ವಿಸ್ತರಣೆಗಳ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಲು, ದಯವಿಟ್ಟು Catrobat ನ Mindstorms Code EV3 NXT ಆ್ಯಪ್ ಬಳಸಿ.</string>
+    <string name="preference_embroidery_dialog_text">ಕಸೂತಿ ವಿಸ್ತರಣೆಯ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಲು, ದಯವಿಟ್ಟು Catrobat ನ Embroidery Designer ಆ್ಯಪ್ ಬಳಸಿ.</string>
+    <string name="preference_phiro_dialog_text">Phiro ರೋಬೋಟಿಕ್ಸ್ ವಿಸ್ತರಣೆಯ ಎಲ್ಲಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಲು, ದಯವಿಟ್ಟು Catrobat ನ Phiro Code ಆ್ಯಪ್ ಬಳಸಿ.</string>
+    <!-- Lego/Drone/Raspi/Chromecast/Embroidery -->
+    <string formatted="false" name="preference_title_enable_quadcopter_bricks">Parrot AR.Drone 2.0 ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_quadcopter_bricks">Parrot AR.Drone 2.0 ಕ್ವಾಡ್‌ಕಾಪ್ಟರ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_jumpingsumo_bricks">Parrot Jumping Sumo ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_jumpingsumo_bricks">Parrot ನ Jumping Sumo ರೋಬೋಟ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_nxt_bricks">Lego Mindstorms NXT ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_ev3_bricks">Lego Mindstorms EV3 ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_mindstorms_nxt_bricks">Lego Mindstorms NXT ರೋಬೋಟ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_description_mindstorms_ev3_bricks">Lego Mindstorms EV3 ರೋಬೋಟ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors">Lego NXT ಸೆನ್ಸರ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors">Lego EV3 ಸೆನ್ಸರ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_drone_config_properties">Parrot AR.Drone 2.0 ಕಾನ್ಫಿಗರೇಶನ್</string>
+    <string formatted="false" name="preference_title_enable_phiro_bricks">RobotixEdu ನ Phiro ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_phiro_bricks">RobotixEdu ನ Phiro ರೋಬೋಟ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_arduino_bricks">Arduino ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_arduino_bricks">Arduino ಬೋರ್ಡ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_embroidery_bricks">ಕಸೂತಿ ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_embroidery_bricks">ಹೊಲಿಗೆ ಯಂತ್ರಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗಳನ್ನು ರಚಿಸಿ</string>
+    <string formatted="false" name="preference_title_cast_feature_globally_enabled">Chromecast ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_cast_feature_globally_enabled">ಕಾಸ್ಟ್ ಬಟನ್ ತೋರಿಸಿ ಮತ್ತು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಕಾಸ್ಟ್ ಮಾಡುವುದನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_plot_bricks">ಪ್ಲಾಟ್ ಮತ್ತು ಲೇಸರ್ ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_plot_bricks">ಪ್ಲಾಟರ್ ಮತ್ತು ಲೇಸರ್ ಕಟರ್ ಯಂತ್ರಗಳಿಗಾಗಿ ವಿನ್ಯಾಸಗಳನ್ನು ರಚಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_nfc_bricks">ನಿಯರ್ ಫೀಲ್ಡ್ ಕಮ್ಯುನಿಕೇಶನ್ (NFC) ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_nfc_bricks">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳಲ್ಲಿ NFC ಟ್ಯಾಗ್‌ಗಳನ್ನು ಬಳಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_crash_reports">ಅನಾಮಧೇಯ ಕ್ರ್ಯಾಶ್ ವರದಿಗಳನ್ನು ಕಳುಹಿಸುವುದು</string>
+    <string formatted="false" name="preference_description_crash_reports">ಕ್ರ್ಯಾಶ್ ವರದಿಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <!-- -->
+    <string formatted="false" name="preference_title_enable_raspi_bricks">Raspberry Pi ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_raspi_bricks">Raspberry Pi ಕಂಪ್ಯೂಟರ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_raspi_enable_bricks">ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_raspi_help">ಸಹಾಯ / ಪ್ರಾರಂಭಿಸುವುದು</string>
+    <string formatted="false" name="preference_raspi_help_summary">ಸಂಪರ್ಕ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಕಾನ್ಫಿಗರ್ ಮಾಡುವುದು ಹೇಗೆ ಎಂಬುದರ ಕುರಿತು ಸಹಾಯ ಪಡೆಯಿರಿ</string>
+    <string formatted="false" name="preference_raspi_host">Raspberry Pi IP-/ಹೋಸ್ಟ್ ವಿಳಾಸ</string>
+    <string formatted="false" name="preference_raspi_port">Raspberry Pi ಪೋರ್ಟ್</string>
+    <!--  -->
+    <string formatted="false" name="preference_title_multiplayer_variables_enabled">ಮಲ್ಟಿಪ್ಲೇಯರ್ ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_multiplayer_variables_enabled">Bluetooth ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳುವ ಮಲ್ಟಿಪ್ಲೇಯರ್ ವೇರಿಯೇಬಲ್‌ಗಳನ್ನು ಬಳಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_test_bricks">ಪರೀಕ್ಷಾ ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_test_bricks">ಪರೀಕ್ಷೆಗಳನ್ನು ರಚಿಸಲು ಅನುಮತಿಸುತ್ತದೆ</string>
+    <!-- Scratch Converter activity -->
+    <string formatted="false" name="beta">ಬೀಟಾ</string>
+    <string formatted="false" name="error_scratch_program_not_accessible_any_more">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್ ಕಣ್ಮರೆಯಾದಂತೆ ತೋರುತ್ತದೆ ಅಥವಾ ನೀವು ಅದರ ಪ್ರವೇಶವನ್ನು ಕಳೆದುಕೊಂಡಿರಬಹುದು.</string>
+    <string formatted="false" name="error_scratch_project_data_not_available">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್‌ನ ಕೆಲವು ಭಾಗಗಳು ಕಾಣೆಯಾಗಿರುವಂತೆ ತೋರುತ್ತದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="error_request_timeout">ಅಯ್ಯೋ! ನಮ್ಮ ಸರ್ವರ್ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪ್ರತಿಕ್ರಿಯಿಸಲಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="error_scratch_program_conversion_failed">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">ಅಯ್ಯೋ! %1$s ಅನ್ನು ಪರಿವರ್ತಿಸಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="error_scratch_converter_outdated_app_version">ನಿಮ್ಮ ಈ ಆ್ಯಪ್‌ನ ಆವೃತ್ತಿ ಹಳೆಯದಾಗಿದೆ. ನಮ್ಮ Scratch ಪರಿವರ್ತಕವು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ದಯವಿಟ್ಟು ಆ್ಯಪ್ ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">ಈ Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೀವು Scratch ಪ್ರಾಜೆಕ್ಟ್‌ನ ಪರಿವರ್ತನೆ/ಡೌನ್‌ಲೋಡ್ ಅನ್ನು ರದ್ದುಮಾಡಿರುವಂತೆ ಅಥವಾ ಈ ನಡುವೆ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿರುವಂತೆ/ಅಳಿಸಿರುವಂತೆ ತೋರುತ್ತದೆ.</string>
+    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">ನೀವು ಇನ್ನೂ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅದು ಡೌನ್‌ಲೋಡ್ ಆಗುವವರೆಗೆ ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ.</string>
+    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">ನೀವು ಇನ್ನೂ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ತೆರೆಯಿರಿ.</string>
+    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s ಅನ್ನು ಪರಿವರ್ತಿಸಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದು %2$s ಕ್ಕಿಂತ ಹಿಂದಿನ ಹಳೆಯ Scratch ಪ್ರಾಜೆಕ್ಟ್‌ನಂತೆ ತೋರುತ್ತದೆ. ದಯವಿಟ್ಟು ಬೇರೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಿ.</string>
+    <plurals name="error_cannot_convert_more_than_x_programs">
+        <item quantity="one">ನೀವು ಒಂದೇ ಸಮಯದಲ್ಲಿ %d ಕ್ಕಿಂತ ಹೆಚ್ಚು ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ನಡೆಯುತ್ತಿರುವ ಪರಿವರ್ತನೆಗಳು ಮುಗಿಯುವವರೆಗೆ ನಿರೀಕ್ಷಿಸಿ.</item>
+        <item quantity="other">ನೀವು ಒಂದೇ ಸಮಯದಲ್ಲಿ %d ಕ್ಕಿಂತ ಹೆಚ್ಚು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಪರಿವರ್ತಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ನಡೆಯುತ್ತಿರುವ ಪರಿವರ್ತನೆಗಳು ಮುಗಿಯುವವರೆಗೆ ನಿರೀಕ್ಷಿಸಿ.</item>
+    </plurals>
+    <string formatted="false" name="error_cannot_open_failed_scratch_program">ಪ್ರಾಜೆಕ್ಟ್ ಸರಿಯಾಗಿ ಪರಿವರ್ತನೆಯಾಗದ ಕಾರಣ ನೀವು ಅದನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮತ್ತೆ ಪರಿವರ್ತಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="search_failed">ಏನೂ ಕಂಡುಬಂದಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="connection_lost_or_closed_by_server">ಸರ್ವರ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ.</string>
+    <string formatted="false" name="connection_failed">ಈಗ ನಿಮ್ಮನ್ನು ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ನಮಗೆ ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="authentication_failed">ಸೇವೆಗೆ ನಿಮ್ಮ ಸಂಪರ್ಕದಲ್ಲಿ ಸಮಸ್ಯೆ ಇರುವಂತೆ ತೋರುತ್ತದೆ. ದಯವಿಟ್ಟು Catrobat ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
+    <plurals name="scratch_conversion_scheduled_x">
+        <item quantity="one">%d Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಸರತಿಗೆ ಸೇರಿಸಲಾಗಿದೆ…</item>
+        <item quantity="other">%d Scratch ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಸರತಿಗೆ ಸೇರಿಸಲಾಗಿದೆ…</item>
+    </plurals>
+    <string formatted="false" name="scratch_conversion_started">Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ…</string>
+    <string formatted="false" name="convert">ಪರಿವರ್ತಿಸಿ</string>
+    <string formatted="false" name="converting">ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ…</string>
+    <string formatted="false" name="status_scheduled">ನಿಗದಿಪಡಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="status_waiting_for_worker">ಖಾಲಿ ಇರುವ ವರ್ಕರ್‌ಗಾಗಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ… ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ…</string>
+    <string formatted="false" name="status_started">ಪ್ರಾರಂಭವಾಗಿದೆ…</string>
+    <string formatted="false" name="status_conversion_finished">ಪರಿವರ್ತನೆ ಮುಗಿದಿದೆ</string>
+    <plurals name="status_in_progress_x_jobs">
+        <item quantity="one">ಪ್ರಗತಿಯಲ್ಲಿದೆ: %d ಕೆಲಸ</item>
+        <item quantity="other">ಪ್ರಗತಿಯಲ್ಲಿದೆ: %d ಕೆಲಸಗಳು</item>
+    </plurals>
+    <plurals name="status_completed_x_jobs">
+        <item quantity="one">ಪೂರ್ಣಗೊಂಡಿದೆ: %d ಕೆಲಸ</item>
+        <item quantity="other">ಪೂರ್ಣಗೊಂಡಿದೆ: %d ಕೆಲಸಗಳು</item>
+    </plurals>
+    <string formatted="false" name="status_conversion_failed">ಪರಿವರ್ತನೆ ವಿಫಲವಾಗಿದೆ!</string>
+    <string formatted="false" name="status_downloading">ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string formatted="false" name="status_download_finished">ಡೌನ್‌ಲೋಡ್ ಮುಗಿದಿದೆ.</string>
+    <string formatted="false" name="status_download_canceled">ಡೌನ್‌ಲೋಡ್ ರದ್ದುಗೊಂಡಿದೆ!</string>
+    <string formatted="false" name="scratch_programs_in_progress_title">ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
+    <string formatted="false" name="scratch_programs_finished_title">ಪರಿವರ್ತಿಸಿದ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
+    <string formatted="false" name="by_x">%1$s ಅವರಿಂದ</string>
+    <string formatted="false" name="warning_program_visibility">ಎಚ್ಚರಿಕೆ:\nಇದು ಖಾಸಗಿ ಪ್ರಾಜೆಕ್ಟ್‌ನಂತೆ ತೋರುತ್ತದೆ. ನೀವು ಅದನ್ನು ಪರಿವರ್ತಿಸಲು ಪ್ರಯತ್ನಿಸಬಹುದು, ಆದರೆ ಅದು ಕೆಲಸ ಮಾಡದಿರಬಹುದು.</string>
+    <string formatted="false" name="instructions">ಸೂಚನೆಗಳು</string>
+    <string formatted="false" name="notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು</string>
+    <string formatted="false" name="shared_at_x">ಹಂಚಿಕೊಂಡದ್ದು: %1$s</string>
+    <string formatted="false" name="modified_at_x">ಮಾರ್ಪಡಿಸಿದ್ದು: %1$s</string>
+    <string formatted="false" name="remixes">ರೀಮಿಕ್ಸ್‌ಗಳು</string>
+    <!--  -->
+    <string formatted="false" name="author">ರಚನೆಕಾರರು:</string>
+    <string formatted="false" name="screen_size">ವೇದಿಕೆಯ ಗಾತ್ರ:</string>
+    <string formatted="false" name="mode">ಮೋಡ್:</string>
+    <string formatted="false" name="remix_of">ಇದರ ರೀಮಿಕ್ಸ್:</string>
+    <string formatted="false" name="description_hint">ವಿವರಣೆಯನ್ನು ಸೇರಿಸಲು ಒತ್ತಿ</string>
+    <string formatted="false" name="notes_and_credits_hint">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳನ್ನು ಸೇರಿಸಲು ಒತ್ತಿ</string>
+    <!-- ScratchReconvertDialog Strings -->
+    <string formatted="false" name="reconvert_text">ನೀವು ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು %1$s ಹಿಂದೆ ಪರಿವರ್ತಿಸಿದ್ದೀರಿ.</string>
+    <plurals name="minutes">
+        <item quantity="one">%d ನಿಮಿಷದ</item>
+        <item quantity="other">%d ನಿಮಿಷಗಳ</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d ಗಂಟೆಯ</item>
+        <item quantity="other">%d ಗಂಟೆಗಳ</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d ದಿನದ</item>
+        <item quantity="other">%d ದಿನಗಳ</item>
+    </plurals>
+    <string formatted="false" name="reconvert_dialog_download">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮತ್ತೆ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="reconvert_dialog_reconvert">ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮತ್ತೆ ಪರಿವರ್ತಿಸಿ</string>
+    <!--  -->
+    <!-- ERRORS -->
+    <!-- Terms of Use and Service Error -->
+    <string formatted="false" name="declined_terms_of_use_and_service_alert">ನಮ್ಮ ಆ್ಯಪ್ ಬಳಸಲು, ನಮ್ಮ ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದು ಅಗತ್ಯ. ಆದರೆ ಹಾಗೆ ಮಾಡಲು ನಿಮಗೆ ಇಷ್ಟವಿಲ್ಲದಿದ್ದರೆ, ನೀವು ನಮ್ಮ ಉಚಿತ ವೆಬ್ ಸೇವೆಗಳನ್ನು ಇಲ್ಲಿ ಬಳಸಬಹುದು:</string>
+    <string formatted="false" name="wtf_error">ಅನಿರೀಕ್ಷಿತ ದೋಷ ಸಂಭವಿಸಿದೆ: ಮಾದರಿ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <!-- Project Handling Errors -->
+    <string formatted="false" name="error_copy_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನಕಲಿಸುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ</string>
+    <!-- Dialog Errors -->
+    <string formatted="false" name="name_already_exists">ಈ ಹೆಸರು ಈಗಾಗಲೇ ಬಳಕೆಯಲ್ಲಿದೆ, ದಯವಿಟ್ಟು ಬೇರೊಂದನ್ನು ಆರಿಸಿ.</string>
+    <string formatted="false" name="name_consists_of_spaces_only">ನೀವು ಪಠ್ಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಸ್ಪೇಸ್‌ಗಳನ್ನು ಮಾತ್ರ ನಮೂದಿಸಿದ್ದೀರಿ, ದಯವಿಟ್ಟು ಅಕ್ಷರಗಳು, ಸಂಖ್ಯೆಗಳು ಅಥವಾ ಇತರ ವಿಶೇಷ ಚಿಹ್ನೆಗಳನ್ನು ಬಳಸಿ ಪಠ್ಯವನ್ನು ನಮೂದಿಸಿ.</string>
+    <string formatted="false" name="name_empty">ದಯವಿಟ್ಟು ಪಠ್ಯವನ್ನು ನಮೂದಿಸಿ</string>
+    <!-- Recycler View -->
+    <string formatted="false" name="am_empty_list">ಈ ಪಟ್ಟಿಯಲ್ಲಿ ಇನ್ನೂ ಯಾವುದೇ ಐಟಂಗಳಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ಕೆಲವನ್ನು ಸೇರಿಸಿ.</string>
+    <string formatted="false" name="reject_import">ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string formatted="false" name="am_merge_error">ವಿಲೀನ ಮಾಡಲಾಗಿಲ್ಲ. ವಿಲೀನಗೊಳಿಸಲು ನಿಖರವಾಗಿ 2 ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಬೇಕು.</string>
+    <string formatted="false" name="am_backpack">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="am_unpack">ಹೊರತೆಗೆಯಿರಿ</string>
+    <string formatted="false" name="am_copy">ನಕಲಿಸಿ</string>
+    <string formatted="false" name="am_delete">ಅಳಿಸಿ</string>
+    <string formatted="false" name="am_rename">ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="am_convert">ಪರಿವರ್ತಿಸಿ</string>
+    <string formatted="false" name="am_merge">ವಿಲೀನಗೊಳಿಸಿ</string>
+    <string formatted="false" name="dialog_confirm_delete">ಇದನ್ನು ಹಿಂತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ!</string>
+    <string formatted="false" name="list_headline_sprites">ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು</string>
+    <!-- Options Menu Options -->
+    <string formatted="false" name="backpack">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್</string>
+    <string formatted="false" name="copy">ನಕಲಿಸಿ</string>
+    <string formatted="false" name="delete">ಅಳಿಸಿ</string>
+    <string formatted="false" name="rename">ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="merge">ವಿಲೀನಗೊಳಿಸಿ</string>
+    <string formatted="false" name="show_details">ವಿವರಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string formatted="false" name="hide_details">ವಿವರಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string formatted="false" name="project_options">ಪ್ರಾಜೆಕ್ಟ್ ಆಯ್ಕೆಗಳು</string>
+    <string formatted="false" name="from_local">ಸಾಧನದಿಂದ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="sort_projects">ವಿಂಗಡಿಸಿ</string>
+    <string formatted="false" name="unsort_projects">ವಿಂಗಡಣೆ ತೆಗೆದುಹಾಕಿ</string>
+    <string formatted="false" name="import_from_project">ಆಮದು ಮಾಡಬೇಕಾದ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <!-- New Dialog Titles -->
+    <string formatted="false" name="new_scene_dialog">ಹೊಸ ದೃಶ್ಯ</string>
+    <!-- Delete Dialog Titles -->
+    <plurals name="delete_projects">
+        <item quantity="one">ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_scenes">
+        <item quantity="one">ಈ ದೃಶ್ಯವನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ದೃಶ್ಯಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_sprites">
+        <item quantity="one">ಈ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_looks">
+        <item quantity="one">ಈ ರೂಪವನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ರೂಪಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_sounds">
+        <item quantity="one">ಈ ಧ್ವನಿಯನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ಧ್ವನಿಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_nfc_tags">
+        <item quantity="one">ಈ ಟ್ಯಾಗ್ ಅನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ಟ್ಯಾಗ್‌ಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <plurals name="delete_scripts">
+        <item quantity="one">ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+        <item quantity="other">ಈ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಅಳಿಸಬೇಕೇ?</item>
+    </plurals>
+    <!-- Dialog Labels -->
+    <string formatted="false" name="project_name_label">ಪ್ರಾಜೆಕ್ಟ್ ಹೆಸರು</string>
+    <string formatted="false" name="scene_name_label">ದೃಶ್ಯದ ಹೆಸರು</string>
+    <string formatted="false" name="sprite_name_label">ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ಹೆಸರು</string>
+    <string formatted="false" name="sprite_group_name_label">ಗುಂಪಿನ ಹೆಸರು</string>
+    <string formatted="false" name="script_group_label">ಸ್ಕ್ರಿಪ್ಟ್ ಗುಂಪಿನ ಹೆಸರು</string>
+    <string formatted="false" name="look_name_label">ರೂಪದ ಹೆಸರು</string>
+    <string formatted="false" name="sound_name_label">ಧ್ವನಿಯ ಹೆಸರು</string>
+    <string formatted="false" name="nfc_tag_name_label">NFC ಟ್ಯಾಗ್ ಹೆಸರು</string>
+    <string formatted="false" name="string_label">ಪಠ್ಯ</string>
+    <string formatted="false" name="data_label">ಹೆಸರು</string>
+    <string formatted="false" name="keyword_label">ಹುಡುಕಿ</string>
+    <string formatted="false" name="html_label">HTML ಪಠ್ಯವನ್ನು ಸೇರಿಸಿ</string>
+    <string formatted="false" name="Image_format_not_supported">ಚಿತ್ರದ ಫಾರ್ಮ್ಯಾಟ್‌ಗೆ ಬೆಂಬಲವಿಲ್ಲ</string>
+    <string formatted="false" name="import_conflicting_variables">ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಸೇರಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
+    <string formatted="false" name="import_conflicting_variables_reason">ಕಾರಣ: ಈ ಕೆಳಗಿನ ವೇರಿಯೇಬಲ್ ಅಥವಾ ಪಟ್ಟಿ ಹೆಸರುಗಳು ಎಲ್ಲಾ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳಿಗೂ ಬಳಸಲ್ಪಡುತ್ತಿವೆ ಮತ್ತು ಅದೇ ಹೆಸರಿನಲ್ಲಿ ಕೇವಲ ಒಂದು ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿಗೂ ಬಳಸಲ್ಪಡುತ್ತಿವೆ, ಆದ್ದರಿಂದ ಅವು ಪರಸ್ಪರ ಸಂಘರ್ಷಿಸುತ್ತವೆ:</string>
+    <string formatted="false" name="import_conflicting_variables_try_again">ದಯವಿಟ್ಟು ಈ ವೇರಿಯೇಬಲ್‌ಗಳು ಅಥವಾ ಪಟ್ಟಿಗಳಲ್ಲಿ ಒಂದನ್ನು ಮರುಹೆಸರಿಸಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <!-- Details -->
+    <string formatted="false" name="project_details">ಕೊನೆಯ ಪ್ರವೇಶ: %s, ಗಾತ್ರ: %s</string>
+    <string formatted="false" name="last_access_today">ಇಂದು, %s</string>
+    <string formatted="false" name="scene_details">ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು: %d, ರೂಪಗಳು: %d, ಧ್ವನಿಗಳು: %d</string>
+    <string formatted="false" name="sprite_details">ಬ್ಲಾಕ್‌ಗಳು: %d, ರೂಪಗಳು: %d, ಧ್ವನಿಗಳು: %d</string>
+    <string formatted="false" name="look_details">ರೆಸಲ್ಯೂಶನ್: %s, ಗಾತ್ರ: %s</string>
+    <string formatted="false" name="sound_duration">ಅವಧಿ: %s</string>
+    <string formatted="false" name="sound_details">ಅವಧಿ: %s, ಗಾತ್ರ: %s</string>
+    <!--  -->
+    <!-- Rename Dialog Titles -->
+    <string formatted="false" name="rename_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_scene_dialog">ದೃಶ್ಯವನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_sprite_dialog">ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_look_dialog">ರೂಪವನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_sound_dialog">ಧ್ವನಿಯನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_nfctag_dialog">NFC ಟ್ಯಾಗ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿ</string>
+    <string formatted="false" name="rename_data_dialog">ಮರುಹೆಸರಿಸಿ</string>
+    <!-- New Script Group Dialog -->
+    <string formatted="false" name="new_group">ಹೊಸ ಗುಂಪು</string>
+    <string formatted="false" name="default_group_name">ಗುಂಪು</string>
+    <!-- New Scene Menu -->
+    <string formatted="false" name="new_scene">ಹೊಸ ದೃಶ್ಯ</string>
+    <!-- Action Toasts -->
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_empty">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್ ಖಾಲಿಯಾಗಿದೆ. ಹೊರತೆಗೆಯಲು ಏನೂ ಇಲ್ಲ.</string>
+    <plurals name="packed_scenes">
+        <item quantity="one">%d ದೃಶ್ಯವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ದೃಶ್ಯಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="packed_sprites">
+        <item quantity="one">%d ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="packed_looks">
+        <item quantity="one">%d ರೂಪವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ರೂಪಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="packed_sounds">
+        <item quantity="one">%d ಧ್ವನಿಯನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಧ್ವನಿಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <string formatted="false" name="packed_script_group">ಒಂದು ಸ್ಕ್ರಿಪ್ಟ್ ಗುಂಪನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ.</string>
+    <!-- Unpack -->
+    <plurals name="unpacked_scenes">
+        <item quantity="one">%d ದೃಶ್ಯವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ದೃಶ್ಯಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="unpacked_sprites">
+        <item quantity="one">%d ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="unpacked_looks">
+        <item quantity="one">%d ರೂಪವನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ರೂಪಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="unpacked_sounds">
+        <item quantity="one">%d ಧ್ವನಿಯನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಧ್ವನಿಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="unpacked_scripts">
+        <item quantity="one">%d ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ನಿಂದ ಹೊರತೆಗೆಯಲಾಗಿದೆ.</item>
+    </plurals>
+    <!-- Copy -->
+    <plurals name="copied_scenes">
+        <item quantity="one">%d ದೃಶ್ಯವನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ದೃಶ್ಯಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="copied_sprites">
+        <item quantity="one">%d ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="copied_looks">
+        <item quantity="one">%d ರೂಪವನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ರೂಪಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="copied_sounds">
+        <item quantity="one">%d ಧ್ವನಿಯನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಧ್ವನಿಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="copied_nfc_tags">
+        <item quantity="one">%d NFC ಟ್ಯಾಗ್ ಅನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d NFC ಟ್ಯಾಗ್‌ಗಳನ್ನು ನಕಲಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <!-- Delete -->
+    <plurals name="deleted_projects">
+        <item quantity="one">%d ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="one">%d ದೃಶ್ಯವನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ದೃಶ್ಯಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_sprites">
+        <item quantity="one">%d ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_looks">
+        <item quantity="one">%d ರೂಪವನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ರೂಪಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_sounds">
+        <item quantity="one">%d ಧ್ವನಿಯನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಧ್ವನಿಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_nfc_tags">
+        <item quantity="one">%d NFC ಟ್ಯಾಗ್ ಅನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d NFC ಟ್ಯಾಗ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_scripts">
+        <item quantity="one">%d ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <plurals name="deleted_Items">
+        <item quantity="one">%d ಐಟಂ ಅನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ.</item>
+    </plurals>
+    <!-- Imported -->
+    <plurals name="imported_projects">
+        <item quantity="one">%d ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ.</item>
+        <item quantity="other">%d ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಮದು ಮಾಡಲಾಗಿದೆ.</item>
+    </plurals>
+    <!-- Renamed -->
+    <string formatted="false" name="renamed_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಲಾಗಿದೆ</string>
+    <!--  -->
+    <!-- ProjectListActivity and ProjectListFragment -->
+    <string formatted="false" name="project_list_title">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
+    <string formatted="false" name="last_used">ಕೊನೆಯ ಪ್ರವೇಶ:</string>
+    <string formatted="false" name="size">ಗಾತ್ರ:</string>
+    <string formatted="false" name="description">ವಿವರಣೆ:</string>
+    <string formatted="false" name="set_description">ವಿವರಣೆಯನ್ನು ಹೊಂದಿಸಿ</string>
+    <string formatted="false" name="notes_and_credits_title">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು:</string>
+    <string formatted="false" name="set_notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳನ್ನು ಹೊಂದಿಸಿ</string>
+    <string formatted="false" name="details_date_today">ಇಂದು</string>
+    <string formatted="false" name="import_project">ಪ್ರಾಜೆಕ್ಟ್ ಆಮದು ಮಾಡಿ</string>
+    <string formatted="false" name="export_project">ಪ್ರಾಜೆಕ್ಟ್ ರಫ್ತು ಮಾಡಿ</string>
+    <string formatted="false" name="error_import_project">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಮದು ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="no_projects_selected">ಆಮದು ಮಾಡಲು ಯಾವುದೇ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿಲ್ಲ</string>
+    <string formatted="false" name="only_select_catrobat_files">ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳನ್ನು ಮಾತ್ರ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="error_no_files_found">ಯಾವುದೇ ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string formatted="false" name="import_sprite_from_project_launcher">ಸಾಧನದಲ್ಲಿರುವ ಪ್ರಾಜೆಕ್ಟ್‌ನಿಂದ ವಸ್ತುವನ್ನು ಆಮದು ಮಾಡಿ</string>
+    <!-- ProjectOptionsFragment -->
+    <string formatted="false" name="project_options_description">ವಿವರಣೆ</string>
+    <string formatted="false" name="project_options_notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು</string>
+    <string formatted="false" name="project_options_tags">ಟ್ಯಾಗ್‌ಗಳು</string>
+    <string formatted="false" name="project_options_aspect_ratio">ಮೂಲ ಆಕಾರ ಅನುಪಾತವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ</string>
+    <string formatted="false" name="project_options_more_details">ಪ್ರಾಜೆಕ್ಟ್ ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="project_options_delete_project">ಪ್ರಾಜೆಕ್ಟ್ ಅಳಿಸಿ</string>
+    <!-- ScriptListFragment -->
+    <string formatted="false" name="fragment_script_text_description">ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳನ್ನು ಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <!--  -->
+    <!-- SpriteListFragment -->
+    <string formatted="false" name="fragment_sprite_text_description">ಪಾತ್ರಗಳು ಅಥವಾ ವಸ್ತುಗಳನ್ನು ಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="default_sprite_name">ನನ್ನ ಪಾತ್ರ ಅಥವಾ ವಸ್ತು</string>
+    <!--  -->
+    <!-- LookListFragment -->
+    <string formatted="false" name="fragment_look_text_description">ರೂಪಗಳನ್ನು ಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="select_look_from_gallery">ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="select_look_from_camera">ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ</string>
+    <!--  -->
+    <!-- SoundListFragment -->
+    <string formatted="false" name="fragment_sound_text_description">ಧ್ವನಿಗಳನ್ನು ಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="sound_select_source">ಧ್ವನಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <!--  -->
+    <!-- NfcTagListFragment -->
+    <string formatted="false" name="fragment_nfctag_text_description">NFC ಟ್ಯಾಗ್‌ಗಳನ್ನು ಸೇರಿಸಲು ಅವುಗಳನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="ndef_record_label">ರೆಕಾರ್ಡ್ ಪ್ರಕಾರ:</string>
+    <string formatted="false" name="brick_set_nfc_tag">ಮುಂದಿನ NFC ಟ್ಯಾಗ್‌ಗೆ ಬರೆಯಲು ಕಾಯಿರಿ:</string>
+    <string formatted="false" name="brick_set_nfc_tag_default_value">www.catrobat.org</string>
+    <string formatted="false" name="default_tag_name">NFC ಟ್ಯಾಗ್</string>
+    <string formatted="false" name="tnf_empty">ಖಾಲಿ</string>
+    <string formatted="false" name="tnf_external_type">ಬಾಹ್ಯ ಪ್ರಕಾರ</string>
+    <string formatted="false" name="tnf_mime_media">ಪಠ್ಯ</string>
+    <string formatted="false" name="tnf_well_known_http">HTTP</string>
+    <string formatted="false" name="tnf_well_known_https">HTTPS</string>
+    <string formatted="false" name="tnf_well_known_tel">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="tnf_well_known_sms">SMS</string>
+    <string formatted="false" name="tnf_well_known_mailto">ಇಮೇಲ್</string>
+    <!--  -->
+    <!-- DataListFragment -->
+    <string formatted="false" name="multiplayer_vars_headline">ಸಂಪರ್ಕಿತ ಸಾಧನಗಳಿಗಾಗಿ ವೇರಿಯೇಬಲ್‌ಗಳು</string>
+    <string formatted="false" name="global_vars_headline">ಎಲ್ಲಾ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳಿಗಾಗಿ ವೇರಿಯೇಬಲ್‌ಗಳು</string>
+    <string formatted="false" name="local_vars_headline">ಈ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿಗೆ ಮಾತ್ರ ವೇರಿಯೇಬಲ್‌ಗಳು</string>
+    <string formatted="false" name="global_lists_headline">ಎಲ್ಲಾ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳಿಗಾಗಿ ಪಟ್ಟಿಗಳು</string>
+    <string formatted="false" name="local_lists_headline">ಈ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿಗೆ ಮಾತ್ರ ಪಟ್ಟಿಗಳು</string>
+    <string formatted="false" name="fragment_data_text_description">ವೇರಿಯೇಬಲ್‌ಗಳು ಅಥವಾ ಪಟ್ಟಿಗಳನ್ನು\nಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <plurals name="user_defined_brick_input_headline">
+        <item quantity="one">ಈ ಬ್ಲಾಕ್‌ನ ಇನ್‌ಪುಟ್</item>
+        <item quantity="other">ಈ ಬ್ಲಾಕ್‌ನ ಇನ್‌ಪುಟ್‌ಗಳು</item>
+    </plurals>
+    <!-- NewDataDialog -->
+    <string formatted="false" name="new_data_for_all_sprites">ಎಲ್ಲಾ ದೃಶ್ಯಗಳಲ್ಲಿನ ಎಲ್ಲಾ ಪಾತ್ರಗಳು, ವಸ್ತುಗಳು ಮತ್ತು ಕ್ಲೋನ್‌ಗಳಿಗಾಗಿ</string>
+    <string formatted="false" name="new_data_for_this_sprite_only">ಈ ಪಾತ್ರ, ವಸ್ತು ಅಥವಾ ಅದರ ಕ್ಲೋನ್‌ಗಳಲ್ಲಿ ಒಂದಕ್ಕೆ ಮಾತ್ರ</string>
+    <string formatted="false" name="new_data_for_connected_devices">ಸಂಪರ್ಕಿತ ಮಲ್ಟಿಪ್ಲೇಯರ್ ಸಾಧನಗಳಲ್ಲಿನ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳ ಎಲ್ಲಾ ದೃಶ್ಯಗಳಲ್ಲಿನ ಎಲ್ಲಾ ಪಾತ್ರಗಳು, ವಸ್ತುಗಳು ಮತ್ತು ಕ್ಲೋನ್‌ಗಳಿಗಾಗಿ</string>
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_title">ನಿಮ್ಮ ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್</string>
+    <string formatted="false" name="actor_object_title">ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು</string>
+    <string formatted="false" name="pack">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="unpack">ಹೊರತೆಗೆಯಿರಿ</string>
+    <!--  -->
+    <!-- NewProjectDialog -->
+    <string name="new_project_title">ಪ್ರಾಜೆಕ್ಟ್ ರಚಿಸಿ</string>
+    <string formatted="false" name="new_project_dialog_example_project">ಮಾದರಿ ಪ್ರಾಜೆಕ್ಟ್</string>
+    <string name="new_project_dialog_portrait">ಉದ್ದ</string>
+    <string name="new_project_dialog_landscape">ಅಡ್ಡ</string>
+    <string name="new_project_dialog_cast">ಕಾಸ್ಟ್</string>
+    <!--  -->
+    <!-- NewMergedProjectDialog -->
+    <string formatted="false" name="new_merge_project_dialog_title">ವಿಲೀನಗೊಳಿಸಿದ ಪ್ರಾಜೆಕ್ಟ್</string>
+    <string formatted="false" name="merging_project_text">ಈ ಎರಡು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಇನ್ನೂ ವಿಲೀನಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <!--  -->
+    <!-- NewSpriteDialog -->
+    <string formatted="false" name="new_sprite_dialog_title">ಹೊಸ ಪಾತ್ರ ಅಥವಾ ವಸ್ತು</string>
+    <!--  -->
+    <!-- NewLookDialog -->
+    <string formatted="false" name="new_look_dialog_title">ರೂಪವನ್ನು ಸೇರಿಸಿ</string>
+    <string formatted="false" name="add_look_from_camera">ಕ್ಯಾಮರಾ</string>
+    <string formatted="false" name="add_look_object_library">ಲೈಬ್ರರಿ</string>
+    <string formatted="false" name="add_look_draw_new_image">ಚಿತ್ರಿಸಿ</string>
+    <string formatted="false" name="add_look_choose_image">ಗ್ಯಾಲರಿ</string>
+    <string formatted="false" name="add_look_media_library">ರೂಪಗಳು</string>
+    <string formatted="false" name="add_look_from_local_project">ಸಾಧನದಲ್ಲಿರುವ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
+    <string name="add_look_empty_object">ಖಾಲಿ ವಸ್ತು</string>
+    <string name="add_look_actors_and_object">ಸಾಧನದಲ್ಲಿರುವ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು</string>
+    <!--  -->
+    <!-- NewSoundDialog -->
+    <string formatted="false" name="new_sound_dialog_title">ಧ್ವನಿಯನ್ನು ಸೇರಿಸಿ</string>
+    <string formatted="false" name="add_sound_from_recorder">ಧ್ವನಿಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="add_sound_choose_file">ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="add_sound_music">ಸಂಗೀತ ರಚನೆಕಾರ</string>
+    <string formatted="false" name="add_sound_choose_sound">ಧ್ವನಿಗಳು</string>
+    <!-- NotePickerDialog -->
+    <string formatted="false" name="note_picker_title">ಸ್ವರ ಆಯ್ಕೆ</string>
+    <!--  -->
+    <!-- Rating Dialog -->
+    <string formatted="false" name="rating_dialog_title">ಆ್ಯಪ್ ರೇಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="rating_google_play_dialog_text">ನಿಮಗೆ ಈ ಆ್ಯಪ್ ಇಷ್ಟವಾದರೆ, ದಯವಿಟ್ಟು ಆ್ಯಪ್ ಸ್ಟೋರ್‌ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="rating_dialog_rate_now">ಈಗ</string>
+    <string formatted="false" name="rating_dialog_rate_later">ನಂತರ</string>
+    <string formatted="false" name="rating_dialog_rate_never">ಎಂದಿಗೂ ಬೇಡ</string>
+    <!--  -->
+    <!-- Terms of Use Dialog -->
+    <string formatted="false" name="dialog_terms_of_use_title">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
+    <string formatted="false" name="dialog_terms_of_use_info">Catrobat ಪ್ರಾಜೆಕ್ಟ್ ಒದಗಿಸುವ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಇತರ ಸೇವೆಗಳನ್ನು ಬಳಸಲು ಅನುಮತಿ ಪಡೆಯಲು, ನೀವು ನಮ್ಮ ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳಿಗೆ ಒಪ್ಪಬೇಕು. ನಮ್ಮ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಇತರ ಸೇವೆಗಳನ್ನು ಬಳಸುವಾಗ ನೀವು ಈ ನಿಯಮಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಪಾಲಿಸಬೇಕು. ಅವುಗಳ ನಿಖರ ಪಠ್ಯಕ್ಕಾಗಿ ದಯವಿಟ್ಟು ಕೆಳಗಿನ ಲಿಂಕ್ ನೋಡಿ.\n</string>
+    <string formatted="false" name="dialog_terms_of_use_link_text">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
+    <!--  -->
+    <!-- Privacy Policy -->
+    <string formatted="false" name="disclaimer_privacy_police_header_headline">ಸ್ವಾಗತ!</string>
+    <string formatted="false" name="disclaimer_privacy_policy_header">ಈ ಆ್ಯಪ್ ಬಳಸಲು, ದಯವಿಟ್ಟು ಇದನ್ನು ಸ್ವೀಕರಿಸಿ:</string>
+    <!-- -->
+    <!-- About Dialog -->
+    <string formatted="false" name="dialog_about_title">ಈ ಆ್ಯಪ್ ಕುರಿತು</string>
+    <string formatted="false" name="dialog_about_license_info">ಈ ಆ್ಯಪ್ Catrobat ದೃಶ್ಯ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಾಗಿ ಕೋಡಿಂಗ್ ಪರಿಸರ ಮತ್ತು ಇಂಟರ್ಪ್ರಿಟರ್ ಅನ್ನು ಒದಗಿಸುತ್ತದೆ.\n ಈ ಆ್ಯಪ್‌ನ ಮೂಲ ಕೋಡ್ ಮುಖ್ಯವಾಗಿ GNU AGPL v3 ಪರವಾನಗಿಯ ಅಡಿಯಲ್ಲಿದೆ. ಪರವಾನಗಿಯ ಕುರಿತು ಹೆಚ್ಚಿನ ವಿವರಗಳಿಗಾಗಿ ಕೆಳಗಿನ ಲಿಂಕ್ ನೋಡಿ.\n</string>
+    <string formatted="false" name="dialog_about_license_link_text">ಮೂಲ ಕೋಡ್ ಪರವಾನಗಿ</string>
+    <string formatted="false" name="dialog_about_catrobat_link_text">Catrobat ಕುರಿತು</string>
+    <string formatted="false" name="dialog_about_catrobat_language_version">Catrobat ಭಾಷೆಯ ಆವೃತ್ತಿ</string>
+    <string formatted="false" name="dialog_about_version">ಆವೃತ್ತಿ:</string>
+    <!--  -->
+    <!-- NetworkAlertDialog -->
+    <string formatted="false" name="error_no_network_title">ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ</string>
+    <!-- UploadProjectDialog -->
+    <string formatted="false" name="upload_project_dialog_title">ಪ್ರಾಜೆಕ್ಟ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string formatted="false" name="upload_description">ವಿವರಣೆ:</string>
+    <string formatted="false" name="upload_notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು:</string>
+    <string formatted="false" name="upload_notes_and_credits_explanation">ನೀವು ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಹೇಗೆ ರಚಿಸಿದಿರಿ? ನೀವು ಇತರರ ಆಲೋಚನೆಗಳು, ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು ಅಥವಾ ಕಲಾಕೃತಿಗಳನ್ನು ಬಳಸಿದ್ದೀರಾ? ಇಲ್ಲಿ ಅವರಿಗೆ ಧನ್ಯವಾದ ತಿಳಿಸಿ.</string>
+    <string formatted="false" name="upload_tag_dialog_title">ದಯವಿಟ್ಟು ಮೂರು ವರ್ಗಗಳವರೆಗೆ ಆರಿಸಿ</string>
+    <string formatted="false" name="upload_tags_maximum_error">3 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಟ್ಯಾಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <!-- Save Project to External Storage -->
+    <string formatted="false" name="save_to_external_storage_button">ಪ್ರಾಜೆಕ್ಟ್ ರಫ್ತು ಮಾಡಿ</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_pending">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಬಾಹ್ಯ ಸಂಗ್ರಹಣೆಗೆ ಉಳಿಸಲಾಗುತ್ತಿದೆ.</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_open">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_open">"ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು %1$s ಗೆ ಉಳಿಸಲಾಗಿದೆ"</string>
+    <string formatted="false" name="save_project_to_external_storage_io_exception_message">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಉಳಿಸಲು ವಿಫಲವಾಗಿದೆ, ಸಾಕಷ್ಟು ಮೆಮೊರಿ ಲಭ್ಯವಿಲ್ಲ!</string>
+    <!--  -->
+    <!-- SoundRecorderActivity -->
+    <string formatted="false" name="soundrecorder_name">ಧ್ವನಿ ರೆಕಾರ್ಡರ್</string>
+    <string formatted="false" name="soundrecorder_error">ಧ್ವನಿ ರೆಕಾರ್ಡಿಂಗ್ ವಿಫಲವಾಗಿದೆ</string>
+    <string formatted="false" name="soundrecorder_recorded_filename">ರೆಕಾರ್ಡಿಂಗ್</string>
+    <string formatted="false" name="soundrecorder_text_view">ರೆಕಾರ್ಡಿಂಗ್ ಪ್ರಾರಂಭಿಸಲು ಮತ್ತು ನಿಲ್ಲಿಸಲು ಮೇಲಿನ ಐಕಾನ್ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <!--  -->
+    <!-- Brick context dialog -->
+    <string formatted="false" name="brick_context_dialog_move_brick">ಬ್ಲಾಕ್ ಅನ್ನು ಸರಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_move_script">ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಸರಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_move_definition">ಈ ವ್ಯಾಖ್ಯಾನವನ್ನು ಸರಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_delete_brick">ಬ್ಲಾಕ್ ಅನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_copy_brick">ಬ್ಲಾಕ್ ಅನ್ನು ನಕಲಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_copy_script">ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ನಕಲಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_formula_edit_brick">ಸೂತ್ರವನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_context_dialog_delete_script">ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_delete_definition">ಈ ವ್ಯಾಖ್ಯಾನವನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_comment_in">ಬ್ಲಾಕ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_comment_out">ಬ್ಲಾಕ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_highlight_brick_parts">ಬ್ಲಾಕ್‌ನ ಭಾಗಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_context_dialog_comment_in_script">ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_comment_out_script">ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_help">ಸಹಾಯ</string>
+    <string formatted="false" name="comment_in_out">ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ/ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <!--  -->
+    <!-- Play scene dialog -->
+    <string formatted="false" name="play_scene_dialog_title">ದೃಶ್ಯವನ್ನು ಪ್ಲೇ ಮಾಡಿ:</string>
+    <string formatted="false" name="play_scene_dialog_default">ಮೊದಲ ದೃಶ್ಯ (%1$s)</string>
+    <string formatted="false" name="play_scene_dialog_current">ಪ್ರಸ್ತುತ ದೃಶ್ಯ (%1$s)</string>
+    <!--  -->
+    <!-- Sign In dialogs -->
+    <string formatted="false" name="sign_in_dialog_title">ಲಾಗ್ ಇನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="username">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string formatted="false" name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string formatted="false" name="reset_password">ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string formatted="false" name="new_user_registered">ಹೊಸ ಖಾತೆಯನ್ನು ರಚಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="user_logged_in">ಲಾಗ್ ಇನ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="register_error">ಲಾಗಿನ್ ಅಮಾನ್ಯವಾಗಿದೆ</string>
+    <string formatted="false" name="register_terms">ನೋಂದಾಯಿಸುವ ಮೂಲಕ ನೀವು ಇದಕ್ಕೆ ಒಪ್ಪುತ್ತೀರಿ:</string>
+    <string formatted="false" name="register_code_terms_of_use_text">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
+    <string formatted="false" name="login">ಲಾಗ್ ಇನ್</string>
+    <string formatted="false" name="register">ನೋಂದಾಯಿಸಿ</string>
+    <string formatted="false" name="password_confirm">ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಿಸಿ</string>
+    <string formatted="false" name="accountName">ಇಮೇಲ್</string>
+    <string formatted="false" name="signin_thanks">ನೋಂದಾಯಿಸಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದಗಳು!</string>
+    <string formatted="false" name="signin_choose_username">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಆರಿಸಿ:</string>
+    <string formatted="false" name="signin_choose_username_empty">ದಯವಿಟ್ಟು ಬಳಕೆದಾರ ಹೆಸರನ್ನು ನಮೂದಿಸಿ.</string>
+    <string formatted="false" name="signin_choose_username_hint">ಬಳಕೆದಾರ ಹೆಸರು ನಿಮ್ಮ ನಿಜವಾದ ಹೆಸರಾಗಿರಬಾರದು ಮತ್ತು ಇಮೇಲ್ ವಿಳಾಸವೂ ಆಗಿರಬಾರದು.</string>
+    <string formatted="false" name="oauth_username_taken">ಈ ಹೆಸರನ್ನು ಈಗಾಗಲೇ ಬೇರೊಬ್ಬರು ಬಳಸುತ್ತಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ಬೇರೆ ಹೆಸರನ್ನು ಆರಿಸಿ!</string>
+    <string formatted="false" name="show_password">ಪಾಸ್‌ವರ್ಡ್ ತೋರಿಸಿ</string>
+    <string formatted="false" name="sign_in_error">ಲಾಗ್ ಇನ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_google_plus_sign_in">Google ಲಾಗ್ ಇನ್ ದೋಷ. ಸ್ಥಿತಿ: %s</string>
+    <string formatted="false" name="error_session_expired">ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ, ದಯವಿಟ್ಟು ಲಾಗ್ ಇನ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="error_register_empty_username">ಬಳಕೆದಾರ ಹೆಸರು ಖಾಲಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="error_register_username_as_email">ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ಬಳಕೆದಾರ ಹೆಸರಾಗಿ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string formatted="false" name="error_register_invalid_username">ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಅಕ್ಷರಗಳು (a–z), ಸಂಖ್ಯೆಗಳು (0–9), ಡ್ಯಾಶ್‌ಗಳು (-), ಅಂಡರ್‌ಸ್ಕೋರ್‌ಗಳು (_) ಮತ್ತು ಪೂರ್ಣವಿರಾಮಗಳು (.) ಮಾತ್ರ ಇರಬೇಕು.</string>
+    <string formatted="false" name="error_register_username_start_with">ಬಳಕೆದಾರ ಹೆಸರು ಡ್ಯಾಶ್ (-), ಅಂಡರ್‌ಸ್ಕೋರ್ (_) ಅಥವಾ ಪೂರ್ಣವಿರಾಮದಿಂದ (.) ಪ್ರಾರಂಭವಾಗಬಾರದು.</string>
+    <string formatted="false" name="error_register_invalid_email_format">ಇಮೇಲ್ ಫಾರ್ಮ್ಯಾಟ್ ಅಮಾನ್ಯವಾಗಿದೆ</string>
+    <string formatted="false" name="error_register_empty_password">ಪಾಸ್‌ವರ್ಡ್ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="error_register_password_at_least_6_characters">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು</string>
+    <string formatted="false" name="error_register_passwords_mismatch">ಪಾಸ್‌ವರ್ಡ್‌ಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+    <string formatted="false" name="error_register_empty_confirm_password">ಪಾಸ್‌ವರ್ಡ್ ದೃಢೀಕರಣ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="error_register_username_already_exists">ಬಳಕೆದಾರ ಹೆಸರು ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ</string>
+    <string formatted="false" name="error_register_email_exists">ಇಮೇಲ್ ವಿಳಾಸ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ</string>
+    <!--  -->
+    <!-- OverwriteRenameDialog Strings -->
+    <string formatted="false" name="overwrite_title">ಪ್ರಾಜೆಕ್ಟ್ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ.</string>
+    <string formatted="false" name="overwrite_text">ಈ ಹೆಸರಿನ ಪ್ರಾಜೆಕ್ಟ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ.</string>
+    <string formatted="false" name="overwrite_replace">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಓವರ್‌ರೈಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="overwrite_rename">ಹೊಸ ಹೆಸರನ್ನು ಆರಿಸಿ</string>
+    <!--  -->
+    <!-- Music activity -->
+    <string formatted="false" name="pocket_music_default_project_name">ಶೀರ್ಷಿಕೆರಹಿತ ಹಾಡು</string>
+    <string formatted="false" name="pocket_music_default_track_name">ಟ್ರ್ಯಾಕ್ 1</string>
+    <!--  -->
+    <!-- Resource initialization fka PrestageActivity -->
+    <string formatted="false" name="prestage_text_to_speech_engine_not_installed">ಪಠ್ಯದಿಂದ ಮಾತು ಎಂಜಿನ್ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿಲ್ಲ!\nನೀವು ಅದನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಲು ಬಯಸುವಿರಾ?</string>
+    <string formatted="false" name="prestage_resource_not_available_title">ಘಟಕ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string formatted="false" name="prestage_resource_not_available_text">ದುರದೃಷ್ಟವಶಾತ್ ಈ ಪ್ರಾಜೆಕ್ಟ್ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ. ಈ ಕೆಳಗಿನ ಘಟಕಗಳು ಲಭ್ಯವಿಲ್ಲ:\n\n</string>
+    <string formatted="false" name="prestage_no_vibration_available">\u2022 ಕಂಪನ\n</string>
+    <string formatted="false" name="prestage_no_acceleration_sensor_available">\u2022 ವೇಗೋತ್ಕರ್ಷ ಸೆನ್ಸರ್\n</string>
+    <string formatted="false" name="prestage_no_inclination_sensor_available">\u2022 ಓರೆ ಸೆನ್ಸರ್\n</string>
+    <string formatted="false" name="prestage_no_compass_sensor_available">\u2022 ದಿಕ್ಸೂಚಿ\n</string>
+    <string formatted="false" name="prestage_no_gps_sensor_available">\u2022 ಭೌಗೋಳಿಕ ಸ್ಥಳ\n</string>
+    <string formatted="false" name="prestage_text_to_speech_error">\u2022 ಪಠ್ಯದಿಂದ ಮಾತು ಎಂಜಿನ್\n</string>
+    <string formatted="false" name="prestage_no_back_camera_available">\u2022 ಹಿಂಬದಿ ಕ್ಯಾಮರಾ\n</string>
+    <string formatted="false" name="prestage_no_face_detection_available">\u2022 ಮುಖ ಪತ್ತೆ\n</string>
+    <string formatted="false" name="prestage_no_face_name_detection_available">\u2022 ಮುಖದ ಹೆಸರು ಪತ್ತೆ\n</string>
+    <string formatted="false" name="prestage_no_object_detection_available">\u2022 ವಸ್ತು ಗುರುತಿಸುವಿಕೆ\n</string>
+    <string formatted="false" name="prestage_no_pose_detection_available">\u2022 ಭಂಗಿ ಪತ್ತೆ\n</string>
+    <string formatted="false" name="prestage_no_text_detection_available">\u2022 ಪಠ್ಯ ಪತ್ತೆ\n</string>
+    <string formatted="false" name="prestage_no_front_camera_available">\u2022 ಮುಂಬದಿ ಕ್ಯಾಮರಾ\n</string>
+    <string formatted="false" name="prestage_no_camera_available">\u2022 ಕ್ಯಾಮರಾ\n</string>
+    <string formatted="false" name="prestage_no_flash_available">\u2022 ಫ್ಲ್ಯಾಶ್‌ಲೈಟ್\n</string>
+    <string formatted="false" name="prestage_default_resource_not_available">\u2022 ಅಜ್ಞಾತ ಘಟಕ\n</string>
+    <string formatted="false" name="no_nfc_available">NFC ಲಭ್ಯವಿಲ್ಲ</string>
+    <string formatted="false" name="nfc_not_activated">ದಯವಿಟ್ಟು NFC ಸಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ಆ್ಯಪ್‌ಗೆ ಹಿಂತಿರುಗಲು ಹಿಂದೆ ಬಟನ್ ಒತ್ತಿ.</string>
+    <string formatted="false" name="nfc_facedetection_support">NFC ಮತ್ತು ಮುಖ ಪತ್ತೆಯನ್ನು ಒಂದೇ ಸಮಯದಲ್ಲಿ ಬಳಸುವುದರಿಂದ ಕಾರ್ಯಕ್ಷಮತೆಯ ಸಮಸ್ಯೆಗಳು ಉಂಟಾಗಬಹುದು.</string>
+    <!--  -->
+    <!-- Stage menu dialog -->
+    <string formatted="false" name="stage_dialog_back">ಹಿಂದೆ</string>
+    <string formatted="false" name="stage_dialog_resume">ಮುಂದುವರಿಸಿ</string>
+    <string formatted="false" name="stage_dialog_restart">ಮರುಪ್ರಾರಂಭಿಸಿ</string>
+    <string formatted="false" name="stage_dialog_axes_on">ಅಕ್ಷಗಳು ಆನ್</string>
+    <string formatted="false" name="stage_dialog_axes_off">ಅಕ್ಷಗಳು ಆಫ್</string>
+    <string formatted="false" name="stage_dialog_maximize">ಗರಿಷ್ಠಗೊಳಿಸಿ/\nಹಿಗ್ಗಿಸಿ</string>
+    <string formatted="false" name="stage_dialog_screenshot">ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string formatted="false" name="stage_dialog_embroidery">ಕಸೂತಿ</string>
+    <!--  -->
+    <!-- Broadcast spinner -->
+    <string formatted="false" name="dialog_new_broadcast_message_title">ಹೊಸ ಸಂದೇಶ</string>
+    <string formatted="false" name="dialog_broadcast_message_name">ಸಂದೇಶ:</string>
+    <string formatted="false" name="dialog_edit_broadcast_message_title">ಸಂದೇಶವನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <!--  -->
+    <!-- NFC spinner -->
+    <string formatted="false" name="brick_when_nfc_edit_list_of_nfc_tags">NFC ಟ್ಯಾಗ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_when_nfc_default_all">ಎಲ್ಲಾ</string>
+    <!-- -->
+    <!-- Brick categories -->
+    <string formatted="false" name="categories">ವರ್ಗಗಳು</string>
+    <string formatted="false" name="category_embroidery">ಕಸೂತಿ</string>
+    <string formatted="false" name="category_motion">ಚಲನೆ</string>
+    <string formatted="false" name="category_looks">ರೂಪಗಳು</string>
+    <string formatted="false" name="category_pen">ಪೆನ್</string>
+    <string formatted="false" name="category_plot">ಪ್ಲಾಟ್</string>
+    <string formatted="false" name="category_laser">ಲೇಸರ್ ಕಟರ್</string>
+    <string formatted="false" name="category_sound">ಧ್ವನಿ</string>
+    <string formatted="false" name="category_control">ನಿಯಂತ್ರಣ</string>
+    <string formatted="false" name="category_event">ಘಟನೆ</string>
+    <string formatted="false" name="category_user_bricks">ನಿಮ್ಮ ಬ್ಲಾಕ್‌ಗಳು</string>
+    <string formatted="false" name="category_data">ಡೇಟಾ</string>
+    <string formatted="false" name="category_device">ಸಾಧನ</string>
+    <string formatted="false" name="category_lego_nxt">Lego NXT</string>
+    <string formatted="false" name="category_lego_ev3">Lego EV3</string>
+    <string formatted="false" name="category_drone">AR.Drone 2.0</string>
+    <string formatted="false" name="category_jumping_sumo">Jumping Sumo</string>
+    <string formatted="false" name="category_phiro">Phiro</string>
+    <string formatted="false" name="category_arduino">Arduino</string>
+    <string formatted="false" name="category_cast">Chromecast</string>
+    <string formatted="false" name="category_raspi">Raspberry Pi</string>
+    <string formatted="false" name="category_assertions">ಪರೀಕ್ಷೆ</string>
+    <string formatted="false" name="category_search_bricks">ಬ್ಲಾಕ್‌ಗಳನ್ನು ಹುಡುಕಿ</string>
+    <!--  -->
+    <!-- User Defined Bricks -->
+    <string formatted="false" name="brick_user_defined_add_label">ಲೇಬಲ್ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="brick_user_defined_add_input">ಇನ್‌ಪುಟ್ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="brick_user_defined_add_input_description">ಈ ಬ್ಲಾಕ್‌ಗೆ ಇನ್‌ಪುಟ್ ಸೇರಿಸಿ:</string>
+    <string formatted="false" name="brick_user_defined_add_label_description">ಈ ಬ್ಲಾಕ್‌ಗೆ ಲೇಬಲ್ ಸೇರಿಸಿ:</string>
+    <string formatted="false" name="brick_user_defined_default_input_name">ಇನ್‌ಪುಟ್‌ನ ಹೆಸರು</string>
+    <string formatted="false" name="brick_user_defined_default_label">ಲೇಬಲ್ ಪಠ್ಯ</string>
+    <string formatted="false" name="brick_user_defined_already_exists">ಈ ಲೇಬಲ್‌ಗಳಿರುವ ಬ್ಲಾಕ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ದಯವಿಟ್ಟು ಹೆಚ್ಚಿನ ಲೇಬಲ್‌ಗಳು ಅಥವಾ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ಸೇರಿಸಿ.</string>
+    <string formatted="false" name="brick_user_defined_script_define">ವ್ಯಾಖ್ಯಾನಿಸಿ:</string>
+    <string formatted="false" name="brick_user_defined_script_screen_refresh_as">ಚಲಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="brick_user_defined_with_screen_refreshing">ಸ್ಕ್ರೀನ್ ರಿಫ್ರೆಶ್ ಸಹಿತ</string>
+    <string formatted="false" name="brick_user_defined_without_screen_refreshing">ಸ್ಕ್ರೀನ್ ರಿಫ್ರೆಶ್ ಇಲ್ಲದೆ</string>
+    <string formatted="false" name="brick_user_defined_list_empty">ನಿಮ್ಮದೇ ಹೊಸ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಸೇರಿಸಲು \"+\" ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="brick_report">ವರದಿ ಮಾಡಿ:</string>
+    <!--  -->
+    <!-- Motion bricks -->
+    <string formatted="false" name="brick_place_at">"ಇಲ್ಲಿ ಇರಿಸಿ:"</string>
+    <string formatted="false" name="brick_option_place_visually">ನೋಡಿಕೊಂಡು ಇರಿಸಿ</string>
+    <string formatted="false" name="x_label">"x:"</string>
+    <string formatted="false" name="y_label">"y:"</string>
+    <string formatted="false" name="brick_set_x">"x ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_y">"y ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_change_x_by">"x ಅನ್ನು ಇಷ್ಟು ಬದಲಿಸಿ:"</string>
+    <string formatted="false" name="brick_change_y_by">"y ಅನ್ನು ಇಷ್ಟು ಬದಲಿಸಿ:"</string>
+    <string formatted="false" name="brick_go_back">ಹಿಂದಕ್ಕೆ ಹೋಗಿ:</string>
+    <string formatted="false" name="brick_set_rotation_style">"ತಿರುಗುವ ಶೈಲಿಯನ್ನು ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_rotation_style_lr">ಎಡ-ಬಲ ಮಾತ್ರ</string>
+    <string formatted="false" name="brick_set_rotation_style_normal">ಎಲ್ಲಾ ದಿಕ್ಕುಗಳಲ್ಲಿ</string>
+    <string formatted="false" name="brick_set_rotation_style_no">ತಿರುಗುವುದಿಲ್ಲ</string>
+    <plurals name="brick_go_back_layer_plural">
+        <item quantity="one">ಪದರ</item>
+        <item quantity="other">ಪದರಗಳು</item>
+    </plurals>
+    <string formatted="false" name="brick_come_to_front">ಮುಂಭಾಗಕ್ಕೆ ಬನ್ನಿ</string>
+    <string formatted="false" name="brick_if_on_edge_bounce">ಅಂಚಿನಲ್ಲಿದ್ದರೆ, ಪುಟಿಯಿರಿ</string>
+    <string formatted="false" name="brick_move">ಚಲಿಸಿ:</string>
+    <plurals name="brick_move_n_step_plural">
+        <item quantity="one">ಹೆಜ್ಜೆ</item>
+        <item quantity="other">ಹೆಜ್ಜೆಗಳು</item>
+    </plurals>
+    <string formatted="false" name="brick_turn_left">ಎಡಕ್ಕೆ ತಿರುಗಿ:</string>
+    <string formatted="false" name="brick_turn_right">ಬಲಕ್ಕೆ ತಿರುಗಿ:</string>
+    <string formatted="false" name="brick_point_in_direction">ಈ ದಿಕ್ಕಿಗೆ ತಿರುಗಿ:</string>
+    <string formatted="false" name="brick_point_to">ಇದರ ಕಡೆಗೆ ತಿರುಗಿ:</string>
+    <string formatted="false" name="brick_glide">ಜಾರಿ:</string>
+    <string formatted="false" name="brick_glide_to_x">x ಗೆ:</string>
+    <string formatted="false" name="brick_go_to">ಇಲ್ಲಿಗೆ ಹೋಗಿ:</string>
+    <string formatted="false" name="brick_go_to_touch_position">ಸ್ಪರ್ಶದ ಸ್ಥಾನ</string>
+    <string formatted="false" name="brick_go_to_random_position">ಯಾದೃಚ್ಛಿಕ ಸ್ಥಾನ</string>
+    <!--  -->
+    <!-- Physics -->
+    <string formatted="false" name="brick_set_physics_object_type">ನಿಮ್ಮ ಚಲನೆಯ ಪ್ರಕಾರವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_set_physics_object_type_dynamic">ಗುರುತ್ವದಡಿ ಚಲಿಸುವ ಮತ್ತು ಪುಟಿಯುವ</string>
+    <string formatted="false" name="brick_set_physics_object_type_fixed">ಗುರುತ್ವದಡಿ ಚಲಿಸುವುದಿಲ್ಲ, ಆದರೆ ಇತರರು ಗುರುತ್ವದಡಿ ನಿಮಗೆ ಬಡಿದು ಪುಟಿಯುತ್ತಾರೆ</string>
+    <string formatted="false" name="brick_set_physics_object_type_no">ಗುರುತ್ವದಡಿ ಚಲಿಸುವುದಿಲ್ಲ ಅಥವಾ ಪುಟಿಯುವುದಿಲ್ಲ (ಡೀಫಾಲ್ಟ್)</string>
+    <string formatted="false" name="brick_set_mass">"ದ್ರವ್ಯರಾಶಿಯನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_mass_unit">ಕಿಲೋಗ್ರಾಂ</string>
+    <string formatted="false" name="brick_set_gravity_to">"ಎಲ್ಲಾ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳಿಗೆ ಗುರುತ್ವವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_gravity_unit">ಹೆಜ್ಜೆ/ಸೆಕೆಂಡ್²</string>
+    <string formatted="false" name="brick_set_velocity_to">"ವೇಗವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_velocity_unit">ಹೆಜ್ಜೆ/ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="brick_turn_speed_unit">ಡಿಗ್ರಿ/ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="brick_set_friction">"ಘರ್ಷಣೆಯನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_set_bounce_factor">"ಪುಟಿತದ ಅಂಶವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_rotate_left">"ಎಡಕ್ಕೆ ಗಿರಕಿ ಹೊಡೆಯಿರಿ:"</string>
+    <string formatted="false" name="brick_rotate_right">"ಬಲಕ್ಕೆ ಗಿರಕಿ ಹೊಡೆಯಿರಿ:"</string>
+    <!-- Look bricks -->
+    <string formatted="false" name="brick_set_look">ಈ ರೂಪಕ್ಕೆ ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="brick_set_look_by_index">ಈ ಸಂಖ್ಯೆಯ ರೂಪಕ್ಕೆ ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="brick_and_wait">ಮತ್ತು ಕಾಯಿರಿ</string>
+    <string formatted="false" name="brick_set_background">ಹಿನ್ನೆಲೆಯನ್ನು ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_set_background_and_wait">ಹಿನ್ನೆಲೆಯನ್ನು ಹೊಂದಿಸಿ ಮತ್ತು ಕಾಯಿರಿ:</string>
+    <string formatted="false" name="brick_set_background_by_index">ಈ ಸಂಖ್ಯೆಯ ಹಿನ್ನೆಲೆಯನ್ನು ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_when_background">ಹಿನ್ನೆಲೆ ಇದಕ್ಕೆ ಬದಲಾದಾಗ:</string>
+    <string formatted="false" name="brick_set_size_to">ಗಾತ್ರವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_change_size_by">ಗಾತ್ರವನ್ನು ಇಷ್ಟು ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="brick_hide">ಮರೆಯಾಗಿ</string>
+    <string formatted="false" name="brick_show">ಕಾಣಿಸಿಕೊಳ್ಳಿ</string>
+    <string formatted="false" name="brick_set_transparency">"ಪಾರದರ್ಶಕತೆಯನ್ನು"</string>
+    <string formatted="false" name="brick_change_ghost_effect">"ಪಾರದರ್ಶಕತೆಯನ್ನು"</string>
+    <string formatted="false" name="brick_set_brightness">"ಪ್ರಕಾಶವನ್ನು"</string>
+    <string formatted="false" name="brick_change_brightness">"ಪ್ರಕಾಶವನ್ನು"</string>
+    <string formatted="false" name="brick_set_color">"ಬಣ್ಣವನ್ನು"</string>
+    <string formatted="false" name="brick_change_color">"ಬಣ್ಣವನ್ನು"</string>
+    <string formatted="false" name="by_label">ಇಷ್ಟು ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="to_label">ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_clear_graphic_effect">ಗ್ರಾಫಿಕ್ ಪರಿಣಾಮಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_next_look">ಮುಂದಿನ ರೂಪ</string>
+    <string formatted="false" name="brick_next_background">ಮುಂದಿನ ಹಿನ್ನೆಲೆ</string>
+    <string formatted="false" name="brick_previous_look">ಹಿಂದಿನ ರೂಪ</string>
+    <string formatted="false" name="brick_previous_background">ಹಿಂದಿನ ಹಿನ್ನೆಲೆ</string>
+    <string formatted="false" name="brick_edit_look">ರೂಪವನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_edit_background">ಹಿನ್ನೆಲೆಯನ್ನು ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_delete_look">ರೂಪವನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_delete_background">ಹಿನ್ನೆಲೆಯನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_flash">ಫ್ಲ್ಯಾಶ್‌ಲೈಟ್ ಅನ್ನು</string>
+    <string formatted="false" name="brick_face_name">ಮುಖದ ಮಾದರಿಗಳನ್ನು ಸೇರಿಸಿ ಮತ್ತು ತರಬೇತಿ ನೀಡಿ</string>
+    <string formatted="false" name="brick_flash_on">ಆನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_flash_off">ಆಫ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_vibration">ಕಂಪಿಸಿ:</string>
+    <string formatted="false" name="brick_ask_label">ಕೇಳಿ:</string>
+    <string formatted="false" name="brick_ask_store">ಮತ್ತು ಬರೆದ ಉತ್ತರವನ್ನು ಇದರಲ್ಲಿ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="brick_ask_default_question">ನಿಮ್ಮ ಹೆಸರೇನು?</string>
+    <string formatted="false" name="brick_ask_dialog_hint">"ನಿಮ್ಮ ಉತ್ತರವನ್ನು ನಮೂದಿಸಿ:"</string>
+    <string formatted="false" name="brick_ask_dialog_submit">ಉತ್ತರವನ್ನು ಸಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_ask_speech_label">ಕೇಳಿ:</string>
+    <string formatted="false" name="brick_ask_speech_store">ಮತ್ತು ಮಾತನಾಡಿದ ಉತ್ತರವನ್ನು ಇದರಲ್ಲಿ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="brick_ask_speech_default_question">ನಿಮ್ಮ ಹೆಸರೇನು?</string>
+    <string formatted="false" name="brick_paint_new_look">ಹೊಸ ರೂಪವನ್ನು ಚಿತ್ರಿಸಿ:</string>
+    <string formatted="false" name="brick_paint_new_background">ಹೊಸ ಹಿನ್ನೆಲೆಯನ್ನು ಚಿತ್ರಿಸಿ:</string>
+    <string formatted="false" name="brick_paint_new_look_name">"ಹೊಸ ರೂಪದ ಹೆಸರು"</string>
+    <string formatted="false" name="brick_copy_look">ರೂಪವನ್ನು ನಕಲಿಸಿ, ಈ ಹೆಸರು ನೀಡಿ:</string>
+    <string formatted="false" name="brick_copy_look_name">ನಕಲಿಸಿದ ರೂಪದ ಹೆಸರು</string>
+    <string formatted="false" name="brick_copy_background">ಹಿನ್ನೆಲೆಯನ್ನು ನಕಲಿಸಿ, ಈ ಹೆಸರು ನೀಡಿ:</string>
+    <string formatted="false" name="brick_focus_point">ಕೇಂದ್ರಬಿಂದು ಆಗಿ, ನಮ್ಯತೆ:</string>
+    <string formatted="false" name="brick_horizontal_and">ಅಡ್ಡ ಮತ್ತು</string>
+    <string formatted="false" name="brick_vertical_flex">ಲಂಬ</string>
+    <!--  -->
+    <!-- Pen bricks -->
+    <string formatted="false" name="brick_pen_down">ಪೆನ್ ಕೆಳಗೆ</string>
+    <string formatted="false" name="brick_pen_up">ಪೆನ್ ಮೇಲೆ</string>
+    <string formatted="false" name="brick_pen_size">ಪೆನ್ ಗಾತ್ರವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_pen_color">ಪೆನ್ ಬಣ್ಣವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_clear_background">ತೆರವುಗೊಳಿಸಿ</string>
+    <string formatted="false" name="brick_stamp">ಮುದ್ರೆ ಒತ್ತಿ</string>
+    <!--  -->
+    <!-- Sound bricks -->
+    <string formatted="false" name="brick_play_sound">ಧ್ವನಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿ:</string>
+    <string formatted="false" name="brick_play_sound_and_wait">ಧ್ವನಿಯನ್ನು ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ಕಾಯಿರಿ:</string>
+    <string formatted="false" name="brick_stop_sound">ಧ್ವನಿಯನ್ನು ನಿಲ್ಲಿಸಿ:</string>
+    <string formatted="false" name="brick_stop_all_sounds">ಎಲ್ಲಾ ಧ್ವನಿಗಳನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_set_volume_to">ವಾಲ್ಯೂಮ್ ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_change_volume_by">ವಾಲ್ಯೂಮ್ ಅನ್ನು ಇಷ್ಟು ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="brick_speak">ಮಾತನಾಡಿ:</string>
+    <string formatted="false" name="brick_speak_default_value">ನಮಸ್ಕಾರ!</string>
+    <string formatted="false" name="brick_speak_and_wait">ಮತ್ತು ಕಾಯಿರಿ</string>
+    <string formatted="false" name="brick_start_listening_to_voice">ಮಾತನ್ನು ಆಲಿಸಲು ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ಮಾತನಾಡಿದ ಪದಗಳನ್ನು ಇದರಲ್ಲಿ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="speech_recognition_not_available">ಮಾತಿನ ಗುರುತಿಸುವಿಕೆ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string formatted="false" name="speech_recognition_offline_mode_error_dialog_title">ಆಫ್‌ಲೈನ್ ಡೇಟಾ ಕಾಣೆಯಾಗಿದೆ</string>
+    <string formatted="false" name="speech_recognition_offline_mode_missing_data_error_dialog_msg">%s ಗಾಗಿ ಆಫ್‌ಲೈನ್ ಮಾತಿನ ಗುರುತಿಸುವಿಕೆ ಕಾಣೆಯಾಗಿದೆ ಅಥವಾ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕಾಗಿದೆ. ನೀವು ಈಗ ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಅಥವಾ ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಬಯಸುವಿರಾ?</string>
+    <string formatted="false" name="brick_set_listening_language">ಆಲಿಸುವ ಭಾಷೆಯನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="set_instrument_to">ವಾದ್ಯವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="set_tempo_to">ಟೆಂಪೋವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="change_tempo_by">ಟೆಂಪೋವನ್ನು ಇಷ್ಟು ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="pause_for">ವಿರಾಮ:</string>
+    <string formatted="false" name="play_drum">ಡ್ರಮ್ ನುಡಿಸಿ:</string>
+    <string formatted="false" name="beats">ಬೀಟ್‌ಗಳು</string>
+    <string formatted="false" name="play_note">ಸ್ವರ ನುಡಿಸಿ:</string>
+    <string formatted="false" name="for_string">ಅವಧಿ:</string>
+    <string formatted="false" name="at_string">ಇಲ್ಲಿಂದ:</string>
+    <string formatted="false" name="seconds_string">ಸೆಕೆಂಡುಗಳು</string>
+    <!--  -->
+    <!-- Plot bricks -->
+    <string formatted="false" name="brick_save_plot">ಪ್ಲಾಟ್ ಅನ್ನು SVG ಆಗಿ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="brick_share_plot">ಪ್ಲಾಟ್ ಅನ್ನು SVG ಆಗಿ ಹಂಚಿಕೊಳ್ಳಿ:</string>
+    <string formatted="false" name="brick_stop_plot">ಪ್ಲಾಟ್ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_start_plot">ಪ್ಲಾಟ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string formatted="false" name="brick_stop_cut">ಕತ್ತರಿಸುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_start_cut">ಕತ್ತರಿಸಲು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string formatted="false" name="brick_save_laser">ಲೇಸರ್ ಕಟರ್ ಡೇಟಾವನ್ನು SVG ಗೆ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="brick_stop_engrave">ಕೆತ್ತುವುದನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_start_engrave">ಕೆತ್ತಲು ಪ್ರಾರಂಭಿಸಿ</string>
+    <string formatted="false" name="brick_default_plot_file">plot.svg</string>
+    <string formatted="false" name="brick_share">ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string formatted="false" name="brick_share_laser">ಲೇಸರ್ ಕಟರ್ ಡೇಟಾವನ್ನು SVG ಆಗಿ ಹಂಚಿಕೊಳ್ಳಿ:</string>
+    <string formatted="false" name="brick_default_laser_file">laser.svg</string>
+    <!-- Embroidery bricks -->
+    <string formatted="false" name="brick_stitch">ಹೊಲಿಗೆ ಹಾಕಿ</string>
+    <string formatted="false" name="brick_running_stitch">ಈ ಉದ್ದದ ರನ್ನಿಂಗ್ ಹೊಲಿಗೆ ಪ್ರಾರಂಭಿಸಿ:</string>
+    <string formatted="false" name="brick_zigzag_stitch">ಈ ಉದ್ದದ ಅಂಕುಡೊಂಕು ಹೊಲಿಗೆ ಪ್ರಾರಂಭಿಸಿ:</string>
+    <string formatted="false" name="brick_zigzag_stitch_width">ಮತ್ತು ಅಗಲ:</string>
+    <string formatted="false" name="brick_triple_stitch">ಈ ಉದ್ದದ ಟ್ರಿಪಲ್ ಹೊಲಿಗೆ ಪ್ರಾರಂಭಿಸಿ:</string>
+    <string formatted="false" name="brick_stop_stitch">ಪ್ರಸ್ತುತ ಹೊಲಿಗೆಯನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string formatted="false" name="brick_write_embroidery">ಕಸೂತಿ ಡೇಟಾವನ್ನು ಫೈಲ್‌ಗೆ ಬರೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_default_embroidery_file">embroidery.dst</string>
+    <string formatted="false" name="brick_sew_up">ಹೊಲಿದು ಮುಗಿಸಿ</string>
+    <string formatted="false" name="brick_thread_color">ದಾರದ ಬಣ್ಣವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="embroider_arc_direction">ಚಾಪದಲ್ಲಿ ಹೊಲಿಗೆ ಹಾಕಿ:</string>
+    <string formatted="false" name="embroidery_through">ಇದರ ಮೂಲಕ ಹೋಗುವ ಚಾಪವನ್ನು ರಚಿಸಿ:</string>
+    <!--  -->
+    <!-- Device bricks -->
+    <string formatted="false" name="brick_reset_timer">ಟೈಮರ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string formatted="false" name="brick_open">ತೆರೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_in_browser">ಬ್ರೌಸರ್‌ನಲ್ಲಿ</string>
+    <string formatted="false" name="brick_when_gamepad_button_pressed">ಒತ್ತಿದಾಗ</string>
+    <!-- Control bricks -->
+    <string formatted="false" name="brick_when_started">ದೃಶ್ಯ ಪ್ರಾರಂಭವಾದಾಗ</string>
+    <string formatted="false" name="brick_when">ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ</string>
+    <string formatted="false" name="brick_when_condition_when">ಈ ಷರತ್ತು:</string>
+    <string formatted="false" name="brick_when_becomes_true">ಸತ್ಯವಾದಾಗ</string>
+    <string formatted="false" name="brick_wait">ಕಾಯಿರಿ:</string>
+    <string formatted="false" name="brick_wait_until">ಕಾಯಿರಿ, ಈ ಷರತ್ತು:</string>
+    <string formatted="false" name="brick_wait_until_second_part">ಸತ್ಯವಾಗುವವರೆಗೆ</string>
+    <string formatted="false" name="brick_when_gamepad_button">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್</string>
+    <string formatted="false" name="brick_when_gamepad_button_tapped">ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ</string>
+    <string formatted="false" name="brick_when_nfc">NFC ಟ್ಯಾಗ್ ಸ್ಕ್ಯಾನ್ ಆದಾಗ:</string>
+    <string formatted="false" name="brick_stop_script">ನಿಲ್ಲಿಸಿ:</string>
+    <string formatted="false" name="brick_stop_this_script">ಈ ಸ್ಕ್ರಿಪ್ಟ್</string>
+    <string formatted="false" name="brick_stop_all_scripts">ಎಲ್ಲಾ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು</string>
+    <string formatted="false" name="brick_stop_other_scripts">ಈ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ಇತರ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು</string>
+    <plurals name="second_plural">
+        <item quantity="one">"ಸೆಕೆಂಡ್"</item>
+        <item quantity="other">"ಸೆಕೆಂಡುಗಳು"</item>
+    </plurals>
+    <string formatted="false" name="brick_collision_receive">ಇದಕ್ಕೆ ಬಡಿದು ಪುಟಿದಾಗ:</string>
+    <string formatted="false" name="collision_with_anything">ಯಾವುದೇ ಅಂಚು, ಪಾತ್ರ ಅಥವಾ ವಸ್ತು</string>
+    <string formatted="false" name="brick_broadcast_receive">ಈ ಸಂದೇಶ ಬಂದಾಗ:</string>
+    <string formatted="false" name="brick_broadcast">ಎಲ್ಲರಿಗೂ ಸಂದೇಶ ಕಳುಹಿಸಿ:</string>
+    <string formatted="false" name="brick_broadcast_wait">ಎಲ್ಲರಿಗೂ ಸಂದೇಶ ಕಳುಹಿಸಿ ಮತ್ತು ಕಾಯಿರಿ:</string>
+    <string formatted="false" name="brick_scene_transition">ದೃಶ್ಯವನ್ನು ಮುಂದುವರಿಸಿ:</string>
+    <string formatted="false" name="brick_scene_start">ದೃಶ್ಯವನ್ನು ಪ್ರಾರಂಭಿಸಿ:</string>
+    <string formatted="false" name="brick_note">ಟಿಪ್ಪಣಿ:</string>
+    <string formatted="false" name="brick_think_bubble">ಯೋಚಿಸಿ:</string>
+    <string formatted="false" name="brick_say_bubble">ಹೇಳಿ:</string>
+    <string formatted="false" name="brick_think_say_for_text">ಅವಧಿ:</string>
+    <string formatted="false" name="brick_forever">ಯಾವಾಗಲೂ ಪುನರಾವರ್ತಿಸಿ</string>
+    <string formatted="false" name="brick_loop_for_values_from">ಪ್ರತಿ ಮೌಲ್ಯಕ್ಕೆ, ಇಂದ:</string>
+    <string formatted="false" name="brick_loop_for_each_value_from">ಇದರ ಪ್ರತಿ ಮೌಲ್ಯಕ್ಕೆ:</string>
+    <string formatted="false" name="brick_loop_in">ಇದರಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_loop_to">ವರೆಗೆ:</string>
+    <string formatted="false" name="brick_repeat">ಪುನರಾವರ್ತಿಸಿ:</string>
+    <string formatted="false" name="brick_repeat_until">ಈ ಷರತ್ತು ಸತ್ಯವಾಗುವವರೆಗೆ ಪುನರಾವರ್ತಿಸಿ:</string>
+    <string formatted="false" name="brick_when_touched">ವೇದಿಕೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ</string>
+    <string formatted="false" name="brick_clone">ಇದರ ಕ್ಲೋನ್ ರಚಿಸಿ:</string>
+    <string formatted="false" name="brick_clone_this">ನೀವೇ</string>
+    <string formatted="false" name="brick_when_cloned">ನೀವು ಕ್ಲೋನ್ ಆಗಿ ಪ್ರಾರಂಭವಾದಾಗ</string>
+    <string formatted="false" name="brick_delete_this_clone">ಈ ಕ್ಲೋನ್ ಅನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_assert_that">ದೃಢಪಡಿಸಿ:</string>
+    <string formatted="false" name="brick_is_equal_to">ನಿರೀಕ್ಷಿತ ಮೌಲ್ಯಕ್ಕೆ ಸಮ:</string>
+    <string formatted="false" name="brick_wait_till_idle">ಎಲ್ಲಾ ಇತರ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು ನಿಲ್ಲುವವರೆಗೆ ಕಾಯಿರಿ</string>
+    <string formatted="false" name="brick_tap_at">"ಇಲ್ಲಿ ಒಮ್ಮೆ ಟ್ಯಾಪ್ ಮಾಡಿ:"</string>
+    <string formatted="false" name="brick_touch_at">"ಇಲ್ಲಿ ಸ್ಪರ್ಶಿಸಿ:"</string>
+    <string formatted="false" name="brick_tap_for">"ಅವಧಿ:"</string>
+    <string formatted="false" name="brick_touch_slide">"ಸ್ಪರ್ಶಿಸಿ ಮತ್ತು ಜಾರಿಸಿ"</string>
+    <string formatted="false" name="brick_touch_from_x">"ಇಲ್ಲಿಂದ x:"</string>
+    <string formatted="false" name="brick_finish_stage">ವೇದಿಕೆಯನ್ನು ಮುಗಿಸಿ</string>
+    <string formatted="false" name="brick_finish_tests">ಪರೀಕ್ಷೆಗಳನ್ನು ಮುಗಿಸಿ</string>
+    <string formatted="false" name="brick_when_stage_exited">ವೇದಿಕೆಯಿಂದ ನಿರ್ಗಮಿಸಿದಾಗ</string>
+    <string formatted="false" name="brick_assert_lists">ಪಟ್ಟಿಗಳನ್ನು ದೃಢಪಡಿಸಿ</string>
+    <string formatted="false" name="brick_assert_actual">ನಿಜವಾದದ್ದು:</string>
+    <string formatted="false" name="brick_assert_expected">ನಿರೀಕ್ಷಿತ:</string>
+    <string formatted="false" name="brick_parameterized_assert">ದೃಢಪಡಿಸಿ:</string>
+    <string formatted="false" name="brick_parameterized_equals">ಇದರ ನಿರೀಕ್ಷಿತ ಐಟಂಗೆ ಸಮ:</string>
+    <string formatted="false" name="brick_simulate_gamepad_button">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಅನುಕರಿಸಿ</string>
+    <string formatted="false" name="brick_simulate_gamepad_stick">ಗೇಮ್‌ಪ್ಯಾಡ್ ಸ್ಟಿಕ್ ಅನುಕರಿಸಿ</string>
+    <string formatted="false" name="gamepad_stick_left">ಎಡ</string>
+    <string formatted="false" name="gamepad_stick_right">ಬಲ</string>
+    <string formatted="false" name="gamepad_button_state_pressed">ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="gamepad_button_state_released">ಬಿಡಲಾಗಿದೆ</string>
+    <string formatted="false" name="gamepad_button_up">ಮೇಲೆ</string>
+    <string formatted="false" name="gamepad_button_down">ಕೆಳಗೆ</string>
+    <string formatted="false" name="gamepad_button_left">ಎಡ</string>
+    <string formatted="false" name="gamepad_button_right">ಬಲ</string>
+    <string formatted="false" name="gamepad_button_start">ಸ್ಟಾರ್ಟ್</string>
+    <string formatted="false" name="gamepad_button_select">ಸೆಲೆಕ್ಟ್</string>
+    <string formatted="false" name="gamepad_button_any">ಯಾವುದೇ</string>
+    <plurals name="brick_parameterized_foreach_plural">
+        <item quantity="one">ಇದರ ಪ್ರತಿ ಐಟಂಗೆ:</item>
+        <item quantity="other">ಇದರ ಪ್ರತಿ ಐಟಂ ಗುಂಪಿಗೆ:</item>
+    </plurals>
+    <plurals name="brick_parameterized_stored_plural">
+        <item quantity="one">ಅದೇ ಹೆಸರಿನ ವೇರಿಯೇಬಲ್‌ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">ಅದೇ ಹೆಸರುಗಳ ವೇರಿಯೇಬಲ್‌ಗಳಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="list_selection_plural">
+        <item quantity="one">%d ಪಟ್ಟಿಯನ್ನು ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+        <item quantity="other">%d ಪಟ್ಟಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ</item>
+    </plurals>
+    <plurals name="time_plural">
+        <item quantity="one">ಬಾರಿ</item>
+        <item quantity="other">ಬಾರಿ</item>
+    </plurals>
+    <string formatted="false" name="brick_loop_end">ಪುನರಾವರ್ತನೆಯ ಅಂತ್ಯ</string>
+    <string formatted="false" name="brick_if_begin">ಒಂದು ವೇಳೆ</string>
+    <string formatted="false" name="brick_if_begin_second_part">ಸತ್ಯವಾದರೆ, ಆಗ</string>
+    <string formatted="false" name="brick_if_else">ಇಲ್ಲದಿದ್ದರೆ</string>
+    <string formatted="false" name="brick_if_end">ಷರತ್ತಿನ ಅಂತ್ಯ</string>
+    <string formatted="false" name="brick_set_variable">ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="brick_change_variable">ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="brick_write_variable_on_device">ವೇರಿಯೇಬಲ್ ಅನ್ನು ಸಾಧನದಲ್ಲಿ ಬರೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_read_variable_from_device">ವೇರಿಯೇಬಲ್ ಅನ್ನು ಸಾಧನದಿಂದ ಓದಿರಿ:</string>
+    <string formatted="false" name="brick_write_variable_to_file_top">ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="brick_write_variable_to_file_bottom">ಅನ್ನು ಈ ಫೈಲ್‌ಗೆ ಬರೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_write_variable_to_file_default_value">variable.txt</string>
+    <string formatted="false" name="brick_write_variable_to_file_success">"ಡೇಟಾವನ್ನು %1$s ಗೆ ಯಶಸ್ವಿಯಾಗಿ ಬರೆಯಲಾಗಿದೆ"</string>
+    <string formatted="false" name="brick_read_variable_from_file_top">ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="brick_read_variable_from_file_center">ಅನ್ನು ಈ ಫೈಲ್‌ನಿಂದ ಓದಿರಿ:</string>
+    <string formatted="false" name="brick_read_variable_from_file_bottom">ಮತ್ತು</string>
+    <string formatted="false" name="brick_read_variable_from_file_keep">ಫೈಲ್ ಅನ್ನು ಇರಿಸಿಕೊಳ್ಳಿ</string>
+    <string formatted="false" name="brick_read_variable_from_file_delete">ಫೈಲ್ ಅನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="brick_write_list_on_device">ಪಟ್ಟಿಯನ್ನು ಸಾಧನದಲ್ಲಿ ಬರೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_read_list_from_device">ಪಟ್ಟಿಯನ್ನು ಸಾಧನದಿಂದ ಓದಿರಿ:</string>
+    <string formatted="false" name="brick_note_default_value">ಇಲ್ಲಿ ಟಿಪ್ಪಣಿ ಸೇರಿಸಿ…</string>
+    <string formatted="false" name="brick_think_bubble_default_value">ಹ್ಮ್ಮ್ಮ್!</string>
+    <string formatted="false" name="brick_say_bubble_default_value">ನಮಸ್ಕಾರ!</string>
+    <string formatted="false" name="brick_broadcast_default_value">"ಹೊಸ ಸಂದೇಶ"</string>
+    <string formatted="false" name="brick_add_item_to_userlist_add">ಸೇರಿಸಿ:</string>
+    <string formatted="false" name="brick_add_item_to_userlist">ಈ ಪಟ್ಟಿಗೆ:</string>
+    <string formatted="false" name="brick_clear_userlist">ಪಟ್ಟಿಯಿಂದ ಎಲ್ಲಾ ಐಟಂಗಳನ್ನು ಅಳಿಸಿ:</string>
+    <string formatted="false" name="brick_delete_item_from_userlist_delete">ಪಟ್ಟಿಯಿಂದ ಐಟಂ ಅಳಿಸಿ:</string>
+    <string formatted="false" name="brick_delete_item_from_userlist">ಈ ಸ್ಥಾನದಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_insert_into">ಸೇರಿಸಿ:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_into_list">ಈ ಪಟ್ಟಿಯಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_at_position">ಈ ಸ್ಥಾನದಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_replace_in_list">ಪಟ್ಟಿಯಲ್ಲಿ ಐಟಂ ಬದಲಿಸಿ:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_item_at_index">ಈ ಸ್ಥಾನದಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_with_value">ಇದರೊಂದಿಗೆ:</string>
+    <string formatted="false" name="brick_web_request">ಈ ವಿಳಾಸಕ್ಕೆ ವೆಬ್ ವಿನಂತಿ ಕಳುಹಿಸಿ:</string>
+    <string formatted="false" name="brick_web_request_default_value">https://share.catrobat.org/brick-defaults/joke.txt</string>
+    <string formatted="false" name="brick_web_request_result">ಮತ್ತು ಉತ್ತರವನ್ನು ಇದರಲ್ಲಿ ಉಳಿಸಿ:</string>
+    <string formatted="false" name="web_request_warning_title">ವೆಬ್ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="web_request_warning_message">ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸುವ ಮೊದಲು ತುಂಬಾ ಜಾಗರೂಕರಾಗಿರಿ, ಏಕೆಂದರೆ ಈ ಲಿಂಕ್ ನಿಮ್ಮ ನಿಖರವಾದ ಭೌಗೋಳಿಕ ಸ್ಥಳ ಅಥವಾ ನೀವು ನಮೂದಿಸಿದ ಯಾವುದೇ ಪಠ್ಯದಂತಹ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ದುರುದ್ದೇಶಪೂರಿತ ಇತರರಿಗೆ ಅಥವಾ ಸಾರ್ವಜನಿಕರಿಗೆ ಬಹಿರಂಗಪಡಿಸಬಹುದು. ಇದು ಏಕೆ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿಯಾಗಬಹುದು ಎಂಬುದರ ಕುರಿತು ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ನಮ್ಮ &lt;a href=%1s&gt;ವಿಕಿ&lt;/a&gt; ನೋಡಿ.</string>
+    <string formatted="false" name="web_request_trust_domain_warning_title">ವೆಬ್ ಪ್ರವೇಶವನ್ನು ಯಾವಾಗಲೂ ಅನುಮತಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="web_request_trust_domain_warning_message">ಯಾವಾಗಲೂ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿದರೆ, ಈ ಡೊಮೇನ್‌ನ ವೆಬ್ ವಿಳಾಸಗಳನ್ನು ದೃಢೀಕರಿಸಲು ನಿಮ್ಮನ್ನು ಮತ್ತೆ ಕೇಳಲಾಗುವುದಿಲ್ಲ.</string>
+    <string formatted="false" name="trusted_domains_edit_hint">ನಂತರ ಈ ಅನುಮತಿಯನ್ನು ಹಿಂಪಡೆಯಲು ಬಯಸಿದರೆ, ಈ ಆ್ಯಪ್‌ನ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿರುವ ವಿಶ್ವಾಸಾರ್ಹ ಡೊಮೇನ್‌ಗಳ ಪಟ್ಟಿಯಿಂದ ಈ ನಮೂದನ್ನು ತೆಗೆದುಹಾಕಬಹುದು.</string>
+    <string formatted="false" name="brick_look_request">ಈ ವಿಳಾಸದಿಂದ ಚಿತ್ರವನ್ನು ಪಡೆಯಿರಿ:</string>
+    <string formatted="false" name="brick_look_request_result">ಮತ್ತು ಪ್ರಸ್ತುತ ರೂಪವಾಗಿ ಬಳಸಿ</string>
+    <string formatted="false" name="brick_background_request_result">ಮತ್ತು ಪ್ರಸ್ತುತ ಹಿನ್ನೆಲೆಯಾಗಿ ಬಳಸಿ</string>
+    <string formatted="false" name="look_request_http_error_message">"%1$s ನಿಂದ ಚಿತ್ರ ಪಡೆಯುವಾಗ HTTP ದೋಷ %2$s ಬಂದಿದೆ"</string>
+    <string formatted="false" name="look_request_type_error_message">"%1$s ನಿಂದ ಗುರುತಿಸಬಹುದಾದ ಚಿತ್ರ ಫಾರ್ಮ್ಯಾಟ್ ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_store">ಈ ಕಾಲಮ್ ಅನ್ನು ಉಳಿಸಿ:</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_of">ಇದರಿಂದ:</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_csv">ಅಲ್ಪವಿರಾಮದಿಂದ ಬೇರ್ಪಡಿಸಿದ ಮೌಲ್ಯಗಳು</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_into">ಈ ಪಟ್ಟಿಗೆ:</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_data">ಬೆಕ್ಕು,ಮುದ್ದು\nನಾಯಿಮರಿ,ತುಂಟ\nಆಕ್ಟೋಪಸ್,ಬುದ್ಧಿವಂತ</string>
+    <!--  -->
+    <!--Instruments-->
+    <string formatted="false" name="piano">ಪಿಯಾನೋ</string>
+    <string formatted="false" name="electric_piano">ಎಲೆಕ್ಟ್ರಿಕ್ ಪಿಯಾನೋ</string>
+    <string formatted="false" name="cello">ಚೆಲ್ಲೋ</string>
+    <string formatted="false" name="flute">ಕೊಳಲು</string>
+    <string formatted="false" name="vibraphone">ವೈಬ್ರಾಫೋನ್</string>
+    <string formatted="false" name="organ">ಆರ್ಗನ್</string>
+    <string formatted="false" name="guitar">ಗಿಟಾರ್</string>
+    <string formatted="false" name="electric_guitar">ಎಲೆಕ್ಟ್ರಿಕ್ ಗಿಟಾರ್</string>
+    <string formatted="false" name="bass">ಬಾಸ್</string>
+    <string formatted="false" name="pizzicato">ಪಿಜಿಕಾಟೊ</string>
+    <string formatted="false" name="synth_pad">ಸಿಂಥ್ ಪ್ಯಾಡ್</string>
+    <string formatted="false" name="choir">ಗಾಯಕವೃಂದ</string>
+    <string formatted="false" name="synth_lead">ಸಿಂಥ್ ಲೀಡ್</string>
+    <string formatted="false" name="wooden_flute">ಮರದ ಕೊಳಲು</string>
+    <string formatted="false" name="trombone">ಟ್ರಾಂಬೋನ್</string>
+    <string formatted="false" name="saxophone">ಸ್ಯಾಕ್ಸೋಫೋನ್</string>
+    <string formatted="false" name="bassoon">ಬಸೂನ್</string>
+    <string formatted="false" name="clarinet">ಕ್ಲಾರಿನೆಟ್</string>
+    <string formatted="false" name="music_box">ಸಂಗೀತ ಪೆಟ್ಟಿಗೆ</string>
+    <string formatted="false" name="steel_drum">ಸ್ಟೀಲ್ ಡ್ರಮ್</string>
+    <string formatted="false" name="marimba">ಮರಿಂಬಾ</string>
+    <!--  -->
+    <!--Drums-->
+    <string formatted="false" name="snare_drum">ಸ್ನೇರ್ ಡ್ರಮ್</string>
+    <string formatted="false" name="bass_drum">ಬಾಸ್ ಡ್ರಮ್</string>
+    <string formatted="false" name="side_stick">ಸೈಡ್ ಸ್ಟಿಕ್</string>
+    <string formatted="false" name="crash_cymbal">ಕ್ರ್ಯಾಶ್ ತಾಳ</string>
+    <string formatted="false" name="open_hi_hat">ತೆರೆದ ಹೈ-ಹ್ಯಾಟ್</string>
+    <string formatted="false" name="closed_hi_hat">ಮುಚ್ಚಿದ ಹೈ-ಹ್ಯಾಟ್</string>
+    <string formatted="false" name="tambourine">ಖಂಜರಿ</string>
+    <string formatted="false" name="hand_clap">ಚಪ್ಪಾಳೆ</string>
+    <string formatted="false" name="claves">ಕ್ಲೇವ್ಸ್</string>
+    <string formatted="false" name="wood_block">ಮರದ ಬ್ಲಾಕ್</string>
+    <string formatted="false" name="cowbell">ಹಸುವಿನ ಗಂಟೆ</string>
+    <string formatted="false" name="triangle">ಟ್ರಯಾಂಗಲ್</string>
+    <string formatted="false" name="bongo">ಬಾಂಗೋ</string>
+    <string formatted="false" name="conga">ಕಾಂಗಾ</string>
+    <string formatted="false" name="cabasa">ಕಬಾಸಾ</string>
+    <string formatted="false" name="guiro">ಗ್ವಿರೊ</string>
+    <string formatted="false" name="vibraslap">ವೈಬ್ರಾಸ್ಲ್ಯಾಪ್</string>
+    <string formatted="false" name="open_cuica">ತೆರೆದ ಕುಯಿಕಾ</string>
+    <!--  -->
+    <!-- Default Values -->
+    <string formatted="false" name="default_project_name">ನನ್ನ ಪ್ರಾಜೆಕ್ಟ್</string>
+    <string formatted="false" name="default_variable_name">ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="default_scene_name">ದೃಶ್ಯ</string>
+    <string formatted="false" name="default_script_group_name">ಸ್ಕ್ರಿಪ್ಟ್ ಗುಂಪು</string>
+    <string formatted="false" name="default_broadcast_message_name">ಸಂದೇಶ</string>
+    <string formatted="false" name="default_list_name">ಪಟ್ಟಿ</string>
+    <string formatted="false" name="default_project_background_name">ಹಿನ್ನೆಲೆ</string>
+    <string formatted="false" name="default_project_cloud_name">ಮೋಡಗಳು</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_1">ಮೋಡಗಳು1</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_2">ಮೋಡಗಳು2</string>
+    <string formatted="false" name="default_project_sprites_animal_name">ಪ್ರಾಣಿ</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_up">ರೆಕ್ಕೆಗಳು ಮೇಲೆ</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_down">ರೆಕ್ಕೆಗಳು ಕೆಳಗೆ</string>
+    <string formatted="false" name="default_project_sprites_tweet_1">ಚಿಲಿಪಿಲಿ1</string>
+    <string formatted="false" name="default_project_sprites_tweet_2">ಚಿಲಿಪಿಲಿ2</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_needle_name">ಸೂಜಿ</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_outer_loop">ಹೊರಗಿನ ಪುನರಾವರ್ತನೆ</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_inner_loop">ಒಳಗಿನ ಪುನರಾವರ್ತನೆ</string>
+    <!-- Default ChromeCast Values -->
+    <string formatted="false" name="default_cast_project_background_name">ಹಿನ್ನೆಲೆ</string>
+    <string formatted="false" name="default_cast_project_cloud_name">ಮೋಡಗಳು</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name1">ಮೋಡಗಳು1</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name2">ಮೋಡಗಳು2</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name">ಹಕ್ಕಿ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up">ಹಕ್ಕಿ ರೆಕ್ಕೆಗಳು ಮೇಲೆ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down">ಹಕ್ಕಿ ರೆಕ್ಕೆಗಳು ಕೆಳಗೆ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up_left">ಹಕ್ಕಿ ರೆಕ್ಕೆಗಳು ಮೇಲೆ ಎಡ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down_left">ಹಕ್ಕಿ ರೆಕ್ಕೆಗಳು ಕೆಳಗೆ ಎಡ</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_1">ಚಿಲಿಪಿಲಿ1</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_2">ಚಿಲಿಪಿಲಿ2</string>
+    <string formatted="false" name="default_cast_project_var_direction">ದಿಕ್ಕು</string>
+    <string formatted="false" name="default_cast_project_name">ನನ್ನ ಮೊದಲ Chromecast ಪ್ರಾಜೆಕ್ಟ್</string>
+    <!-- Default Drone Values -->
+    <string formatted="false" name="drone_brick_set_text">ಪಠ್ಯ</string>
+    <string formatted="false" name="drone_brick_set_x">X:</string>
+    <!--  -->
+    <!-- Drone config spinner values  -->
+    <string formatted="false" name="drone_config_indoor_with_hull">ಒಳಾಂಗಣ, ಹಲ್ ಸಹಿತ</string>
+    <string formatted="false" name="drone_config_indoor_without_hull">ಒಳಾಂಗಣ, ಹಲ್ ಇಲ್ಲದೆ</string>
+    <string formatted="false" name="drone_config_outdoor_with_hull">ಹೊರಾಂಗಣ, ಹಲ್ ಸಹಿತ</string>
+    <string formatted="false" name="drone_config_outdoor_without_hull">ಹೊರಾಂಗಣ, ಹಲ್ ಇಲ್ಲದೆ</string>
+    <!-- Drone altitude limit values  -->
+    <string formatted="false" name="drone_set_altitude_max_3m">3 ಮೀಟರ್</string>
+    <string formatted="false" name="drone_set_altitude_max_5m">5 ಮೀಟರ್</string>
+    <string formatted="false" name="drone_set_altitude_max_10m">10 ಮೀಟರ್</string>
+    <string formatted="false" name="drone_set_altitude_max_100m">100 ಮೀಟರ್</string>
+    <!-- Drone max vertical speed limit values  -->
+    <string formatted="false" name="drone_set_vertical_min">200 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_indoor">700 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_outdoor">1000 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_max">2000 mm/s</string>
+    <!-- Drone max rotation speed limit values  -->
+    <string formatted="false" name="drone_set_rotation_min">40 ಡಿಗ್ರಿ/ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="drone_set_rotation_indoor">100 ಡಿಗ್ರಿ/ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="drone_set_rotation_outdoor">200 ಡಿಗ್ರಿ/ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="drone_set_rotation_max">350 ಡಿಗ್ರಿ/ಸೆಕೆಂಡ್</string>
+    <!-- Drone max tilt limit values  -->
+    <string formatted="false" name="drone_set_tilt_min">5 ಡಿಗ್ರಿ</string>
+    <string formatted="false" name="drone_set_tilt_indoor">12 ಡಿಗ್ರಿ</string>
+    <string formatted="false" name="drone_set_tilt_outdoor">20 ಡಿಗ್ರಿ</string>
+    <string formatted="false" name="drone_set_tilt_max">30 ಡಿಗ್ರಿ</string>
+    <!-- Notification Channel -->
+    <string formatted="false" name="channel_description">%1$s ಅಧಿಸೂಚನೆ ಚಾನೆಲ್</string>
+    <!--  -->
+    <!-- Notifications -->
+    <string formatted="false" name="notification_screenshot_ok">ಪೂರ್ವವೀಕ್ಷಣೆ ಚಿತ್ರವನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="notification_download_project_cancel">ಪ್ರಾಜೆಕ್ಟ್ ಡೌನ್‌ಲೋಡ್ ರದ್ದುಮಾಡಿ</string>
+    <string formatted="false" name="notification_reconvert_download_program_cancel">ಪ್ರಾಜೆಕ್ಟ್ ಡೌನ್‌ಲೋಡ್/ಮರುಪರಿವರ್ತನೆಯನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ</string>
+    <string formatted="false" name="notification_upload_title_pending">"ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ"</string>
+    <string formatted="false" name="notification_upload_title_finished">"ನೋಡಿ:"</string>
+    <string formatted="false" name="notification_upload_pending">ಅಪ್‌ಲೋಡ್ ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
+    <string formatted="false" name="notification_upload_finished">ಅಪ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="notification_upload_rejected">ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ತಿರಸ್ಕೃತವಾಗಿದೆ</string>
+    <string formatted="false" name="notification_upload_retry">ಮರುಯತ್ನಿಸಿ</string>
+    <string formatted="false" name="notification_open_play_store">ಆ್ಯಪ್ ಸ್ಟೋರ್ ತೆರೆಯಿರಿ</string>
+    <string formatted="false" name="notification_download_title_pending">"ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ"</string>
+    <string formatted="false" name="notification_download_pending">ಡೌನ್‌ಲೋಡ್ ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
+    <string formatted="false" name="notification_download_finished">ಡೌನ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="notification_title_open">"ತೆರೆಯಿರಿ"</string>
+    <string formatted="false" name="size_of_project">ಗಾತ್ರ:</string>
+    <!--  -->
+    <!-- Runtime permission messages -->
+    <string formatted="false" name="runtime_permission_general">ಈ ಆ್ಯಪ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ಕೇಳಲಾದ ಅನುಮತಿಗಳು ಅಗತ್ಯವಿವೆ. ಉದಾಹರಣೆಗೆ, ಕ್ಯಾಮರಾ ಬ್ಲಾಕ್‌ಗೆ ಸಾಧನದ ಕ್ಯಾಮರಾದ ಪ್ರವೇಶ ಬೇಕು, \"ಸ್ಥಳ\" ಸೂತ್ರ ಅಂಶಕ್ಕೆ ಸಾಧನದ ಭೌಗೋಳಿಕ ಸ್ಥಳ ಸೆನ್ಸರ್‌ನ ಪ್ರವೇಶ ಬೇಕು, ಮತ್ತು ಸ್ಥಳೀಯ ಮೆಮೊರಿಗೆ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಮದು ಮತ್ತು ರಫ್ತು ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅದನ್ನು ಓದುವ ಮತ್ತು ಬರೆಯುವ ಪ್ರವೇಶ ಬೇಕು. ನಿಮ್ಮ ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಅನುಮತಿಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
+    <!-- Error messages -->
+    <string formatted="false" name="error_project_upload">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_project_download">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_project_already_in_queue">"ಪ್ರಾಜೆಕ್ಟ್ %s ಈಗಾಗಲೇ ಸರತಿಯಲ್ಲಿದೆ."</string>
+    <string formatted="false" name="error_could_not_decode_project_name_from_url">"ನಿಮ್ಮ ಡೌನ್‌ಲೋಡ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ, ನಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿ ಸಮಸ್ಯೆ ಇರುವಂತೆ ತೋರುತ್ತದೆ."</string>
+    <string formatted="false" name="error_new_project">ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ರಚಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_rename_scene">ದೃಶ್ಯವನ್ನು ಮರುಹೆಸರಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_load_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_screenshot_failed">ಪೂರ್ವವೀಕ್ಷಣೆ ಚಿತ್ರವನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_internet_connection">ಅಜ್ಞಾತ ದೋಷ ಸಂಭವಿಸಿದೆ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
+    <string formatted="false" name="error_project_compatibility">ಈ ಪ್ರಾಜೆಕ್ಟ್ ಆ್ಯಪ್‌ನ ಈ ಆವೃತ್ತಿಗೆ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ.</string>
+    <string formatted="false" name="error_outdated_version">ಈ ಆ್ಯಪ್ ಆವೃತ್ತಿ ಹಳೆಯದಾಗಿದೆ. ಈಗ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕೇ?</string>
+    <string formatted="false" name="error_upload_project_with_default_name">\"%s\" ಹೆಸರಿನ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿ.</string>
+    <string formatted="false" name="error_upload_default_project">ಬದಲಾಯಿಸದ ಮಾದರಿ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="error_adding_brick">ಈ ಬ್ಲಾಕ್ ಅನ್ನು ಸೇರಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_copying_brick">ಈ ಬ್ಲಾಕ್ ಅನ್ನು ನಕಲಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_embroidery_file_export">ಕಸೂತಿ ಫೈಲ್ ಅನ್ನು ಹಂಚಿಕೊಳ್ಳುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_embroidery_file_write">ಕಸೂತಿ ಫೈಲ್ ಅನ್ನು ಬರೆಯುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_embroidery_data_not_found">ಕಸೂತಿ ಕಾಣೆಯಾಗಿದೆ.</string>
+    <string formatted="false" name="error_plot_file_write">SVG ಪ್ಲಾಟ್ ಫೈಲ್ ಅನ್ನು ಬರೆಯುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_plot_data_not_found">ಪ್ಲಾಟ್ ಕಾಣೆಯಾಗಿದೆ.</string>
+    <string formatted="false" name="error_unknown_error">ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_gps_not_available">ಭೌಗೋಳಿಕ ಸ್ಥಳದ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string formatted="false" name="error_set_description">ಹೊಸ ವಿವರಣೆಯನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_set_notes_and_credits">ಹೊಸ ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="error_no_whatsapp">WhatsApp ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿಲ್ಲ</string>
+    <string formatted="false" name="error_unsupported_bricks_chromecast">ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು Chromecast ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
+    <!--  -->
+    <!-- Bluetooth Connection Strings -->
+    <string formatted="false" name="notification_blueth_err">Bluetooth ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ದಯವಿಟ್ಟು ಅದನ್ನು ಆಫ್ ಮಾಡಿ ಮತ್ತೆ ಆನ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="title_paired_devices">ಜೋಡಿಸಲಾದ ಸಾಧನಗಳು</string>
+    <string formatted="false" name="title_other_devices">ಲಭ್ಯವಿರುವ ಸಾಧನಗಳು</string>
+    <string formatted="false" name="bluetooth_connection_title">Bluetooth ಸಂಪರ್ಕ</string>
+    <string formatted="false" name="skip_bluetooth_connection">ಸ್ಕಿಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="connecting_please_wait">ನಿಮ್ಮ ಸಾಧನಕ್ಕೆ ಸಂಪರ್ಕಿಸಲಾಗುತ್ತಿದೆ.\nದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ…</string>
+    <string formatted="false" name="bt_connection_failed">ಸಾಧನಕ್ಕೆ ಸಂಪರ್ಕ ವಿಫಲವಾಗಿದೆ!</string>
+    <string formatted="false" name="none_found">ಜೋಡಿಸದ ಯಾವುದೇ ಸಾಧನಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information_title">Bluetooth ಸಂಪರ್ಕ ಅಗತ್ಯವಿದೆ!</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information">ಈ ಆಟವನ್ನು ಮಲ್ಟಿಪ್ಲೇಯರ್‌ನಲ್ಲಿ ಆಡಲು Bluetooth ಸಂಪರ್ಕ ಅಗತ್ಯವಿದೆ. ಸಂಪರ್ಕ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ಇಬ್ಬರೂ ಆಟಗಾರರು ಆಟವನ್ನು ಪ್ರಾರಂಭಿಸಿ ಈ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿರಬೇಕು!</string>
+    <!--  -->
+    <!-- Arduino Bricks -->
+    <string formatted="false" name="brick_arduino_select_digital_value">Arduino ಡಿಜಿಟಲ್ ಪಿನ್</string>
+    <string formatted="false" name="brick_arduino_select_analog_value">Arduino PWM~ ಪಿನ್</string>
+    <string formatted="false" name="brick_arduino_set_pin_value_to">ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <!--  -->
+    <!-- Raspi Bricks -->
+    <string formatted="false" name="brick_raspi_select_digital_value">Raspberry Pi ಪಿನ್</string>
+    <string formatted="false" name="brick_raspi_set_pin_value_to">ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_raspi_if_begin">ಒಂದು ವೇಳೆ Raspberry Pi ಪಿನ್</string>
+    <string formatted="false" name="brick_raspi_if_begin_second_part">ಸತ್ಯವಾದರೆ, ಆಗ</string>
+    <string formatted="false" name="brick_raspi_when_begin">Raspberry Pi ಪಿನ್</string>
+    <string formatted="false" name="brick_raspi_when_equals">ಇದಕ್ಕೆ ಬದಲಾದಾಗ:</string>
+    <string formatted="false" name="brick_raspi_pressed_text">ಹೈ</string>
+    <string formatted="false" name="brick_raspi_released_text">ಲೋ</string>
+    <string formatted="false" name="brick_raspi_set_pwm">Raspberry Pi PWM ಪಿನ್</string>
+    <!--  -->
+    <!-- Raspi Settings -->
+    <string formatted="false" name="raspi_settings_title_name">Raspberry Pi ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="raspi_settings_gpio_version">GPIO ಆವೃತ್ತಿ</string>
+    <string formatted="false" name="error_connecting_to">ದೋಷ: %s : %d ಗೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <!--  -->
+    <!-- MQTT Settings -->
+    <string formatted="false" name="preference_title_enable_mqtt_bricks">MQTT ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_mqtt_bricks">MQTT ಬ್ರೋಕರ್‌ಗಳಿಗೆ ಸಂಪರ್ಕಿಸಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_title_mqtt_enabled">MQTT ಬ್ಲಾಕ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_description_mqtt_enabled">MQTT ಗಾಗಿ ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_mqtt_category">MQTT ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string formatted="false" name="preference_title_mqtt_broker_host">ಬ್ರೋಕರ್ ಹೋಸ್ಟ್</string>
+    <string formatted="false" name="preference_description_mqtt_broker_host">MQTT ಬ್ರೋಕರ್‌ನ IP ವಿಳಾಸ ಅಥವಾ ಹೋಸ್ಟ್ ಹೆಸರು</string>
+    <string formatted="false" name="preference_title_mqtt_broker_port">ಬ್ರೋಕರ್ ಪೋರ್ಟ್</string>
+    <string formatted="false" name="preference_description_mqtt_broker_port">MQTT ಬ್ರೋಕರ್‌ನ ಪೋರ್ಟ್ ಸಂಖ್ಯೆ (1–65535)</string>
+    <string formatted="false" name="preference_title_mqtt_use_tls">TLS ಬಳಸಿ</string>
+    <string formatted="false" name="preference_title_mqtt_username">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string formatted="false" name="preference_title_mqtt_password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string formatted="false" name="preference_title_mqtt_client_id">ಕ್ಲೈಂಟ್ ID</string>
+    <string formatted="false" name="preference_mqtt_port_invalid">ಪೋರ್ಟ್ 1 ರಿಂದ 65535 ರ ನಡುವಿನ ಸಂಖ್ಯೆಯಾಗಿರಬೇಕು</string>
+    <!--  -->
+    <!-- Lego Mindstorms Strings -->
+    <string formatted="false" name="nxt_brick_motor_move">NXT ಮೋಟಾರ್</string>
+    <string formatted="false" name="nxt_motor_speed_to">ಅನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="nxt_motor_speed">ವೇಗ</string>
+    <string formatted="false" name="nxt_brick_motor_turn_angle">NXT ಮೋಟಾರ್ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="nxt_motor_move_by">ಇಷ್ಟು:</string>
+    <string formatted="false" name="nxt_motor_stop">NXT ಮೋಟಾರ್ ನಿಲ್ಲಿಸಿ:</string>
+    <string formatted="false" name="nxt_play_tone">NXT ಸ್ವರ ನುಡಿಸಿ</string>
+    <string formatted="false" name="nxt_tone_duration">ಅವಧಿ</string>
+    <string formatted="false" name="nxt_tone_frequency">ಆವರ್ತನ</string>
+    <string formatted="false" name="nxt_tone_hundred_hz">×100Hz</string>
+    <string formatted="false" name="nxt_motor_a">A</string>
+    <string formatted="false" name="nxt_motor_b">B</string>
+    <string formatted="false" name="nxt_motor_c">C</string>
+    <string formatted="false" name="nxt_motor_b_and_c">B+C</string>
+    <string formatted="false" name="nxt_motor_all">ಎಲ್ಲಾ</string>
+    <string formatted="false" name="nxt_choose_sensor_1">ಪೋರ್ಟ್ 1 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_choose_sensor_2">ಪೋರ್ಟ್ 2 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_choose_sensor_3">ಪೋರ್ಟ್ 3 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_choose_sensor_4">ಪೋರ್ಟ್ 4 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_no_sensor">ಯಾವುದೂ ಇಲ್ಲ</string>
+    <string formatted="false" name="nxt_sensor_touch">NXT ಸ್ಪರ್ಶ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_sensor_sound">NXT ಧ್ವನಿ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_sensor_light">NXT ಬೆಳಕಿನ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_sensor_light_active">NXT ಬೆಳಕಿನ ಸೆನ್ಸರ್ (ಸಕ್ರಿಯ)</string>
+    <string formatted="false" name="nxt_sensor_ultrasonic">NXT ಅಲ್ಟ್ರಾಸಾನಿಕ್ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="nxt_sensor_not_found">ಸೆನ್ಸರ್ ಕಂಡುಬಂದಿಲ್ಲ!</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_title">NXT ಸೆನ್ಸರ್ ಕಾನ್ಫಿಗರೇಶನ್</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog">ಮಾಹಿತಿ ಸಂವಾದವನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog_description">ಪ್ರಾಜೆಕ್ಟ್ ತೆರೆಯುವಾಗ ಪ್ರಾಜೆಕ್ಟ್-ನಿರ್ದಿಷ್ಟ NXT ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors_description">NXT ಸೆನ್ಸರ್‌ಗಳನ್ನು ಪೋರ್ಟ್‌ಗಳಿಗೆ ಹೊಂದಿಸುವುದು ಪ್ರಾಜೆಕ್ಟ್-ನಿರ್ದಿಷ್ಟವಾಗಿದೆ ಮತ್ತು ತೆರೆದಿರುವ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳಿಗೆ ಮಾತ್ರ ಕಾನ್ಫಿಗರ್ ಮಾಡಬಹುದು.</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_text">ಪ್ರಸ್ತುತ ಪ್ರಾಜೆಕ್ಟ್ Lego Mindstorms NXT ಬ್ಲಾಕ್‌ಗಳು ಅಥವಾ ಸೆನ್ಸರ್‌ಗಳನ್ನು ಬಳಸುತ್ತದೆ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ದಯವಿಟ್ಟು ಸೆನ್ಸರ್‌ಗಳನ್ನು ರೋಬೋಟ್‌ಗೆ ಈ ಕೆಳಗಿನಂತೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string formatted="false" name="lego_port_1">ಪೋರ್ಟ್ 1</string>
+    <string formatted="false" name="lego_port_2">ಪೋರ್ಟ್ 2</string>
+    <string formatted="false" name="lego_port_3">ಪೋರ್ಟ್ 3</string>
+    <string formatted="false" name="lego_port_4">ಪೋರ್ಟ್ 4</string>
+    <string formatted="false" name="lego_sensor_config_dont_show_again">ಈ ಸಂದೇಶವನ್ನು ಮತ್ತೆ ತೋರಿಸಬೇಡಿ.</string>
+    <string formatted="false" name="lego_sensor_port_config_dialog_title">%1$s ಗೆ ಸಂಪರ್ಕಿಸಲು ಪೋರ್ಟ್ ಅನ್ನು ಆರಿಸಿ.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_title">EV3 ಸೆನ್ಸರ್ ಕಾನ್ಫಿಗರೇಶನ್</string>
+    <string formatted="false" name="preference_disable_ev3_info_dialog_description">ಪ್ರಾಜೆಕ್ಟ್ ತೆರೆಯುವಾಗ ಪ್ರಾಜೆಕ್ಟ್-ನಿರ್ದಿಷ್ಟ EV3 ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೋರಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors_description">EV3 ಸೆನ್ಸರ್‌ಗಳನ್ನು ಪೋರ್ಟ್‌ಗಳಿಗೆ ಹೊಂದಿಸುವುದು ಪ್ರಾಜೆಕ್ಟ್-ನಿರ್ದಿಷ್ಟವಾಗಿದೆ ಮತ್ತು ತೆರೆದಿರುವ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳಿಗೆ ಮಾತ್ರ ಕಾನ್ಫಿಗರ್ ಮಾಡಬಹುದು.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_text">ಪ್ರಸ್ತುತ ಪ್ರಾಜೆಕ್ಟ್ Lego Mindstorms EV3 ಬ್ಲಾಕ್‌ಗಳು ಅಥವಾ ಸೆನ್ಸರ್‌ಗಳನ್ನು ಬಳಸುತ್ತದೆ. ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ದಯವಿಟ್ಟು ಸೆನ್ಸರ್‌ಗಳನ್ನು ರೋಬೋಟ್‌ಗೆ ಈ ಕೆಳಗಿನಂತೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string formatted="false" name="ev3_choose_sensor_1">ಪೋರ್ಟ್ 1 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_choose_sensor_2">ಪೋರ್ಟ್ 2 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_choose_sensor_3">ಪೋರ್ಟ್ 3 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_choose_sensor_4">ಪೋರ್ಟ್ 4 ರಲ್ಲಿ ಸಂಪರ್ಕಿಸಿದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_no_sensor">ಯಾವುದೂ ಇಲ್ಲ</string>
+    <string formatted="false" name="ev3_sensor_touch">EV3 ಸ್ಪರ್ಶ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_infrared">EV3 ಇನ್‌ಫ್ರಾರೆಡ್ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_color">EV3 ಬಣ್ಣದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_color_ambient">EV3 ಬಣ್ಣದ ಸೆನ್ಸರ್ (ಸುತ್ತಲಿನ ಬೆಳಕು)</string>
+    <string formatted="false" name="ev3_sensor_color_reflected">EV3 ಬಣ್ಣದ ಸೆನ್ಸರ್ (ಪ್ರತಿಫಲಿತ ಬೆಳಕು)</string>
+    <string formatted="false" name="ev3_sensor_hitechnic_color">HiTechnic ಬಣ್ಣದ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_c">NXT ತಾಪಮಾನ ಸೆನ್ಸರ್ (°C)</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_f">NXT ತಾಪಮಾನ ಸೆನ್ಸರ್ (°F)</string>
+    <string formatted="false" name="ev3_sensor_nxt_light">NXT ಬೆಳಕಿನ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_nxt_light_active">NXT ಬೆಳಕಿನ ಸೆನ್ಸರ್ (ಸಕ್ರಿಯ)</string>
+    <string formatted="false" name="ev3_sensor_nxt_sound">NXT ಧ್ವನಿ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_sensor_nxt_ultrasonic">NXT ಅಲ್ಟ್ರಾಸಾನಿಕ್ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="ev3_motor_a">A</string>
+    <string formatted="false" name="ev3_motor_b">B</string>
+    <string formatted="false" name="ev3_motor_c">C</string>
+    <string formatted="false" name="ev3_motor_d">D</string>
+    <string formatted="false" name="ev3_motor_b_and_c">B+C</string>
+    <string formatted="false" name="ev3_motor_all">ಎಲ್ಲಾ</string>
+    <string formatted="false" name="ev3_play_tone">EV3 ಸ್ವರ ನುಡಿಸಿ</string>
+    <string formatted="false" name="ev3_tone_duration_for">ಅವಧಿ:</string>
+    <string formatted="false" name="ev3_tone_volume">ವಾಲ್ಯೂಮ್</string>
+    <string formatted="false" name="ev3_tone_percent">%</string>
+    <string formatted="false" name="ev3_motor_stop">EV3 ಮೋಟಾರ್ ನಿಲ್ಲಿಸಿ:</string>
+    <string formatted="false" name="ev3_motor_move">EV3 ಮೋಟಾರ್</string>
+    <string formatted="false" name="ev3_brick_motor_turn_angle">EV3 ಮೋಟಾರ್ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="ev3_motor_move_by">ಇಷ್ಟು:</string>
+    <string formatted="false" name="ev3_set_led_status">EV3 LED ಸ್ಥಿತಿಯನ್ನು ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="ev3_led_status_off">ಆಫ್</string>
+    <string formatted="false" name="ev3_led_status_green">ಹಸಿರು</string>
+    <string formatted="false" name="ev3_led_status_red">ಕೆಂಪು</string>
+    <string formatted="false" name="ev3_led_status_orange">ಕಿತ್ತಳೆ</string>
+    <string formatted="false" name="ev3_led_status_green_flashing">ಹಸಿರು ಮಿನುಗುವಿಕೆ</string>
+    <string formatted="false" name="ev3_led_status_red_flashing">ಕೆಂಪು ಮಿನುಗುವಿಕೆ</string>
+    <string formatted="false" name="ev3_led_status_orange_flashing">ಕಿತ್ತಳೆ ಮಿನುಗುವಿಕೆ</string>
+    <string formatted="false" name="ev3_led_status_green_pulse">ಹಸಿರು ಸ್ಪಂದನ</string>
+    <string formatted="false" name="ev3_led_status_red_pulse">ಕೆಂಪು ಸ್ಪಂದನ</string>
+    <string formatted="false" name="ev3_led_status_orange_pulse">ಕಿತ್ತಳೆ ಸ್ಪಂದನ</string>
+    <!--  -->
+    <!-- Drone Bricks -->
+    <string formatted="false" name="brick_drone_takeoff_land">AR.Drone 2.0 ಅನ್ನು ಹಾರಿಸಿ / ಇಳಿಸಿ</string>
+    <string formatted="false" name="brick_drone_play_led_animation">AR.Drone 2.0 ಫ್ಲ್ಯಾಶ್ ಅನಿಮೇಶನ್ ಪ್ಲೇ ಮಾಡಿ:</string>
+    <string formatted="false" name="brick_drone_flip">AR.Drone 2.0 ಅನ್ನು ಪಲ್ಟಿ ಮಾಡಿಸಿ</string>
+    <string formatted="false" name="brick_drone_move_left">AR.Drone 2.0 ಅನ್ನು ಎಡಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_move_right">AR.Drone 2.0 ಅನ್ನು ಬಲಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_move_forward">AR.Drone 2.0 ಅನ್ನು ಮುಂದಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_move_backward">AR.Drone 2.0 ಅನ್ನು ಹಿಂದಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_move_up">AR.Drone 2.0 ಅನ್ನು ಮೇಲಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_move_down">AR.Drone 2.0 ಅನ್ನು ಕೆಳಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_emergency">AR.Drone 2.0 ತುರ್ತು ನಿಲುಗಡೆ</string>
+    <string formatted="false" name="brick_drone_turn_right">AR.Drone 2.0 ಅನ್ನು ಬಲಕ್ಕೆ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_turn_left">AR.Drone 2.0 ಅನ್ನು ಎಡಕ್ಕೆ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_set_config">AR.Drone 2.0 ಕಾನ್ಫಿಗರೇಶನ್ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="brick_drone_switch_camera">AR.Drone 2.0 ಕ್ಯಾಮರಾ ಬದಲಿಸಿ</string>
+    <string formatted="false" name="brick_drone_set_altitude">ಎತ್ತರದ ಮಿತಿ</string>
+    <string formatted="false" name="brick_drone_set_vertical_speed">ಲಂಬ ವೇಗದ ಮಿತಿ</string>
+    <string formatted="false" name="brick_drone_set_rotation_speed">ತಿರುಗುವಿಕೆಯ ವೇಗದ ಮಿತಿ</string>
+    <string formatted="false" name="brick_drone_set_tilt_limit">ಓರೆಯ ಮಿತಿ</string>
+    <string formatted="false" name="brick_drone_with.">,</string>
+    <string formatted="false" name="brick_drone_power">ಶಕ್ತಿಯೊಂದಿಗೆ</string>
+    <!--  -->
+    <!-- Drone play led animation strings -->
+    <string formatted="false" name="drone_animation_blinkgreenred">ಹಸಿರು-ಕೆಂಪು ಮಿಟುಕು</string>
+    <string formatted="false" name="drone_animation_blinkgreen">ಹಸಿರು ಮಿಟುಕು</string>
+    <string formatted="false" name="drone_animation_blinkred">ಕೆಂಪು ಮಿಟುಕು</string>
+    <string formatted="false" name="drone_animation_blinkorange">ಕಿತ್ತಳೆ ಮಿಟುಕು</string>
+    <string formatted="false" name="drone_animation_snakegreenred">ಹಸಿರು-ಕೆಂಪು ಹಾವು</string>
+    <string formatted="false" name="drone_animation_fire">ಬೆಂಕಿ</string>
+    <string formatted="false" name="drone_animation_standard">ಪ್ರಮಾಣಿತ</string>
+    <string formatted="false" name="drone_animation_red">ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_green">ಹಸಿರು</string>
+    <string formatted="false" name="drone_animation_redsnake">ಕೆಂಪು ಹಾವು</string>
+    <string formatted="false" name="drone_animation_blank">ಖಾಲಿ</string>
+    <string formatted="false" name="drone_animation_rightmissile">ಬಲ ಕ್ಷಿಪಣಿ</string>
+    <string formatted="false" name="drone_animation_leftmissile">ಎಡ ಕ್ಷಿಪಣಿ</string>
+    <string formatted="false" name="drone_animation_doublemissile">ಎರಡು ಕ್ಷಿಪಣಿ</string>
+    <string formatted="false" name="drone_animation_frontleftgreenothersred">ಮುಂದಿನ ಎಡ ಹಸಿರು, ಉಳಿದವು ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_frontrightgreenothersred">ಮುಂದಿನ ಬಲ ಹಸಿರು, ಉಳಿದವು ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_rearrightgreenothersred">ಹಿಂದಿನ ಬಲ ಹಸಿರು, ಉಳಿದವು ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_rearleftgreenothersred">ಹಿಂದಿನ ಎಡ ಹಸಿರು, ಉಳಿದವು ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_leftgreenrightred">ಎಡ ಹಸಿರು, ಬಲ ಕೆಂಪು</string>
+    <string formatted="false" name="drone_animation_leftredrightgreen">ಎಡ ಕೆಂಪು, ಬಲ ಹಸಿರು</string>
+    <string formatted="false" name="drone_animation_blinkstandard">ಪ್ರಮಾಣಿತ ಮಿಟುಕು</string>
+    <!-- Jumping Sumo Bricks -->
+    <string formatted="false" name="brick_jumping_sumo_move_forward">Jumping Sumo ಅನ್ನು ಮುಂದಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_jumping_sumo_move_backward">Jumping Sumo ಅನ್ನು ಹಿಂದಕ್ಕೆ ಸರಿಸಿ:</string>
+    <string formatted="false" name="brick_jumping_sumo_animation">Jumping Sumo ಅನಿಮೇಶನ್:</string>
+    <string formatted="false" name="brick_jumping_sumo_no_sound">Jumping Sumo ಧ್ವನಿ ಆಫ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_long">Jumping Sumo ಅನ್ನು ದೂರಕ್ಕೆ ಜಿಗಿಸಿ</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_high">Jumping Sumo ಅನ್ನು ಎತ್ತರಕ್ಕೆ ಜಿಗಿಸಿ</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_left">Jumping Sumo ಅನ್ನು ಎಡಕ್ಕೆ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_right">Jumping Sumo ಅನ್ನು ಬಲಕ್ಕೆ ತಿರುಗಿಸಿ:</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_text">ಡಿಗ್ರಿ</string>
+    <string formatted="false" name="brick_jumping_sumo_turn">Jumping Sumo ಅನ್ನು ಪಲ್ಟಿ ಮಾಡಿಸಿ</string>
+    <string formatted="false" name="brick_jumping_sumo_taking_picture">Jumping Sumo ನಿಂದ ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <!--  -->
+    <!-- defaultJumpingSumoValues -->
+    <string formatted="false" name="default_jumping_sumo_project_sprites_sound">ಧ್ವನಿ</string>
+    <!--  -->
+    <!-- Jumping Sumo animation strings -->
+    <string formatted="false" name="animation_spin">ಗಿರಕಿ</string>
+    <string formatted="false" name="animation_tab">ಟ್ಯಾಪ್</string>
+    <string formatted="false" name="animation_slowshake">ನಿಧಾನ ಅಲುಗಾಟ</string>
+    <string formatted="false" name="animation_metronome">ಮೆಟ್ರೋನೋಮ್</string>
+    <string formatted="false" name="animation_ondulation">ತರಂಗ</string>
+    <string formatted="false" name="animation_spinjump">ಗಿರಕಿ ಜಿಗಿತ</string>
+    <string formatted="false" name="animation_spiral">ಸುರುಳಿ</string>
+    <string formatted="false" name="animation_slalom">ಸ್ಲಾಲೊಮ್</string>
+    <!-- Jumping Sumo sound strings -->
+    <string formatted="false" name="jumping_sumo_volume">ವಾಲ್ಯೂಮ್</string>
+    <string formatted="false" name="sound_default">ಸಾಮಾನ್ಯ</string>
+    <string formatted="false" name="sound_robot">ರೋಬೋಟ್</string>
+    <string formatted="false" name="sound_insect">ಕೀಟ</string>
+    <string formatted="false" name="sound_monster">ರಾಕ್ಷಸ</string>
+    <!--  -->
+    <!-- Shared arc and go-through strings -->
+    <string formatted="false" name="direction_left">ಎಡಕ್ಕೆ</string>
+    <string formatted="false" name="direction_right">ಬಲಕ್ಕೆ</string>
+    <string formatted="false" name="arc_direction">ಚಾಪದಲ್ಲಿ ಹೋಗಿ:</string>
+    <string formatted="false" name="go_through">ಇದರ ಮೂಲಕ ಹೋಗಿ:</string>
+    <string formatted="false" name="go_through_target">ನಂತರ ಇಲ್ಲಿಗೆ:</string>
+    <string formatted="false" name="arc_with_radius">ತ್ರಿಜ್ಯ:</string>
+    <string formatted="false" name="arc_for_degrees">ಕೋನ:</string>
+    <!--  -->
+    <!-- Phiro bricks -->
+    <!-- motor -->
+    <string formatted="false" name="phiro_motor_stop">Phiro ಮೋಟಾರ್ ನಿಲ್ಲಿಸಿ:</string>
+    <string formatted="false" name="brick_phiro_motor_forward_action">Phiro ಮೋಟಾರ್ ಅನ್ನು ಮುಂದಕ್ಕೆ ಚಲಾಯಿಸಿ:</string>
+    <string formatted="false" name="brick_phiro_motor_backward_action">Phiro ಮೋಟಾರ್ ಅನ್ನು ಹಿಂದಕ್ಕೆ ಚಲಾಯಿಸಿ:</string>
+    <string formatted="false" name="phiro_motor_speed">ವೇಗ</string>
+    <!-- sensor -->
+    <string formatted="false" name="brick_phiro_sensor_begin">ಒಂದು ವೇಳೆ Phiro</string>
+    <string formatted="false" name="brick_phiro_sensor_second_part">ಸಕ್ರಿಯವಾದರೆ</string>
+    <!-- tone -->
+    <string formatted="false" name="phiro_play_tone">Phiro ಸಂಗೀತ ನುಡಿಸಿ\n</string>
+    <string formatted="false" name="phiro_tone_duration">ಅವಧಿ</string>
+    <string formatted="false" name="brick_phiro_select_tone">ಸ್ವರ</string>
+    <string formatted="false" name="phiro_seconds">ಸೆಕೆಂಡುಗಳು</string>
+    <!-- light -->
+    <string formatted="false" name="brick_phiro_rgb_led_action">Phiro ಬೆಳಕನ್ನು ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="phiro_rgb_led_red">ಕೆಂಪು</string>
+    <string formatted="false" name="phiro_rgb_led_green">ಹಸಿರು</string>
+    <string formatted="false" name="phiro_rgb_led_blue">ನೀಲಿ</string>
+    <!--  -->
+    <!-- Phiro tone strings -->
+    <string formatted="false" name="phiro_tone_do">ಸ</string>
+    <string formatted="false" name="phiro_tone_re">ರಿ</string>
+    <string formatted="false" name="phiro_tone_mi">ಗ</string>
+    <string formatted="false" name="phiro_tone_fa">ಮ</string>
+    <string formatted="false" name="phiro_tone_so">ಪ</string>
+    <string formatted="false" name="phiro_tone_la">ಧ</string>
+    <string formatted="false" name="phiro_tone_ti">ನಿ</string>
+    <!--  -->
+    <!-- Phiro motor strings -->
+    <string formatted="false" name="phiro_motor_left">ಎಡ</string>
+    <string formatted="false" name="phiro_motor_right">ಬಲ</string>
+    <string formatted="false" name="phiro_motor_both">ಎರಡೂ</string>
+    <!--  -->
+    <!-- Phiro light strings -->
+    <string formatted="false" name="phiro_light_left">ಎಡ</string>
+    <string formatted="false" name="phiro_light_right">ಬಲ</string>
+    <string formatted="false" name="phiro_light_both">ಎರಡೂ</string>
+    <!--  -->
+    <!-- Phiro sensor strings -->
+    <string formatted="false" name="phiro_sensor_front_left">ಮುಂದಿನ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="phiro_sensor_front_right">ಮುಂದಿನ ಬಲ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="phiro_sensor_side_left">ಪಕ್ಕದ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="phiro_sensor_side_right">ಪಕ್ಕದ ಬಲ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="phiro_sensor_bottom_left">ಕೆಳಗಿನ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="phiro_sensor_bottom_right">ಕೆಳಗಿನ ಬಲ ಸೆನ್ಸರ್</string>
+    <!--  -->
+    <string formatted="false" name="color_red">ಕೆಂಪು</string>
+    <string formatted="false" name="color_green">ಹಸಿರು</string>
+    <string formatted="false" name="color_blue">ನೀಲಿ</string>
+    <!-- -->
+    <!-- Formula editor strings -->
+    <string formatted="false" name="formula_editor_data">ಡೇಟಾ</string>
+    <string formatted="false" name="formula_editor_true">ಸತ್ಯ</string>
+    <string formatted="false" name="formula_editor_false">ಅಸತ್ಯ</string>
+    <string formatted="false" name="formula_editor_decimal_mark">.</string>
+    <string formatted="false" name="formula_editor_title">ಸೂತ್ರ ಸಂಪಾದಕ</string>
+    <string formatted="false" name="formula_editor_changes_discarded">ಬದಲಾವಣೆಗಳನ್ನು ತ್ಯಜಿಸಲಾಗಿದೆ!</string>
+    <string formatted="false" name="formula_editor_parse_fail">ಸೂತ್ರ ಅಮಾನ್ಯವಾಗಿದೆ!</string>
+    <string formatted="false" name="formula_nothing_selected">ಇನ್‌ಪುಟ್ ಮೌಲ್ಯವನ್ನು ನಿರ್ಧರಿಸಿ</string>
+    <string formatted="false" name="formula_editor_parse_fail_formula_too_long">ಸೂತ್ರ ತುಂಬಾ ಉದ್ದವಾಗಿದೆ!</string>
+    <string formatted="false" name="formula_editor_choose_object_variable">ಈ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="formula_editor_bracket_open">(</string>
+    <string formatted="false" name="formula_editor_bracket_close">)</string>
+    <string formatted="false" name="formula_editor_function_sin">ಸೈನ್</string>
+    <string formatted="false" name="formula_editor_function_sin_parameter">(90)</string>
+    <string formatted="false" name="formula_editor_function_cos">ಕೊಸೈನ್</string>
+    <string formatted="false" name="formula_editor_function_cos_parameter">(360)</string>
+    <string formatted="false" name="formula_editor_function_tan">ಟ್ಯಾಂಜೆಂಟ್</string>
+    <string formatted="false" name="formula_editor_function_tan_parameter">(45)</string>
+    <string formatted="false" name="formula_editor_function_ln">ಸ್ವಾಭಾವಿಕ ಲಘುಗಣಕ</string>
+    <string formatted="false" name="formula_editor_function_ln_parameter">(2.718281828459)</string>
+    <string formatted="false" name="formula_editor_function_log">ದಶಮಾಂಶ ಲಘುಗಣಕ</string>
+    <string formatted="false" name="formula_editor_function_log_parameter">(10)</string>
+    <string formatted="false" name="formula_editor_function_pi">ಪೈ</string>
+    <string formatted="false" name="formula_editor_function_pi_parameter"></string>
+    <string formatted="false" name="formula_editor_object_color">ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_function_sqrt">ವರ್ಗಮೂಲ</string>
+    <string formatted="false" name="formula_editor_function_sqrt_parameter">(4)</string>
+    <string formatted="false" name="formula_editor_function_rand">ಇಂದ ಇವರೆಗಿನ ಯಾದೃಚ್ಛಿಕ ಮೌಲ್ಯ</string>
+    <string formatted="false" name="formula_editor_function_rand_parameter">(1,6)</string>
+    <string formatted="false" name="formula_editor_function_abs">ನಿರಪೇಕ್ಷ ಮೌಲ್ಯ</string>
+    <string formatted="false" name="formula_editor_function_abs_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_round">ಪೂರ್ಣಾಂಕಗೊಳಿಸಿ</string>
+    <string formatted="false" name="formula_editor_function_round_parameter">(1.6)</string>
+    <string formatted="false" name="formula_editor_function_mod">ಶೇಷ (ಮಾಡ್ಯುಲೊ)</string>
+    <string formatted="false" name="formula_editor_function_mod_parameter">(3,2)</string>
+    <string formatted="false" name="formula_editor_function_arcsin">ಆರ್ಕ್‌ಸೈನ್</string>
+    <string formatted="false" name="formula_editor_function_arcsin_parameter">(0.5)</string>
+    <string formatted="false" name="formula_editor_function_arccos">ಆರ್ಕ್‌ಕೊಸೈನ್</string>
+    <string formatted="false" name="formula_editor_function_arccos_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_arctan">ಆರ್ಕ್‌ಟ್ಯಾಂಜೆಂಟ್</string>
+    <string formatted="false" name="formula_editor_function_arctan_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_arctan2">ಆರ್ಕ್‌ಟ್ಯಾಂಜೆಂಟ್2</string>
+    <string formatted="false" name="formula_editor_function_arctan2_parameter">(-1, 0)</string>
+    <string formatted="false" name="formula_editor_function_exp">ಘಾತೀಯ</string>
+    <string formatted="false" name="formula_editor_function_exp_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_power">ಘಾತ</string>
+    <string formatted="false" name="formula_editor_function_power_parameter">(2,3)</string>
+    <string formatted="false" name="formula_editor_function_floor">ಕೆಳಗಿನ ಪೂರ್ಣಾಂಕ</string>
+    <string formatted="false" name="formula_editor_function_floor_parameter">(0.7)</string>
+    <string formatted="false" name="formula_editor_function_ceil">ಮೇಲಿನ ಪೂರ್ಣಾಂಕ</string>
+    <string formatted="false" name="formula_editor_function_ceil_parameter">(0.3)</string>
+    <string formatted="false" name="formula_editor_function_max">ಇವುಗಳಲ್ಲಿ ಗರಿಷ್ಠ</string>
+    <string formatted="false" name="formula_editor_function_max_parameter">(5,4)</string>
+    <string formatted="false" name="formula_editor_function_min">ಇವುಗಳಲ್ಲಿ ಕನಿಷ್ಠ</string>
+    <string formatted="false" name="formula_editor_function_min_parameter">(7,2)</string>
+    <string formatted="false" name="formula_editor_function_if_then_else">ಒಂದು ವೇಳೆ ಆಗ ಇಲ್ಲದಿದ್ದರೆ</string>
+    <string formatted="false" name="formula_editor_function_if_then_else_parameter">(ಅಸತ್ಯ, 2, 3)</string>
+    <string formatted="false" name="formula_editor_function_true">ಸತ್ಯ</string>
+    <string formatted="false" name="formula_editor_function_false">ಅಸತ್ಯ</string>
+    <string formatted="false" name="formula_editor_function_length">ಉದ್ದ</string>
+    <string formatted="false" name="formula_editor_function_length_parameter">(\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_letter">ಅಕ್ಷರ</string>
+    <string formatted="false" name="formula_editor_function_letter_parameter">(1,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_subtext">ಉಪಪಠ್ಯ</string>
+    <string formatted="false" name="formula_editor_function_subtext_parameter">(3,5,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_join">ಜೋಡಿಸಿ</string>
+    <string formatted="false" name="formula_editor_function_join_parameter">(\'hello\',\' world\')</string>
+    <string formatted="false" name="formula_editor_function_join3">ಜೋಡಿಸಿ</string>
+    <string formatted="false" name="formula_editor_function_join3_parameter">(\'hello\',\' world\',\'!\')</string>
+    <string formatted="false" name="formula_editor_function_regex">ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್</string>
+    <string formatted="false" name="formula_editor_function_regex_parameter">(\' an? ([^ .]+)\',\'I am a panda.\')</string>
+    <string formatted="false" name="formula_editor_function_regex_assistant">ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್ ಸಹಾಯಕ</string>
+    <string formatted="false" name="formula_editor_dialog_regular_expression_assistant_title">ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್ ಸಹಾಯಕ</string>
+    <string formatted="false" name="formula_editor_function_regex_html_extractor_not_found">ಕೀವರ್ಡ್ ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string formatted="false" name="formula_editor_function_regex_json_extractor_title">JSON ಎಕ್ಸ್‌ಟ್ರ್ಯಾಕ್ಟರ್</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_digital">arduino ಡಿಜಿಟಲ್ ಪಿನ್</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_analog">arduino ಅನಲಾಗ್ ಪಿನ್</string>
+    <string formatted="false" name="formula_editor_function_raspi_read_pin_value_digital">raspberry pi ಪಿನ್</string>
+    <string formatted="false" name="formula_editor_function_pin_default_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_finger_x">ವೇದಿಕೆ ಸ್ಪರ್ಶ x</string>
+    <string formatted="false" name="formula_editor_function_finger_y">ವೇದಿಕೆ ಸ್ಪರ್ಶ y</string>
+    <string formatted="false" name="formula_editor_function_is_finger_touching">ವೇದಿಕೆಯನ್ನು ಸ್ಪರ್ಶಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_x">ವೇದಿಕೆ ಸ್ಪರ್ಶ x</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_y">ವೇದಿಕೆ ಸ್ಪರ್ಶ y</string>
+    <string formatted="false" name="formula_editor_function_is_multi_finger_touching">ವೇದಿಕೆಯನ್ನು ಸ್ಪರ್ಶಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_function_index_of_last_finger">ಕೊನೆಯ ವೇದಿಕೆ ಸ್ಪರ್ಶದ ಸೂಚ್ಯಂಕ</string>
+    <string formatted="false" name="formula_editor_function_number_of_current_touches">ಪ್ರಸ್ತುತ ಸ್ಪರ್ಶಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_function_index_of_current_touch">ಪ್ರಸ್ತುತ ಸ್ಪರ್ಶದ ಸೂಚ್ಯಂಕ</string>
+    <string formatted="false" name="formula_editor_function_no_parameter"></string>
+    <string formatted="false" name="formula_editor_function_touch_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_list_item">ಐಟಂ</string>
+    <string formatted="false" name="formula_editor_function_list_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_contains">ಒಳಗೊಂಡಿದೆ</string>
+    <string formatted="false" name="formula_editor_function_contains_parameter">(*list name*,1)</string>
+    <string formatted="false" name="formula_editor_function_index_of_item">ಐಟಂನ ಸೂಚ್ಯಂಕ</string>
+    <string formatted="false" name="formula_editor_function_index_of_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_number_of_items">ಐಟಂಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_function_number_of_items_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_flatten">ಸಮತಟ್ಟುಗೊಳಿಸಿ</string>
+    <string formatted="false" name="formula_editor_function_flatten_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_collision">ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="formula_editor_function_collides_with_edge">ಅಂಚನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="formula_editor_function_touched">ಬೆರಳನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="formula_editor_function_collides_with_color">ಬಣ್ಣವನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="formula_editor_function_color_touches_color">ಬಣ್ಣವು ಬಣ್ಣವನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_color_at_x_y">x y ನಲ್ಲಿರುವ ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_sensor_color_equals_color">% ಸಹಿಷ್ಣುತೆಯೊಂದಿಗೆ ಬಣ್ಣವು ಬಣ್ಣಕ್ಕೆ ಸಮ</string>
+    <string formatted="false" name="formula_editor_sensor_x_acceleration">ವೇಗೋತ್ಕರ್ಷ x</string>
+    <string formatted="false" name="formula_editor_sensor_y_acceleration">ವೇಗೋತ್ಕರ್ಷ y</string>
+    <string formatted="false" name="formula_editor_sensor_z_acceleration">ವೇಗೋತ್ಕರ್ಷ z</string>
+    <string formatted="false" name="formula_editor_sensor_compass_direction">ದಿಕ್ಸೂಚಿ ದಿಕ್ಕು</string>
+    <string formatted="false" name="formula_editor_sensor_latitude">ಅಕ್ಷಾಂಶ</string>
+    <string formatted="false" name="formula_editor_sensor_longitude">ರೇಖಾಂಶ</string>
+    <string formatted="false" name="formula_editor_sensor_location_accuracy">ಸ್ಥಳದ ನಿಖರತೆ</string>
+    <string formatted="false" name="formula_editor_sensor_altitude">ಎತ್ತರ</string>
+    <string formatted="false" name="formula_editor_sensor_user_language">ಬಳಕೆದಾರರ ಭಾಷೆ</string>
+    <string formatted="false" name="formula_editor_sensor_x_inclination">ಓರೆ x</string>
+    <string formatted="false" name="formula_editor_sensor_y_inclination">ಓರೆ y</string>
+    <string formatted="false" name="formula_editor_sensor_loudness">ಧ್ವನಿಯ ತೀವ್ರತೆ</string>
+    <string formatted="false" name="formula_editor_sensor_timer">ಟೈಮರ್</string>
+    <string formatted="false" name="formula_editor_sensor_date_year">ವರ್ಷ</string>
+    <string formatted="false" name="formula_editor_sensor_date_month">ತಿಂಗಳು</string>
+    <string formatted="false" name="formula_editor_sensor_date_day">ದಿನ</string>
+    <string formatted="false" name="formula_editor_sensor_date_weekday">ವಾರದ ದಿನ</string>
+    <string formatted="false" name="formula_editor_sensor_time_hour">ಗಂಟೆ</string>
+    <string formatted="false" name="formula_editor_sensor_time_minute">ನಿಮಿಷ</string>
+    <string formatted="false" name="formula_editor_sensor_time_second">ಸೆಕೆಂಡ್</string>
+    <string formatted="false" name="formula_editor_sensor_drone_battery_status">ಡ್ರೋನ್ ಬ್ಯಾಟರಿ ಸ್ಥಿತಿ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_emergency_state">ಡ್ರೋನ್ ತುರ್ತು ಸ್ಥಿತಿ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_flying">ಡ್ರೋನ್ ಹಾರುತ್ತಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_initialized">ಡ್ರೋನ್ ಸಿದ್ಧಗೊಂಡಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_active">ಡ್ರೋನ್ USB ಸಕ್ರಿಯ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_remaining_time">ಡ್ರೋನ್ USB ಉಳಿದ ಸಮಯ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_camera_ready">ಡ್ರೋನ್ ಕ್ಯಾಮರಾ ಸಿದ್ಧ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_record_ready">ಡ್ರೋನ್ ರೆಕಾರ್ಡಿಂಗ್ ಸಿದ್ಧ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_recording">ಡ್ರೋನ್ ಕ್ಯಾಮರಾ ರೆಕಾರ್ಡ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_drone_num_frames">ಡ್ರೋನ್ ಕ್ಯಾಮರಾ ಫ್ರೇಮ್‌ಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_1">NXT ಸೆನ್ಸರ್ 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_2">NXT ಸೆನ್ಸರ್ 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_3">NXT ಸೆನ್ಸರ್ 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_4">NXT ಸೆನ್ಸರ್ 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_1">EV3 ಸೆನ್ಸರ್ 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_2">EV3 ಸೆನ್ಸರ್ 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_3">EV3 ಸೆನ್ಸರ್ 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_4">EV3 ಸೆನ್ಸರ್ 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_touch">NXT ಸ್ಪರ್ಶ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_sound">NXT ಧ್ವನಿ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light">NXT ಬೆಳಕು</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light_active">NXT ಬೆಳಕು (ಸಕ್ರಿಯ)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_ultrasonic">NXT ಅಲ್ಟ್ರಾಸಾನಿಕ್</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_touch">EV3 ಸ್ಪರ್ಶ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_infrared">EV3 ಇನ್‌ಫ್ರಾರೆಡ್</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color">EV3 ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_ambient">EV3 ಸುತ್ತಲಿನ ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_reflected">EV3 ಪ್ರತಿಫಲಿತ ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_hitechnic_color">EV3 HiTechnic ಬಣ್ಣ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_c">EV3 NXT ತಾಪಮಾನ °C ನಲ್ಲಿ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_f">EV3 NXT ತಾಪಮಾನ °F ನಲ್ಲಿ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light">EV3 NXT ಬೆಳಕು</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light_active">EV3 NXT ಬೆಳಕು (ಸಕ್ರಿಯ)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_sound">EV3 NXT ಧ್ವನಿ</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_ultrasonic">EV3 NXT ಅಲ್ಟ್ರಾಸಾನಿಕ್</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_a_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ A ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_b_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ B ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_up_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಮೇಲೆ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_down_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಕೆಳಗೆ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಎಡ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಲ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_a_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ A▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_b_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ B▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_x_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ X▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_y_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ Y▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_up_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಮೇಲೆ▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_down_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಕೆಳಗೆ▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_left_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಎಡ▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_right_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಬಲ▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_start_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಸ್ಟಾರ್ಟ್▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_select_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಸೆಲೆಕ್ಟ್▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l1_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ L1▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l2_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ L2▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r1_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ R1▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r2_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ R2▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_any_pressed">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಟನ್ ಯಾವುದೇ▾ ಒತ್ತಲಾಗಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_x">ಗೇಮ್‌ಪ್ಯಾಡ್ ಎಡ ಸ್ಟಿಕ್ x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_y">ಗೇಮ್‌ಪ್ಯಾಡ್ ಎಡ ಸ್ಟಿಕ್ y</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_x">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಲ ಸ್ಟಿಕ್ x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_y">ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಲ ಸ್ಟಿಕ್ y</string>
+    <string formatted="false" name="preference_title_enable_physical_gamepad_bricks">ಗೇಮ್‌ಪ್ಯಾಡ್ ವಿಸ್ತರಣೆ</string>
+    <string formatted="false" name="preference_description_physical_gamepad_bricks">ಭೌತಿಕ ಗೇಮ್‌ಪ್ಯಾಡ್ ಬಳಸಲು ಅನುಮತಿಸಿ</string>
+    <string formatted="false" name="preference_gamepad_enable_bricks">ಬ್ಲಾಕ್‌ಗಳು ಮತ್ತು ಸೆನ್ಸರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_gamepad_swap_face_buttons">A/B ಮತ್ತು X/Y ಅದಲುಬದಲು ಮಾಡಿ</string>
+    <string formatted="false" name="preference_description_gamepad_swap_face_buttons">A ಮತ್ತು B, X ಮತ್ತು Y ಅನ್ನು ತಿರುಗುಮುರುಗಾಗಿ ವರದಿ ಮಾಡುವ ಗೇಮ್‌ಪ್ಯಾಡ್‌ಗಳಿಗಾಗಿ</string>
+    <string formatted="false" name="preference_title_gamepad_detect_face_buttons">ಬಟನ್ ವಿನ್ಯಾಸವನ್ನು ಪತ್ತೆಮಾಡಿ</string>
+    <string formatted="false" name="preference_description_gamepad_detect_face_buttons">A ಅನ್ನು ಒಮ್ಮೆ ಒತ್ತಿ A/B ಮತ್ತು X/Y ಅದಲುಬದಲು ಮಾಡಬೇಕೇ ಎಂದು ತಿಳಿಯಿರಿ</string>
+    <string formatted="false" name="dialog_gamepad_detect_face_buttons">ನಿಮ್ಮ ಗೇಮ್‌ಪ್ಯಾಡ್‌ನಲ್ಲಿ A ಎಂದು ಬರೆದ ಬಟನ್ ಒತ್ತಿ, ಅಥವಾ ಬಟನ್‌ಗಳಲ್ಲಿ ಚಿಹ್ನೆಗಳಿದ್ದರೆ ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿ.</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_as_labeled">A ಅನ್ನು A ಎಂದು ವರದಿ ಮಾಡಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ A/B ಮತ್ತು X/Y ಅದಲುಬದಲು ಆಗುವುದಿಲ್ಲ</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_swapped">A ಅನ್ನು B ಎಂದು ವರದಿ ಮಾಡಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ A/B ಮತ್ತು X/Y ಅದಲುಬದಲು ಆಗುತ್ತವೆ</string>
+    <string formatted="false" name="preference_title_gamepad_keylinker">KeyLinker ಆ್ಯಪ್</string>
+    <string formatted="false" name="preference_description_gamepad_keylinker">ಕೆಲವು ಗೇಮ್‌ಪ್ಯಾಡ್‌ಗಳನ್ನು ShenZhen ZhiXu Technology Co., Ltd. ನ KeyLinker ಆ್ಯಪ್‌ನಿಂದ ಹೊಂದಿಸಬಹುದು, ಉದಾಹರಣೆಗೆ ಬಟನ್‌ಗಳನ್ನು ಮರುನಿಯೋಜಿಸಲು ಅಥವಾ ಸ್ಟಿಕ್‌ಗಳ ಕೇಂದ್ರ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ ವಕ್ರರೇಖೆಯನ್ನು ಹೊಂದಿಸಲು.</string>
+    <string formatted="false" name="formula_editor_sensor_stage_width">ವೇದಿಕೆಯ ಅಗಲ</string>
+    <string formatted="false" name="formula_editor_sensor_stage_height">ವೇದಿಕೆಯ ಎತ್ತರ</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_left">phiro ಮುಂದಿನ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_right">phiro ಮುಂದಿನ ಬಲ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_left">phiro ಪಕ್ಕದ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_right">phiro ಪಕ್ಕದ ಬಲ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_left">phiro ಕೆಳಗಿನ ಎಡ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_right">phiro ಕೆಳಗಿನ ಬಲ ಸೆನ್ಸರ್</string>
+    <string formatted="false" name="formula_editor_nfc_tag_id">NFC ಟ್ಯಾಗ್ ID</string>
+    <string formatted="false" name="formula_editor_nfc_tag_message">NFC ಟ್ಯಾಗ್ ಸಂದೇಶ</string>
+    <string formatted="false" name="formula_editor_object_x">ಸ್ಥಾನ x</string>
+    <string formatted="false" name="formula_editor_object_y">ಸ್ಥಾನ y</string>
+    <string formatted="false" name="formula_editor_object_transparency">ಪಾರದರ್ಶಕತೆ</string>
+    <string formatted="false" name="formula_editor_object_brightness">ಪ್ರಕಾಶ</string>
+    <string formatted="false" name="formula_editor_object_size">ಗಾತ್ರ</string>
+    <string formatted="false" name="formula_editor_object_rotation">ಚಲನೆಯ ದಿಕ್ಕು</string>
+    <string formatted="false" name="formula_editor_object_rotation_look">ರೂಪದ ದಿಕ್ಕು</string>
+    <string formatted="false" name="formula_editor_object_layer">ಪದರ</string>
+    <string formatted="false" name="formula_editor_object_x_velocity">x ವೇಗ</string>
+    <string formatted="false" name="formula_editor_object_y_velocity">y ವೇಗ</string>
+    <string formatted="false" name="formula_editor_object_angular_velocity">ಕೋನೀಯ ವೇಗ</string>
+    <string formatted="false" name="formula_editor_object_look_number">ರೂಪದ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_object_look_name">ರೂಪದ ಹೆಸರು</string>
+    <string formatted="false" name="formula_editor_object_number_of_looks">ರೂಪಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_object_background_number">ಹಿನ್ನೆಲೆಯ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_object_background_name">ಹಿನ್ನೆಲೆಯ ಹೆಸರು</string>
+    <string formatted="false" name="formula_editor_object_number_of_backgrounds">ಹಿನ್ನೆಲೆಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_object_distance_to">ಸ್ಪರ್ಶದ ಸ್ಥಾನಕ್ಕೆ ದೂರ</string>
+    <string formatted="false" name="formula_editor_confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string formatted="false" name="formula_editor_object">ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="formula_editor_functions">ಫಂಕ್ಷನ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_logic">ತರ್ಕ</string>
+    <string formatted="false" name="formula_editor_device">ಸೆನ್ಸರ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_device_sensors">ಸಾಧನದ ಸೆನ್ಸರ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_functions_maths">ಗಣಿತ</string>
+    <string formatted="false" name="formula_editor_functions_strings">ಪಠ್ಯ</string>
+    <string formatted="false" name="formula_editor_functions_lists">ಪಟ್ಟಿಗಳು</string>
+    <string formatted="false" name="formula_editor_logic_boolean">ತಾರ್ಕಿಕ (ಬೂಲಿಯನ್) ಆಪರೇಟರ್‌ಗಳು ಮತ್ತು ಸ್ಥಿರಾಂಕಗಳು</string>
+    <string formatted="false" name="formula_editor_logic_comparison">ಹೋಲಿಕೆ ಆಪರೇಟರ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_object_look">ರೂಪದ ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="formula_editor_object_movement">ಚಲನೆಯ ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="formula_editor_device_face_detection">ಮುಖ ಪತ್ತೆ</string>
+    <string formatted="false" name="formula_editor_device_face_name_detection">ಮುಖದ ಹೆಸರು ಪತ್ತೆ</string>
+    <string formatted="false" name="formula_editor_device_pose_detection">ಭಂಗಿ ಪತ್ತೆ</string>
+    <string formatted="false" name="formula_editor_device_text_recognition">ಪಠ್ಯ ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="formula_editor_device_object_recognition">ವಸ್ತು ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="formula_editor_device_date_and_time">ದಿನಾಂಕ ಮತ್ತು ಸಮಯ</string>
+    <string formatted="false" name="formula_editor_device_touch_detection">ಸ್ಪರ್ಶ ಪತ್ತೆ</string>
+    <string formatted="false" name="formula_editor_device_lego_nxt">Lego Mindstorms NXT</string>
+    <string formatted="false" name="formula_editor_device_lego_ev3">Lego Mindstorms EV3</string>
+    <string formatted="false" name="formula_editor_device_arduino">Arduino</string>
+    <string formatted="false" name="formula_editor_device_phiro">Phiro</string>
+    <string formatted="false" name="formula_editor_device_raspberry">Raspberry Pi</string>
+    <string formatted="false" name="formula_editor_device_drone">ಡ್ರೋನ್</string>
+    <string formatted="false" name="formula_editor_device_nfc">NFC</string>
+    <string formatted="false" name="formula_editor_device_cast">Chromecast</string>
+    <string formatted="false" name="formula_editor_device_gamepad">ಗೇಮ್‌ಪ್ಯಾಡ್</string>
+    <string formatted="false" name="formula_editor_string">ಅಆಇ</string>
+    <string formatted="false" name="formula_editor_logic_notequal">≠</string>
+    <string formatted="false" name="formula_editor_logic_lesserthan">&lt;</string>
+    <string formatted="false" name="formula_editor_logic_greaterthan">&gt;</string>
+    <string formatted="false" name="formula_editor_logic_and">ಮತ್ತು</string>
+    <string formatted="false" name="formula_editor_logic_or">ಅಥವಾ</string>
+    <string formatted="false" name="formula_editor_logic_not">ಅಲ್ಲ</string>
+    <string formatted="false" name="formula_editor_logic_greaterequal">≥</string>
+    <string formatted="false" name="formula_editor_logic_leserequal">≤</string>
+    <string formatted="false" name="formula_editor_logic_equal">=</string>
+    <string formatted="false" name="formula_editor_operator_mult">×</string>
+    <string formatted="false" name="formula_editor_operator_plus">+</string>
+    <string formatted="false" name="formula_editor_operator_minus">-</string>
+    <string formatted="false" name="formula_editor_operator_divide">÷</string>
+    <string formatted="false" name="formula_editor_operator_power">^</string>
+    <string formatted="false" name="formula_editor_image_button_description_delete">ಅಳಿಸಿ</string>
+    <string formatted="false" name="formula_editor_image_button_description_calculate">ಲೆಕ್ಕ ಹಾಕಿ</string>
+    <string formatted="false" name="formula_editor_image_button_description_confirm">ದೃಢೀಕರಿಸಿ</string>
+    <string formatted="false" name="formula_editor_image_button_description_color_picker">ಬಣ್ಣ ಆಯ್ಕೆಗಾರ</string>
+    <string formatted="false" name="formula_editor_image_button_description_functions_toggle">ಫಂಕ್ಷನ್‌ಗಳನ್ನು ತೋರಿಸಿ/ಮರೆಮಾಡಿ</string>
+    <string formatted="false" name="formula_editor_variable_dialog_title">ಹೊಸ ವೇರಿಯೇಬಲ್</string>
+    <string formatted="false" name="formula_editor_list_dialog_title">ಹೊಸ ಪಟ್ಟಿ</string>
+    <string formatted="false" name="formula_editor_regex_html_extractor_dialog_title">HTML ಎಕ್ಸ್‌ಟ್ರ್ಯಾಕ್ಟರ್</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_message">ನಿಮ್ಮ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲು ಬಯಸುವಿರಾ?</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_title">ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="formula_editor_new_string_name">ಹೊಸ ಪಠ್ಯ</string>
+    <string formatted="false" name="formula_editor_dialog_change_text">ಪಠ್ಯವನ್ನು ಬದಲಿಸಿ</string>
+    <string formatted="false" name="formula_editor_dialog_change_regular_expression">ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್ ಬದಲಿಸಿ</string>
+    <string formatted="false" name="formula_editor_fragment_data_current_items">ಪ್ರಸ್ತುತ ಐಟಂಗಳು</string>
+    <string formatted="false" name="formula_editor_data_dialog_is_list">ಇದನ್ನು ಪಟ್ಟಿಯನ್ನಾಗಿ ಮಾಡಿ</string>
+    <string formatted="false" name="formula_editor_sensor_face_detected">ಮೊದಲ ಮುಖ ಕಾಣುತ್ತಿದೆ</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold">ಮಿತಿಯೊಂದಿಗೆ ಪತ್ತೆಯಾದ ಮುಖದ ಹೆಸರು</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold_parameter">(0.53)</string>
+    <string formatted="false" name="formula_editor_sensor_face_size">ಮೊದಲ ಮುಖದ ಗಾತ್ರ</string>
+    <string formatted="false" name="formula_editor_sensor_face_x_position">ಮೊದಲ ಮುಖದ x ಸ್ಥಾನ</string>
+    <string formatted="false" name="formula_editor_sensor_face_y_position">ಮೊದಲ ಮುಖದ y ಸ್ಥಾನ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_detected">ಎರಡನೇ ಮುಖ ಕಾಣುತ್ತಿದೆ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_size">ಎರಡನೇ ಮುಖದ ಗಾತ್ರ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_x_position">ಎರಡನೇ ಮುಖದ x ಸ್ಥಾನ</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_y_position">ಎರಡನೇ ಮುಖದ y ಸ್ಥಾನ</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_x">ತಲೆಯ ಮೇಲ್ಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_y">ತಲೆಯ ಮೇಲ್ಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_sensor_neck_x">ಕುತ್ತಿಗೆ x</string>
+    <string formatted="false" name="formula_editor_sensor_neck_y">ಕುತ್ತಿಗೆ y</string>
+    <string formatted="false" name="formula_editor_sensor_nose_x">ಮೂಗು x</string>
+    <string formatted="false" name="formula_editor_sensor_nose_y">ಮೂಗು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_x">ಎಡ ಕಣ್ಣಿನ ಒಳಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_y">ಎಡ ಕಣ್ಣಿನ ಒಳಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_x">ಎಡ ಕಣ್ಣಿನ ಮಧ್ಯ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_y">ಎಡ ಕಣ್ಣಿನ ಮಧ್ಯ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_x">ಎಡ ಕಣ್ಣಿನ ಹೊರಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_y">ಎಡ ಕಣ್ಣಿನ ಹೊರಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_x">ಬಲ ಕಣ್ಣಿನ ಒಳಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_y">ಬಲ ಕಣ್ಣಿನ ಒಳಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_x">ಬಲ ಕಣ್ಣಿನ ಮಧ್ಯ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_y">ಬಲ ಕಣ್ಣಿನ ಮಧ್ಯ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_x">ಬಲ ಕಣ್ಣಿನ ಹೊರಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_y">ಬಲ ಕಣ್ಣಿನ ಹೊರಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_x">ಎಡ ಕಿವಿ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_y">ಎಡ ಕಿವಿ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_x">ಬಲ ಕಿವಿ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_y">ಬಲ ಕಿವಿ y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_x">ಬಾಯಿಯ ಎಡ ಮೂಲೆ x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_y">ಬಾಯಿಯ ಎಡ ಮೂಲೆ y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_x">ಬಾಯಿಯ ಬಲ ಮೂಲೆ x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_y">ಬಾಯಿಯ ಬಲ ಮೂಲೆ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_x">ಎಡ ಭುಜ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_y">ಎಡ ಭುಜ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_x">ಬಲ ಭುಜ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_y">ಬಲ ಭುಜ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_x">ಎಡ ಮೊಣಕೈ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_y">ಎಡ ಮೊಣಕೈ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_x">ಬಲ ಮೊಣಕೈ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_y">ಬಲ ಮೊಣಕೈ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_x">ಎಡ ಮಣಿಕಟ್ಟು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_y">ಎಡ ಮಣಿಕಟ್ಟು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_x">ಬಲ ಮಣಿಕಟ್ಟು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_y">ಬಲ ಮಣಿಕಟ್ಟು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_x">ಎಡ ಕಿರುಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_y">ಎಡ ಕಿರುಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_x">ಬಲ ಕಿರುಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_y">ಬಲ ಕಿರುಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_x">ಎಡ ತೋರುಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_y">ಎಡ ತೋರುಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_x">ಬಲ ತೋರುಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_y">ಬಲ ತೋರುಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_x">ಎಡ ಹೆಬ್ಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_y">ಎಡ ಹೆಬ್ಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_x">ಬಲ ಹೆಬ್ಬೆರಳಿನ ಗೆಣ್ಣು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_y">ಬಲ ಹೆಬ್ಬೆರಳಿನ ಗೆಣ್ಣು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_x">ಎಡ ಸೊಂಟ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_y">ಎಡ ಸೊಂಟ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_x">ಬಲ ಸೊಂಟ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_y">ಬಲ ಸೊಂಟ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_x">ಎಡ ಮೊಣಕಾಲು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_y">ಎಡ ಮೊಣಕಾಲು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_x">ಬಲ ಮೊಣಕಾಲು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_y">ಬಲ ಮೊಣಕಾಲು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_x">ಎಡ ಪಾದದ ಗಂಟು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_y">ಎಡ ಪಾದದ ಗಂಟು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_x">ಬಲ ಪಾದದ ಗಂಟು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_y">ಬಲ ಪಾದದ ಗಂಟು y</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_x">ಎಡ ಹಿಮ್ಮಡಿ x</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_y">ಎಡ ಹಿಮ್ಮಡಿ y</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_x">ಬಲ ಹಿಮ್ಮಡಿ x</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_y">ಬಲ ಹಿಮ್ಮಡಿ y</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_x">ಎಡ ಕಾಲಿನ ಹೆಬ್ಬೆರಳು x</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_y">ಎಡ ಕಾಲಿನ ಹೆಬ್ಬೆರಳು y</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_x">ಬಲ ಕಾಲಿನ ಹೆಬ್ಬೆರಳು x</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_y">ಬಲ ಕಾಲಿನ ಹೆಬ್ಬೆರಳು y</string>
+    <string formatted="false" name="formula_editor_sensor_text_from_camera">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ</string>
+    <string formatted="false" name="formula_editor_sensor_text_blocks_number">ಪಠ್ಯ ಭಾಗಗಳ ಸಂಖ್ಯೆ</string>
+    <string formatted="false" name="formula_editor_function_text_block_x">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ ಭಾಗ x</string>
+    <string formatted="false" name="formula_editor_function_text_block_y">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ ಭಾಗ y</string>
+    <string formatted="false" name="formula_editor_function_text_block_size">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ ಭಾಗದ ಗಾತ್ರ</string>
+    <string formatted="false" name="formula_editor_function_text_block_from_camera">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ ಭಾಗ</string>
+    <string formatted="false" name="formula_editor_function_text_block_language_from_camera">ಕ್ಯಾಮರಾದಿಂದ ಪಠ್ಯ ಭಾಗದ ಭಾಷೆ</string>
+    <string formatted="false" name="formula_editor_function_text_block_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_get_id_of_detected_object">ಪತ್ತೆಯಾದ ವಸ್ತುವಿನ ID</string>
+    <string formatted="false" name="formula_editor_function_object_with_id_visible">ಈ ID ಯ ವಸ್ತು ಕಾಣುತ್ತಿದೆ</string>
+    <string formatted="false" name="formula_editor_intro_title_formula_editor">ಸೂತ್ರ ಸಂಪಾದಕ</string>
+    <string formatted="false" name="formula_editor_intro_summary_formula_editor">ಸೂತ್ರ ಸಂಪಾದಕದಲ್ಲಿ ನಿಮ್ಮ ಬ್ಲಾಕ್‌ಗಳಲ್ಲಿ ಬಳಸಬಹುದಾದ ಗಣಿತೀಯ ಮತ್ತು ತಾರ್ಕಿಕ ಸೂತ್ರಗಳನ್ನು ರಚಿಸಬಹುದು.\n\n“ಮುಂದೆ” ಟ್ಯಾಪ್ ಮಾಡಿ ಮುಂದುವರಿಯಿರಿ ಅಥವಾ “ಸ್ಕಿಪ್ ಮಾಡಿ” ಮೂಲಕ ನಿರ್ಗಮಿಸಿ.</string>
+    <string formatted="false" name="formula_editor_intro_title_input_field">ಇನ್‌ಪುಟ್ ಕ್ಷೇತ್ರ</string>
+    <string formatted="false" name="formula_editor_intro_summary_input_field">ಇಲ್ಲಿ ನಿಮ್ಮ ಸೂತ್ರವನ್ನು ನೋಡಬಹುದು ಮತ್ತು ಎಡಿಟ್ ಮಾಡಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_intro_title_keyboard">ಕೀಬೋರ್ಡ್</string>
+    <string formatted="false" name="formula_editor_intro_summary_keyboard">ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನಂತೆಯೇ ಇಲ್ಲಿ ನಿಮ್ಮ ಸೂತ್ರವನ್ನು ರಚಿಸಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_intro_title_compute">ಲೆಕ್ಕ ಹಾಕಿ</string>
+    <string formatted="false" name="formula_editor_intro_summary_compute">ನಿಮ್ಮ ಸೂತ್ರದ ಪ್ರಸ್ತುತ ಫಲಿತಾಂಶವನ್ನು ತೋರಿಸಲು \"ಲೆಕ್ಕ ಹಾಕಿ\" ಬಳಸಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_intro_title_object">ಗುಣಲಕ್ಷಣಗಳು</string>
+    <string formatted="false" name="formula_editor_intro_summary_object">ಇದು ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ಗುಣಲಕ್ಷಣಗಳನ್ನು ವಿವರಿಸುವ ಮೌಲ್ಯಗಳ ಸಂಗ್ರಹ. ಉದಾಹರಣೆಗೆ x- ಮತ್ತು y-ನಿರ್ದೇಶಾಂಕಗಳು, ಅಥವಾ ಪ್ರಸ್ತುತ ವೇಗ.</string>
+    <string formatted="false" name="formula_editor_intro_title_functions">ಫಂಕ್ಷನ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_intro_summary_functions">ಕ್ಯಾಲ್ಕುಲೇಟರ್‌ನಂತೆ, ಸೂತ್ರ ಸಂಪಾದಕವು ಅನೇಕ ಗಣಿತೀಯ ಫಂಕ್ಷನ್‌ಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.\nಇಲ್ಲಿ \"ಸೈನ್\" ಮತ್ತು \"ಕೊಸೈನ್\" ನಂತಹ ತ್ರಿಕೋನಮಿತಿ ಫಂಕ್ಷನ್‌ಗಳು, ಯಾದೃಚ್ಛಿಕ ಸಂಖ್ಯೆ ಜನಕ, ಮತ್ತು ಪಠ್ಯ ಹಾಗೂ ಪಟ್ಟಿ ಫಂಕ್ಷನ್‌ಗಳನ್ನು ಕಾಣಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_intro_title_logic">ತರ್ಕ</string>
+    <string formatted="false" name="formula_editor_intro_summary_logic">ಮೌಲ್ಯಗಳನ್ನು ಹೋಲಿಸಲು ಮತ್ತು ತಾರ್ಕಿಕ ಸೂತ್ರಗಳನ್ನು ಸಂಯೋಜಿಸಲು ತರ್ಕವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ.\nಮೌಲ್ಯಗಳನ್ನು ಹೋಲಿಸಲು \"&gt;\" (ಇದಕ್ಕಿಂತ ದೊಡ್ಡದು) ಅಥವಾ \"=\" (ಸಮ) ನಂತಹ ತಾರ್ಕಿಕ ಕ್ರಿಯೆಗಳನ್ನು ಬಳಸಬಹುದು.\nತಾರ್ಕಿಕ ಸೂತ್ರಗಳನ್ನು ಸಂಯೋಜಿಸಲು \"ಮತ್ತು\", \"ಅಥವಾ\" ಮತ್ತು \"ಅಲ್ಲ\" ನಂತಹ ತಾರ್ಕಿಕ ಕ್ರಿಯೆಗಳನ್ನು ಬಳಸಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_intro_title_device">ಸೆನ್ಸರ್‌ಗಳು</string>
+    <string formatted="false" name="formula_editor_intro_summary_device">\"ಸೆನ್ಸರ್‌ಗಳು\" ವಿಭಾಗದಲ್ಲಿ ನಿಮ್ಮ ಸಾಧನವು ದಾಖಲಿಸುವ ಮಾಹಿತಿಯನ್ನು ಕಾಣಬಹುದು.\nಉದಾಹರಣೆಗೆ, ನಿಮ್ಮ ಸಾಧನದ ಓರೆ, ಅಥವಾ ನಿಮ್ಮ ಸುತ್ತಮುತ್ತಲಿನ ಧ್ವನಿಯ ತೀವ್ರತೆ.</string>
+    <string formatted="false" name="formula_editor_intro_title_data">ಡೇಟಾ</string>
+    <string formatted="false" name="formula_editor_intro_summary_data">ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ ಬಳಸಲಾದ ವೇರಿಯೇಬಲ್‌ಗಳು ಮತ್ತು ಪಟ್ಟಿಗಳನ್ನು ಇಲ್ಲಿ ಕಾಣಬಹುದು. \nನೀವು ಅವುಗಳನ್ನು ನೇರವಾಗಿ ನಿಮ್ಮ ಸೂತ್ರದಲ್ಲಿ ಸೇರಿಸಬಹುದು, ಅಥವಾ ಹೊಸದನ್ನು ಸೇರಿಸಬಹುದು.</string>
+    <string formatted="false" name="formula_editor_listening_language_sensor">ಆಲಿಸುವ ಭಾಷೆ</string>
+    <string formatted="false" name="formula_editor_speech_recognition">ಮಾತಿನ ಗುರುತಿಸುವಿಕೆ</string>
+    <string formatted="false" name="camera_error_text_detection">ಪಠ್ಯ ಪತ್ತೆಯಲ್ಲಿ ಸಮಸ್ಯೆ ಉಂಟಾಗಿದೆ. ಕೆಲವು ಘಟಕಗಳು ಇನ್ನೂ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿರಬಹುದು. ದಯವಿಟ್ಟು ನೀವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದೀರಿ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ನಂತರ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.</string>
+    <string formatted="false" name="warning_formula_recognized">ನೀವು ಸೂತ್ರದಂತೆ ಕಾಣುವ ಪಠ್ಯವನ್ನು ನಮೂದಿಸಿದ್ದೀರಿ. ಫಂಕ್ಷನ್‌ಗಳು, ಸೆನ್ಸರ್‌ಗಳು, ವೇರಿಯೇಬಲ್‌ಗಳು ಮತ್ತು ಇತರ ಸೂತ್ರ ಅಂಶಗಳನ್ನು ಬಳಸಲು ಬಯಸಿದರೆ, ದಯವಿಟ್ಟು ಸೂತ್ರ ಸಂಪಾದಕದಲ್ಲಿರುವ ಬಟನ್‌ಗಳನ್ನು ಬಳಸಿ ಅವುಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <!--  -->
+    <!-- Brick Data Editor Strings -->
+    <string formatted="false" name="brick_show_variable">ವೇರಿಯೇಬಲ್ ತೋರಿಸಿ:</string>
+    <string formatted="false" name="brick_hide_variable">ವೇರಿಯೇಬಲ್ ಮರೆಮಾಡಿ:</string>
+    <string formatted="false" name="brick_show_variable_position">ಈ ಸ್ಥಾನದಲ್ಲಿ:</string>
+    <string formatted="false" name="brick_show_variable_size">ಗಾತ್ರ:</string>
+    <string formatted="false" name="brick_show_variable_color">ಬಣ್ಣ:</string>
+    <string formatted="false" name="brick_show_variable_aligned">ಜೋಡಣೆ:</string>
+    <string formatted="false" name="brick_show_variable_aligned_centered">ಮಧ್ಯಕ್ಕೆ</string>
+    <string formatted="false" name="brick_show_variable_aligned_left">ಎಡಕ್ಕೆ</string>
+    <string formatted="false" name="brick_show_variable_aligned_right">ಬಲಕ್ಕೆ</string>
+    <string formatted="false" name="brick_context_dialog_pick_color">ಬಣ್ಣವನ್ನು ಆರಿಸಿ</string>
+    <string formatted="false" name="brick_context_dialog_pick_note">ಸ್ವರವನ್ನು ಆರಿಸಿ</string>
+    <!-- -->
+    <!-- Camera related strings -->
+    <string formatted="false" name="brick_video">ಕ್ಯಾಮರಾವನ್ನು</string>
+    <string formatted="false" name="video_brick_camera_on">ಆನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="video_brick_camera_off">ಆಫ್ ಮಾಡಿ</string>
+    <string formatted="false" name="brick_choose_camera">ಈ ಕ್ಯಾಮರಾ ಬಳಸಿ:</string>
+    <string formatted="false" name="choose_camera_front">ಮುಂಬದಿ</string>
+    <string formatted="false" name="choose_camera_back">ಹಿಂಬದಿ</string>
+    <string formatted="false" name="camera_error_generic">ಕ್ಯಾಮರಾವನ್ನು ಬಳಸಲು ಪ್ರಯತ್ನಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
+    <string formatted="false" name="camera_error_face_detection">ಮುಖ ಪತ್ತೆಯಲ್ಲಿ ಸಮಸ್ಯೆ ಉಂಟಾಗಿದೆ. ಕೆಲವು ಘಟಕಗಳು ಇನ್ನೂ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿರಬಹುದು. ದಯವಿಟ್ಟು ನೀವು ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಗೊಂಡಿದ್ದೀರಿ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ನಂತರ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.</string>
+    <!-- -->
+    <!-- Cast strings -->
+    <string formatted="false" name="cast_gamepad_A">A</string>
+    <string formatted="false" name="cast_gamepad_B">B</string>
+    <string formatted="false" name="cast_gamepad_up">ಮೇಲೆ</string>
+    <string formatted="false" name="cast_gamepad_down">ಕೆಳಗೆ</string>
+    <string formatted="false" name="cast_gamepad_left">ಎಡ</string>
+    <string formatted="false" name="cast_gamepad_right">ಬಲ</string>
+    <string formatted="false" name="cast_error_not_connected_msg">ದಯವಿಟ್ಟು ಮೊದಲು ನಿಮ್ಮ Chromecast ಗೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string formatted="false" name="cast_error_cast_bricks_in_no_cast_project">ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ Chromecast ಬ್ಲಾಕ್‌ಗಳನ್ನು ಬಳಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಅದನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ</string>
+    <string formatted="false" name="cast_device_selector_dialog_title">ಇಲ್ಲಿಗೆ ಕಾಸ್ಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="cast_button_menu_item_title">ಕಾಸ್ಟ್ ಬಟನ್</string>
+    <string formatted="false" name="cast_ready_to_cast">ಇಲ್ಲಿಗೆ ಕಾಸ್ಟ್ ಮಾಡಲು ಸಿದ್ಧ:</string>
+    <string formatted="false" name="cast_enable_cast_feature">Chromecast ವೈಶಿಷ್ಟ್ಯಗಳು ನಿಷ್ಕ್ರಿಯವಾಗಿವೆ. ದಯವಿಟ್ಟು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಕಾಸ್ಟ್ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.</string>
+    <string formatted="false" name="cast_searching_for_cast_devices">Chromecast ಸಾಧನಗಳಿಗಾಗಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ</string>
+    <string formatted="false" name="cast_trouble_finding_devices_tip">.\nನಿಮ್ಮ ಸಾಧನ ಕಾಣುತ್ತಿಲ್ಲವೇ? ನಿಮ್ಮ ಸಾಧನದ Wi-Fi ಅನ್ನು ಆಫ್ ಮಾಡಿ ಮತ್ತೆ ಆನ್ ಮಾಡಿ ನೋಡಿ.</string>
+    <string formatted="false" name="cast_connection_timout_msg">ಸಂಪರ್ಕದ ಸಮಯ ಮೀರಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="cast_screen_pause_text">ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ</string>
+    <!-- -->
+    <string formatted="false" name="deletion_alert_title">ಅಳಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="deletion_alert_text">ಇನ್ನೂ ಬಳಕೆಯಲ್ಲಿರುವ ವೇರಿಯೇಬಲ್ ಅಥವಾ ಪಟ್ಟಿಯನ್ನು ಅಳಿಸುವುದರಿಂದ ದೋಷಗಳು ಉಂಟಾಗಬಹುದು. ಇದನ್ನು ಹಿಂತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ!</string>
+    <!-- Upload progress dialog -->
+    <string formatted="false" name="progress_upload_dialog_message">ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಆ್ಯಪ್‌ನ ಹಂಚಿಕೆ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ, ಅಲ್ಲಿ ಇತರರು ಅದನ್ನು ಬಳಸಬಹುದು ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು. ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಸ್ವತಂತ್ರ ಆ್ಯಪ್ ಆಗಿಯೂ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು.</string>
+    <string formatted="false" name="progress_upload_dialog_failed">ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ಅಪ್‌ಲೋಡ್ ವೈಶಿಷ್ಟ್ಯ ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string formatted="false" name="progress_upload_dialog_show_program">ಪ್ರಾಜೆಕ್ಟ್ ತೋರಿಸಿ</string>
+    <!--  -->
+    <!-- unchanged upload dialog -->
+    <string formatted="false" name="unchanged_upload_warning">ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ ಪ್ರಾಜೆಕ್ಟ್ ಸಮುದಾಯ ವೇದಿಕೆಯಲ್ಲಿ ಇದೇ ರೂಪದಲ್ಲಿ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ನಿಮ್ಮ ರೀಮಿಕ್ಸ್ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಮೊದಲು ದಯವಿಟ್ಟು ಅದನ್ನು ಬದಲಾಯಿಸಿ, ಸಾಧ್ಯವಾದರೆ ಸುಧಾರಿಸಿ.</string>
+    <string formatted="false" name="unchanged_upload_info">ಸಮುದಾಯ ವೆಬ್‌ಸೈಟ್‌ನ ಕೃತಜ್ಞತೆಗಳ ವಿಭಾಗದಲ್ಲಿ ಅಥವಾ ಪ್ರಾಜೆಕ್ಟ್ ಆಯ್ಕೆಗಳಲ್ಲಿ ಮೂಲ ರಚನೆಕಾರರಿಗೆ ಕೆಲವು ಒಳ್ಳೆಯ ಮಾತುಗಳನ್ನು ಸೇರಿಸುವುದನ್ನು ಪರಿಗಣಿಸಿ. ನಿಮ್ಮ ಅಪ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾದ ನಂತರ ಆ ಬಳಕೆದಾರರಿಗೆ ಅಧಿಸೂಚನೆ ಹೋಗುತ್ತದೆ ಎಂಬುದನ್ನು ಗಮನಿಸಿ.</string>
+    <string formatted="false" name="unchanged_upload_url">ರೀಮಿಕ್ಸ್‌ಗಳ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಲು, ದಯವಿಟ್ಟು %1s ಗೆ ಭೇಟಿ ನೀಡಿ.</string>
+    <!-- -->
+    <!-- Snackbar hints -->
+    <string formatted="false" name="got_it">ಅರ್ಥವಾಯಿತು</string>
+    <string formatted="false" name="preference_description_hints">ಸುಳಿವುಗಳನ್ನು ತೋರಿಸಲು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string formatted="false" name="preference_title_enable_hints">ಸುಳಿವುಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string formatted="false" name="hint_category">ಎಲ್ಲಾ ಬ್ಲಾಕ್‌ಗಳನ್ನು ವರ್ಗಗಳಾಗಿ ವಿಂಗಡಿಸಲಾಗಿದೆ. ನೀವು ಹುಡುಕುತ್ತಿರುವ ವರ್ಗವನ್ನು ಆರಿಸಿ.</string>
+    <string formatted="false" name="hint_bricks">ನಿಮ್ಮ ಸ್ಕ್ರಿಪ್ಟ್‌ಗೆ ಬ್ಲಾಕ್ ಸೇರಿಸಲು, ನೀವು ಬಳಸಲು ಬಯಸುವ ಬ್ಲಾಕ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="hint_scripts">ಸ್ಕ್ರಿಪ್ಟ್ ನಿಮ್ಮ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ವರ್ತನೆಯನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ. ಸ್ಕ್ರಿಪ್ಟ್‌ಗೆ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಸೇರಿಸಲು, \"+\" ಚಿಹ್ನೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="hint_looks">ಇಲ್ಲಿ ನಿಮ್ಮ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿನ ವಿವಿಧ ರೂಪಗಳನ್ನು ಕಾಣಬಹುದು. ಹೊಸ ರೂಪವನ್ನು ಸೇರಿಸಲು, \"+\" ಚಿಹ್ನೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string formatted="false" name="hint_sounds">ಇಲ್ಲಿ ನಿಮ್ಮ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವಿಗೆ ಹೊಸ ಧ್ವನಿಗಳನ್ನು ಸೇರಿಸಬಹುದು. ಅವುಗಳನ್ನು ಪ್ಲೇ ಮಾಡಲು ಧ್ವನಿ ವರ್ಗದ ಬ್ಲಾಕ್ ಅನ್ನು ಬಳಸಲು ಮರೆಯಬೇಡಿ.</string>
+    <string formatted="false" name="hint_objects">ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಪರಸ್ಪರ ಸಂವಹನ ನಡೆಸಬಲ್ಲ ವಿವಿಧ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳನ್ನು ಒಳಗೊಂಡಿದೆ. ಹೊಸ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಸೇರಿಸಲು, \"+\" ಚಿಹ್ನೆಯನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <!--  -->
+    <!-- Dialog Disable hints -->
+    <string formatted="false" name="dialog_disable_hints_title">ಸುಳಿವುಗಳನ್ನು ತೋರಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="dialog_disable_hints_text">ನಿಮ್ಮ ಮೊದಲ ಪ್ರಾಜೆಕ್ಟ್ ರಚಿಸುವಾಗ ಸುಳಿವುಗಳು ಉಪಯುಕ್ತ ಮಾಹಿತಿಯನ್ನು ನೀಡುತ್ತವೆ.\n\nಸುಳಿವುಗಳನ್ನು ತೋರಿಸಬೇಕೇ ಎಂಬುದನ್ನು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಬದಲಾಯಿಸಬಹುದು.</string>
+    <string formatted="false" name="dialog_disable_hints_button_hide">ಮರೆಮಾಡಿ</string>
+    <string formatted="false" name="dialog_disable_hints_button_show">ತೋರಿಸಿ</string>
+    <!--  -->
+    <!-- Crash report dialog -->
+    <!--  -->
+    <!-- Multilingual List -->
+    <string formatted="false" name="device_language">ನಿಮ್ಮ ಸಾಧನದ ಭಾಷೆ</string>
+    <!-- Symbols -->
+    <string formatted="false" name="percent_symbol">%</string>
+    <string formatted="false" name="hertz_symbol">㎐</string>
+    <string formatted="false" name="no_internet_connection">ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ. Wi-Fi ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾ ಆನ್ ಆಗಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string formatted="false" name="edit">ಎಡಿಟ್ ಮಾಡಿ</string>
+    <string formatted="false" name="data_value">ಮೌಲ್ಯ</string>
+    <string formatted="false" name="category_recently_used">ಇತ್ತೀಚೆಗೆ ಬಳಸಿದವು</string>
+    <string formatted="false" name="new_sprite_dialog_place_visually">ನೋಡಿಕೊಂಡು ಇರಿಸಿ</string>
+    <string formatted="false" name="place_visually_text">ಹೊಸ ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ವೇದಿಕೆಯ ಮೇಲೆ ಇರಿಸಲು ನಿಮ್ಮನ್ನು ಕೇಳಲಾಗುತ್ತದೆ.</string>
+    <string formatted="false" name="new_empty_sprite_note">ಗಮನಿಸಿ: ಪಾತ್ರ ಅಥವಾ ವಸ್ತುವನ್ನು ಯಾವುದೇ ರೂಪವಿಲ್ಲದೆ ರಚಿಸಲಾಗುತ್ತದೆ.</string>
+    <!-- Information -->
+    <string formatted="false" name="no_variable_selected">ಯಾವುದೇ ವೇರಿಯೇಬಲ್ ಆಯ್ಕೆಮಾಡಿಲ್ಲ</string>
+    <string formatted="false" name="search">ಹುಡುಕಿ</string>
+    <string formatted="false" name="no_results_found">ಯಾವುದೇ ಫಲಿತಾಂಶಗಳು ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string formatted="false" name="query_field_is_empty">ಹುಡುಕಾಟ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="paste">ಅಂಟಿಸಿ</string>
+    <!-- Particle Effects -->
+    <string formatted="false" name="fade_particle_effect">ಕಣ ಪರಿಣಾಮವನ್ನು ಕ್ರಮೇಣ</string>
+    <string formatted="false" name="particle_effects_fade_in">ಕಾಣಿಸಿ</string>
+    <string formatted="false" name="particle_effects_fade_out">ಮರೆಮಾಡಿ</string>
+    <string formatted="false" name="turn_particle_effect_additivity">ಕಣ ಪರಿಣಾಮದ ಸಂಕಲನಶೀಲತೆಯನ್ನು</string>
+    <string formatted="false" name="particle_effects_additive_on">ಆನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="particle_effects_additive_off">ಆಫ್ ಮಾಡಿ</string>
+    <string formatted="false" name="set_particle_color_to">ಕಣದ ಬಣ್ಣವನ್ನು ಇದಕ್ಕೆ ಹೊಂದಿಸಿ:</string>
+    <string formatted="false" name="undo_sort">ವಿಂಗಡಣೆ ರದ್ದುಮಾಡಿ</string>
+    <string formatted="false" name="sort">ವಿಂಗಡಿಸಿ</string>
+    <string formatted="false" name="checkbox">ಚೆಕ್‌ಬಾಕ್ಸ್</string>
+    <!-- Shortcut strings -->
+    <string formatted="false" name="pin_to_home_screen">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಪಿನ್ ಮಾಡಿ</string>
+    <string formatted="false" name="shortcut_not_supported">ಈ ಸಾಧನದಲ್ಲಿ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳಿಗೆ ಬೆಂಬಲವಿಲ್ಲ</string>
+    <string formatted="false" name="project_busy_try_again">ಪ್ರಾಜೆಕ್ಟ್ ಕಾರ್ಯನಿರತವಾಗಿದೆ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string formatted="false" name="shortcut_project_not_found">ಪ್ರಾಜೆಕ್ಟ್ ಕಂಡುಬಂದಿಲ್ಲ, ಶಾರ್ಟ್‌ಕಟ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ</string>
+    <string formatted="false" name="shortcut_permission_required_message">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಶಾರ್ಟ್‌ಕಟ್ ಸೇರಿಸುವ ಮೊದಲು ಈ ಸಾಧನಕ್ಕೆ ಶಾರ್ಟ್‌ಕಟ್ ಅನುಮತಿ ನೀಡಬೇಕಾಗುತ್ತದೆ. ದಯವಿಟ್ಟು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಅನುಮತಿ ನೀಡಿ.</string>
+    <string formatted="false" name="miui_open_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>
+    <string formatted="false" name="shortcut_already_pinned">ಈ ಪ್ರಾಜೆಕ್ಟ್ ಈಗಾಗಲೇ ನಿಮ್ಮ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಪಿನ್ ಆಗಿದೆ</string>
+    <string formatted="false" name="face_train_title">ಮುಖಗಳ ಹೆಸರುಗಳು</string>
+    <string formatted="false" name="face_train_choose_name">ಫೋಟೋಗಳನ್ನು ಸೇರಿಸಲು ಹೆಸರನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string formatted="false" name="face_train_retrain">ಮುಖ ಗುರುತಿಸುವಿಕೆ ನವೀಕರಿಸಲಾಗಿದೆ. ಪ್ರತಿ ಹೆಸರನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ ಅದರ ಫೋಟೋಗಳನ್ನು ಮತ್ತೆ ಸೇರಿಸಿ</string>
+    <string formatted="false" name="face_train_add_new_name">ಹೊಸ ಹೆಸರು ಸೇರಿಸಿ</string>
+    <string formatted="false" name="face_train_no_names">ಇನ್ನೂ ಹೆಸರುಗಳಿಲ್ಲ.</string>
+    <string formatted="false" name="face_train_name_hint">ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string formatted="false" name="face_train_name_subtitle">ಹೆಸರನ್ನು ಟೈಪ್ ಮಾಡಿ, ನಂತರ ಆ ವ್ಯಕ್ತಿಯನ್ನು ಮಾತ್ರ ತೋರಿಸುವ ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="face_train_delete">ಹೆಸರನ್ನು ಅಳಿಸಿ</string>
+    <string formatted="false" name="face_train_delete_choose_title">ಯಾವ ಹೆಸರನ್ನು ಅಳಿಸಬೇಕು?</string>
+    <string formatted="false" name="face_train_delete_title">\"%1$s\" ಅಳಿಸಬೇಕೇ?</string>
+    <string formatted="false" name="face_train_progress_title">ತರಬೇತಿ ನಡೆಯುತ್ತಿದೆ</string>
+    <string formatted="false" name="face_train_progress_photo">ಫೋಟೋ %1$d / %2$d</string>
+    <string formatted="false" name="face_train_success">ತರಬೇತಿ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
+    <string formatted="false" name="face_train_no_face">ಆಯ್ಕೆ ಮಾಡಿದ ಫೋಟೋಗಳಲ್ಲಿ ಮುಖ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_several_people">ಈ ವ್ಯಕ್ತಿಯನ್ನು ಮಾತ್ರ ತೋರಿಸುವ ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string formatted="false" name="face_train_success_some_skipped">ತರಬೇತಿ ಯಶಸ್ವಿಯಾಗಿದೆ. ಹಲವು ಜನರಿರುವ ಫೋಟೋಗಳನ್ನು ಬಿಡಲಾಗಿದೆ</string>
+    <string formatted="false" name="face_train_error">ತರಬೇತಿ ವಿಫಲವಾಗಿದೆ: %1$s</string>
+    <string formatted="false" name="face_train_no_photos">ಯಾವುದೇ ಫೋಟೋ ಆಯ್ಕೆಯಾಗಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_no_photo_picker">ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆ ಮಾಡಲು ಆ್ಯಪ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_name_rejected">ಈ ಹೆಸರನ್ನು ಬಳಸಲಾಗುವುದಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_not_available">ಮುಖ ಗುರುತಿಸುವಿಕೆ ಪ್ರಾರಂಭವಾಗಲಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_name_missing">ಆ ಹೆಸರು ಈಗ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_not_saved">ಹೆಸರುಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ</string>
+    <string formatted="false" name="face_train_name_line_break">ಹೆಸರಿನಲ್ಲಿ ಲೈನ್ ಬ್ರೇಕ್ ಇರಬಾರದು</string>
+</resources>

@@ -1,0 +1,2128 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General terms -->
+    <string formatted="false" name="stage">Pozornica</string>
+    <string formatted="false" name="play">Pokreni</string>
+    <string formatted="false" name="settings">Podešavanja</string>
+    <string formatted="false" name="redo">Ponovi</string>
+    <string formatted="false" name="undo">Opozovi</string>
+    <string formatted="false" name="new_option">novo…</string>
+    <string formatted="false" name="edit_option">izmeni…</string>
+    <string formatted="false" name="confirm">Potvrdi</string>
+    <string formatted="false" name="ignore">Zanemari</string>
+    <string formatted="false" name="cancel">Otkaži</string>
+    <string formatted="false" name="save">Sačuvaj</string>
+    <string formatted="false" name="help">Pomoć</string>
+    <string formatted="false" name="discard">Odbaci</string>
+    <string formatted="false" name="next">Dalje</string>
+    <string formatted="false" name="ok">U redu</string>
+    <string formatted="false" name="done">Gotovo</string>
+    <string formatted="false" name="close">Zatvori</string>
+    <string formatted="false" name="assistant">Pomoćnik</string>
+    <string formatted="false" name="yes">Da</string>
+    <string formatted="false" name="no">Ne</string>
+    <string formatted="false" name="once">Jednom</string>
+    <string formatted="false" name="always">Uvek</string>
+    <string formatted="false" name="deny">Odbij</string>
+    <string formatted="false" name="do_not_show_again">NE PRIKAZUJ PONOVO</string>
+    <string formatted="false" name="accept">Prihvati</string>
+    <string formatted="false" name="decline">Odbij</string>
+    <string formatted="false" name="select_all">Izaberi sve</string>
+    <string formatted="false" name="deselect_all">Poništi izbor</string>
+    <string formatted="false" name="skip">preskoči</string>
+    <string formatted="false" name="warning">Upozorenje</string>
+    <string formatted="false" name="error">Greška</string>
+    <string formatted="false" name="loading">Učitavanje…</string>
+    <string formatted="false" name="please_wait">Sačekaj</string>
+    <string formatted="false" name="search_hint">Pretraga</string>
+    <string formatted="false" name="backpack_add">Dodaj u ranac</string>
+    <string formatted="false" name="share_website_text">share.catrobat.org</string>
+    <!-- Security warning dialog -->
+    <string formatted="false" name="security_warning_dialog_msg">Projekat koji si preuzeo u pozadini sluša tvoj glas i šalje podatke na internet. To može biti bezopasno i potrebno za ono što projekat treba da radi. Ipak, pazi da ono što govoriš dok projekat radi bude bezbedno. Ako nisi siguran, obriši preuzeti projekat. Ako si siguran da je projekat štetan, možeš ga i prijaviti na njegovoj stranici na Catrobat platformi zajednice.</string>
+    <!-- Replace Api dialog -->
+    <string formatted="false" name="api_replacement_dialog_neutral">Otpremi bez izmena</string>
+    <string formatted="false" name="api_replacement_dialog_accept">Otpremi sa zamenjenim ključevima</string>
+    <string formatted="false" name="api_replacement_dialog_warning">Projekat sadrži blokove koji pristupaju vebu, a izgleda da sadrži i API ključeve. Pogledaj %1s zašto otpremanje tih ključeva može biti opasno.</string>
+    <string formatted="false" name="api_replacement">ovde unesi API ključ</string>
+    <!-- -->
+    <!-- Login/Logout Mechanism -->
+    <string formatted="false" name="loading_check_oauth_token">Provera podataka za prijavu…</string>
+    <string formatted="false" name="loading_google_exchange_code">Razmena Google podataka za prijavu…</string>
+    <string formatted="false" name="loading_google_login">Google prijava na naš server je završena…</string>
+    <string formatted="false" name="logout_successful">Odjava je uspela</string>
+    <string formatted="false" name="degrees">stepeni</string>
+    <string formatted="false" name="background">Pozadina</string>
+    <string formatted="false" name="landscape">položeno</string>
+    <string formatted="false" name="portrait">uspravno</string>
+    <string formatted="false" name="unknown">nepoznato</string>
+    <string formatted="false" name="disconnect">Prekini vezu</string>
+    <!--  -->
+    <!-- Main Menu -->
+    <string formatted="false" name="main_menu_continue">Nastavi projekat</string>
+    <string formatted="false" name="main_menu_new">Novi projekat</string>
+    <string formatted="false" name="main_menu_programs">Projekti</string>
+    <string formatted="false" name="main_menu_help">Pomoć</string>
+    <string formatted="false" name="main_menu_web">Catrobat</string>
+    <string formatted="false" name="main_menu_upload">Otpremi projekat</string>
+    <string formatted="false" name="main_menu_play">Pokreni projekat</string>
+    <string formatted="false" name="main_menu_rate_app">Oceni nas!</string>
+    <string formatted="false" name="main_menu_terms_of_use">Uslovi korišćenja</string>
+    <string formatted="false" name="main_menu_privacy_policy">Politika privatnosti</string>
+    <string formatted="false" name="main_menu_about">O aplikaciji</string>
+    <string formatted="false" name="main_menu_login">Prijava</string>
+    <string formatted="false" name="main_menu_logout">Odjava</string>
+    <string formatted="false" name="main_menu_scratch_converter">Scratch konverter</string>
+    <string formatted="false" name="main_menu_play_store_not_installed">Prodavnica aplikacija nije pronađena</string>
+    <!--  -->
+    <!-- Marketing activity -->
+    <string formatted="false" name="marketing_created_with">Napravljeno pomoću</string>
+    <string formatted="false" name="marketing_app_details">Detalji o ovoj aplikaciji</string>
+    <string formatted="false" name="marketing_more_on_google_play">Još aplikacija u prodavnici</string>
+    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ups! Otvaranje Huawei AppGallery nije uspelo. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="google_play_store_logo">Google Play prodavnica</string>
+    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
+    <!-- NFC activity -->
+    <string formatted="false" name="nfc_activity_title">NFC oznake</string>
+    <!-- Settings activity -->
+    <string formatted="false" name="preference_title">Podešavanja</string>
+    <string formatted="false" name="preference_title_language">Jezik</string>
+    <string formatted="false" name="preference_description_language">Podesi jezik aplikacije</string>
+    <string formatted="false" name="preference_title_web_access">Pristup vebu</string>
+    <string formatted="false" name="preference_description_web_access">Izmeni da dodaš ili ukloniš pouzdane domene</string>
+    <string formatted="false" name="preference_screen_web_access_title">Izmeni pouzdane domene</string>
+    <string formatted="false" name="preference_title_ai">Proširenje veštačke inteligencije (AI)</string>
+    <string formatted="false" name="preference_description_ai">Uključi AI blokove i senzore</string>
+    <string formatted="false" name="preference_title_ai_speech_recognition">Prepoznavanje govora</string>
+    <string formatted="false" name="preference_description_ai_speech_recognition">Uključi blokove i senzore za prepoznavanje govora</string>
+    <string formatted="false" name="preference_title_ai_speech_synthetization">Sinteza govora</string>
+    <string formatted="false" name="preference_description_ai_speech_synthetization">Uključi blokove i senzore za sintezu govora</string>
+    <string formatted="false" name="preference_title_ai_face_detection">Prepoznavanje lica</string>
+    <string formatted="false" name="preference_title_ai_face_name_detection">Prepoznavanje imena po licu</string>
+    <string formatted="false" name="preference_description_ai_face_detection">Uključi blokove i senzore za prepoznavanje lica</string>
+    <string formatted="false" name="preference_description_ai_face_name_detection">Uključi blokove i senzore za prepoznavanje imena po licu</string>
+    <string formatted="false" name="preference_title_ai_pose_detection">Prepoznavanje položaja tela</string>
+    <string formatted="false" name="preference_description_ai_pose_detection">Uključi blokove i senzore za prepoznavanje položaja tela</string>
+    <string formatted="false" name="preference_title_ai_text_recognition">Prepoznavanje teksta</string>
+    <string formatted="false" name="preference_description_ai_text_recognition">Uključi blokove i senzore za prepoznavanje teksta</string>
+    <string formatted="false" name="preference_title_ai_object_recognition">Prepoznavanje predmeta</string>
+    <string formatted="false" name="preference_description_ai_object_recognition">Uključi senzore za prepoznavanje i praćenje predmeta</string>
+    <string formatted="false" name="preference_title_accessibility">Pristupačnost</string>
+    <string formatted="false" name="preference_description_accessibility">Promeni izgled aplikacije</string>
+    <string formatted="false" name="preference_title_accessibility_profiles">Profili pristupačnosti</string>
+    <string formatted="false" name="preference_title_accessibility_profile">Unapred definisani profili</string>
+    <string formatted="false" name="preference_title_accessibility_profile_headline">Profili</string>
+    <string formatted="false" name="preference_title_accessibility_predefined_profile_headline">Unapred definisani profili</string>
+    <string formatted="false" name="preference_description_accessibility_profiles">Izaberi unapred definisan profil pristupačnosti</string>
+    <string formatted="false" name="preference_title_accessibility_text_appearance">Izgled teksta</string>
+    <string formatted="false" name="preference_title_accessibility_handling">Rukovanje</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_big">Velike ikone</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons_big">Povećaj veličinu ikona.</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_high_contrast">Ikone visokog kontrasta</string>
+    <string formatted="false" name="preference_title_accessibility_Brick_icons">Ikone</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons">Prikaži ikone</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons">Dodaj ikone kategorijama i blokovima.</string>
+    <string formatted="false" name="preference_title_accessibility_high_contrast">Visoki kontrast</string>
+    <string formatted="false" name="preference_description_accessibility_high_contrast">Povećaj kontrast teksta.</string>
+    <string formatted="false" name="preference_description_accessibility_large_text">Povećaj veličinu teksta.</string>
+    <string formatted="false" name="preference_title_accessibility_large_text">Veliki tekst</string>
+    <string formatted="false" name="preference_title_accessibility_element_spacing">Veliki razmak između elemenata</string>
+    <string formatted="false" name="preference_description_accessibility_element_spacing">Povećaj razmak između elemenata u listama.</string>
+    <string formatted="false" name="preference_title_accessibility_dragndrop_delay">Kašnjenje prevlačenja</string>
+    <string formatted="false" name="preference_description_accessibility_dragndrop_delay">Kašnjenje pri prevlačenju blokova.</string>
+    <string formatted="false" name="preference_title_accessibility_beginner_bricks">Režim za početnike</string>
+    <string formatted="false" name="preference_description_accessibility_beginner_bricks">Prikaži samo jednostavne funkcije.</string>
+    <string formatted="false" name="preference_title_accessibility_font_style">Izaberi vrstu slova</string>
+    <string formatted="false" name="accessibility_font_regular">Obično</string>
+    <string formatted="false" name="accessibility_font_serif">Serif</string>
+    <string formatted="false" name="accessibility_font_dyslexic">Za disleksiju</string>
+    <string formatted="false" name="accessibility_settings_applied">Izmene su primenjene</string>
+    <string formatted="false" name="preference_access_title_profile_default">Podrazumevano</string>
+    <string formatted="false" name="preference_access_summary_profile_default">Podrazumevana podešavanja</string>
+    <string formatted="false" name="preference_access_title_profile_custom">Moj prilagođeni profil</string>
+    <string formatted="false" name="preference_access_summary_profile_custom">Moja lična podešavanja</string>
+    <string formatted="false" name="preference_access_title_profile_argus">Argus</string>
+    <string formatted="false" name="preference_access_summary_profile_argus">Visoki kontrast, dodatne ikone</string>
+    <string formatted="false" name="preference_access_title_profile_odin">Odin</string>
+    <string formatted="false" name="preference_access_summary_profile_odin">Veliki tekst, velike ikone, veliki razmak između elemenata, visoki kontrast</string>
+    <string formatted="false" name="preference_access_title_profile_fenrir">Fenrir</string>
+    <string formatted="false" name="preference_access_summary_profile_fenrir">Veliki razmak između elemenata, kašnjenje prevlačenja</string>
+    <string formatted="false" name="preference_access_title_profile_tiro">Tiro</string>
+    <string formatted="false" name="preference_access_summary_profile_tiro">Režim za početnike</string>
+    <string name="preference_dialog_use_full_features">Koristi sve funkcije</string>
+    <string name="preference_dialog_appgallery">AppGallery</string>
+    <string name="preference_dialog_google_play">Google Play</string>
+    <string name="preference_lego_dialog_text">Da bi koristio sve funkcije proširenja Lego Mindstorms, koristi Catrobat aplikaciju Mindstorms Code EV3 NXT.</string>
+    <string name="preference_embroidery_dialog_text">Da bi koristio sve funkcije proširenja za vez, koristi Catrobat aplikaciju Embroidery Designer.</string>
+    <string name="preference_phiro_dialog_text">Da bi koristio sve funkcije proširenja za Phiro robote, koristi Catrobat aplikaciju Phiro Code.</string>
+    <!-- Lego/Drone/Raspi/Chromecast/Embroidery -->
+    <string formatted="false" name="preference_title_enable_quadcopter_bricks">Proširenje Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_description_quadcopter_bricks">Dozvoli aplikaciji da upravlja kvadrokopterima Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_title_enable_jumpingsumo_bricks">Proširenje Parrot Jumping Sumo</string>
+    <string formatted="false" name="preference_description_jumpingsumo_bricks">Dozvoli aplikaciji da upravlja robotima Parrot Jumping Sumo</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_nxt_bricks">Proširenje Lego Mindstorms NXT</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_ev3_bricks">Proširenje Lego Mindstorms EV3</string>
+    <string formatted="false" name="preference_description_mindstorms_nxt_bricks">Dozvoli aplikaciji da upravlja robotima Lego Mindstorms NXT</string>
+    <string formatted="false" name="preference_description_mindstorms_ev3_bricks">Dozvoli aplikaciji da upravlja robotima Lego Mindstorms EV3</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors">Lego NXT senzori</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors">Lego EV3 senzori</string>
+    <string formatted="false" name="preference_title_drone_config_properties">Konfiguracija za Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_title_enable_phiro_bricks">Proširenje RobotixEdu Phiro</string>
+    <string formatted="false" name="preference_description_phiro_bricks">Dozvoli aplikaciji da upravlja RobotixEdu Phiro robotima</string>
+    <string formatted="false" name="preference_title_enable_arduino_bricks">Proširenje Arduino</string>
+    <string formatted="false" name="preference_description_arduino_bricks">Dozvoli aplikaciji da upravlja Arduino pločama</string>
+    <string formatted="false" name="preference_title_enable_embroidery_bricks">Proširenje za vez</string>
+    <string formatted="false" name="preference_description_embroidery_bricks">Pravi šare za mašine za vez</string>
+    <string formatted="false" name="preference_title_cast_feature_globally_enabled">Proširenje Chromecast</string>
+    <string formatted="false" name="preference_description_cast_feature_globally_enabled">Prikaži dugme za prebacivanje i omogući projekte za prebacivanje</string>
+    <string formatted="false" name="preference_title_enable_plot_bricks">Proširenje za crtanje i laser</string>
+    <string formatted="false" name="preference_description_plot_bricks">Pravi šare za plotere i mašine za lasersko sečenje</string>
+    <string formatted="false" name="preference_title_enable_nfc_bricks">Proširenje NFC (komunikacija kratkog dometa)</string>
+    <string formatted="false" name="preference_description_nfc_bricks">Dozvoli aplikaciji da koristi NFC oznake u projektima</string>
+    <string formatted="false" name="preference_title_enable_crash_reports">Slanje anonimnih izveštaja o padu</string>
+    <string formatted="false" name="preference_description_crash_reports">Dozvoli aplikaciji da automatski šalje izveštaje o padu</string>
+    <!-- -->
+    <string formatted="false" name="preference_title_enable_raspi_bricks">Proširenje Raspberry Pi</string>
+    <string formatted="false" name="preference_description_raspi_bricks">Dozvoli aplikaciji da upravlja Raspberry Pi računarima</string>
+    <string formatted="false" name="preference_raspi_enable_bricks">Uključi blokove i senzore</string>
+    <string formatted="false" name="preference_raspi_help">Pomoć / prvi koraci</string>
+    <string formatted="false" name="preference_raspi_help_summary">Potraži pomoć za podešavanje veze</string>
+    <string formatted="false" name="preference_raspi_host">IP adresa / ime hosta za Raspberry Pi</string>
+    <string formatted="false" name="preference_raspi_port">Port za Raspberry Pi</string>
+    <!--  -->
+    <string formatted="false" name="preference_title_multiplayer_variables_enabled">Proširenje za više igrača</string>
+    <string formatted="false" name="preference_description_multiplayer_variables_enabled">Dozvoli aplikaciji da koristi promenljive za više igrača koje se dele preko Bluetooth-a</string>
+    <string formatted="false" name="preference_title_enable_test_bricks">Proširenje za testiranje</string>
+    <string formatted="false" name="preference_description_test_bricks">Omogućava pravljenje testova</string>
+    <!-- Scratch Converter activity -->
+    <string formatted="false" name="beta">BETA</string>
+    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ups! Izgleda da je projekat nestao ili si možda izgubio pristup njemu.</string>
+    <string formatted="false" name="error_scratch_project_data_not_available">Ups! Izgleda da neki delovi projekta nedostaju. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="error_request_timeout">Ups! Naš server nije odgovorio na vreme. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="error_scratch_program_conversion_failed">Ups! Konvertovanje projekta nije uspelo. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ups! Konvertovanje projekta %1$s nije uspelo. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="error_scratch_converter_outdated_app_version">Tvoja verzija ove aplikacije je zastarela. Naš Scratch konverter radi samo sa najnovijom verzijom. Ažuriraj aplikaciju.</string>
+    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Ne mogu da otvorim ovaj Scratch projekat. Izgleda da si otkazao konvertovanje/preuzimanje Scratch projekta ili si u međuvremenu preimenovao/obrisao projekat.</string>
+    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Još ne možeš da otvoriš projekat. Sačekaj da se preuzme.</string>
+    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Još ne možeš da otvoriš projekat. Prvo ga preuzmi, a zatim ga otvori.</string>
+    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Ne mogu da konvertujem %1$s. Izgleda da je ovo stari Scratch projekat iz vremena pre %2$s. Pokušaj sa nekim drugim.</string>
+    <plurals name="error_cannot_convert_more_than_x_programs">
+        <item quantity="one">Ne možeš istovremeno da konvertuješ više od %d projekta. Prvo sačekaj da se tekuća konvertovanja završe.</item>
+        <item quantity="few">Ne možeš istovremeno da konvertuješ više od %d projekta. Prvo sačekaj da se tekuća konvertovanja završe.</item>
+        <item quantity="other">Ne možeš istovremeno da konvertuješ više od %d projekata. Prvo sačekaj da se tekuća konvertovanja završe.</item>
+    </plurals>
+    <string formatted="false" name="error_cannot_open_failed_scratch_program">Ne možeš da otvoriš projekat jer nije ispravno konvertovan. Pokušaj ponovo da ga konvertuješ.</string>
+    <string formatted="false" name="search_failed">Ništa nije pronađeno. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="connection_lost_or_closed_by_server">Veza sa serverom je prekinuta.</string>
+    <string formatted="false" name="connection_failed">Trenutno ne možemo da te povežemo sa serverom. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="authentication_failed">Izgleda da postoji problem sa tvojom vezom sa uslugom. Obrati se Catrobat timu.</string>
+    <plurals name="scratch_conversion_scheduled_x">
+        <item quantity="one">Dodat je %d Scratch projekat u red čekanja…</item>
+        <item quantity="few">Dodata su %d Scratch projekta u red čekanja…</item>
+        <item quantity="other">Dodato je %d Scratch projekata u red čekanja…</item>
+    </plurals>
+    <string formatted="false" name="scratch_conversion_started">Konvertovanje Scratch projekta je počelo…</string>
+    <string formatted="false" name="convert">Konvertuj</string>
+    <string formatted="false" name="converting">Konvertovanje…</string>
+    <string formatted="false" name="status_scheduled">Zakazano</string>
+    <string formatted="false" name="status_waiting_for_worker">Traži se slobodan server za obradu… Sačekaj…</string>
+    <string formatted="false" name="status_started">Počelo…</string>
+    <string formatted="false" name="status_conversion_finished">Konvertovanje je završeno</string>
+    <plurals name="status_in_progress_x_jobs">
+        <item quantity="one">U toku: %d zadatak</item>
+        <item quantity="few">U toku: %d zadatka</item>
+        <item quantity="other">U toku: %d zadataka</item>
+    </plurals>
+    <plurals name="status_completed_x_jobs">
+        <item quantity="one">Završeno: %d zadatak</item>
+        <item quantity="few">Završeno: %d zadatka</item>
+        <item quantity="other">Završeno: %d zadataka</item>
+    </plurals>
+    <string formatted="false" name="status_conversion_failed">Konvertovanje nije uspelo!</string>
+    <string formatted="false" name="status_downloading">Preuzimanje…</string>
+    <string formatted="false" name="status_download_finished">Preuzimanje je završeno.</string>
+    <string formatted="false" name="status_download_canceled">Preuzimanje je otkazano!</string>
+    <string formatted="false" name="scratch_programs_in_progress_title">U toku</string>
+    <string formatted="false" name="scratch_programs_finished_title">Konvertovani projekti</string>
+    <string formatted="false" name="by_x">autor: %1$s</string>
+    <string formatted="false" name="warning_program_visibility">UPOZORENJE:\nIzgleda da je ovo privatni projekat. Možeš pokušati da ga konvertuješ, ali možda neće raditi.</string>
+    <string formatted="false" name="instructions">Uputstva</string>
+    <string formatted="false" name="notes_and_credits">Napomene i zasluge</string>
+    <string formatted="false" name="shared_at_x">Podeljeno: %1$s</string>
+    <string formatted="false" name="modified_at_x">Izmenjeno: %1$s</string>
+    <string formatted="false" name="remixes">Remiksi</string>
+    <!--  -->
+    <string formatted="false" name="author">Autor:</string>
+    <string formatted="false" name="screen_size">Veličina pozornice:</string>
+    <string formatted="false" name="mode">Režim:</string>
+    <string formatted="false" name="remix_of">Remiks projekta:</string>
+    <string formatted="false" name="description_hint">Dodirni da dodaš opis</string>
+    <string formatted="false" name="notes_and_credits_hint">Dodirni da dodaš napomene i zasluge</string>
+    <!-- ScratchReconvertDialog Strings -->
+    <string formatted="false" name="reconvert_text">Ovaj projekat si konvertovao pre %1$s.</string>
+    <plurals name="minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuta</item>
+        <item quantity="other">%d minuta</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d sata</item>
+        <item quantity="few">%d sata</item>
+        <item quantity="other">%d sati</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d dana</item>
+        <item quantity="few">%d dana</item>
+        <item quantity="other">%d dana</item>
+    </plurals>
+    <string formatted="false" name="reconvert_dialog_download">Ponovo preuzmi projekat</string>
+    <string formatted="false" name="reconvert_dialog_reconvert">Ponovo konvertuj projekat</string>
+    <!--  -->
+    <!-- ERRORS -->
+    <!-- Terms of Use and Service Error -->
+    <string formatted="false" name="declined_terms_of_use_and_service_alert">Da bi koristio našu aplikaciju, moraš da prihvatiš naše uslove korišćenja. Ako to ne želiš, možeš da koristiš naše besplatne veb-usluge na</string>
+    <string formatted="false" name="wtf_error">Došlo je do neočekivane greške: ne mogu da vratim primer projekta.</string>
+    <!-- Project Handling Errors -->
+    <string formatted="false" name="error_copy_project">Došlo je do greške pri kopiranju projekta</string>
+    <!-- Dialog Errors -->
+    <string formatted="false" name="name_already_exists">Ovo ime se već koristi. Izaberi neko drugo.</string>
+    <string formatted="false" name="name_consists_of_spaces_only">U polje si uneo samo razmake. Unesi tekst sa slovima, brojevima ili drugim posebnim znakovima.</string>
+    <string formatted="false" name="name_empty">Unesi tekst</string>
+    <!-- Recycler View -->
+    <string formatted="false" name="am_empty_list">Na ovoj listi još nema stavki. Prvo dodaj neku.</string>
+    <string formatted="false" name="reject_import">Lik ili objekat nije mogao da se doda.</string>
+    <string formatted="false" name="am_merge_error">Spajanje nije obavljeno. Za spajanje moraš da izabereš tačno 2 projekta.</string>
+    <string formatted="false" name="am_backpack">Spakuj</string>
+    <string formatted="false" name="am_unpack">Raspakuj</string>
+    <string formatted="false" name="am_copy">Kopiraj</string>
+    <string formatted="false" name="am_delete">Obriši</string>
+    <string formatted="false" name="am_rename">Preimenuj</string>
+    <string formatted="false" name="am_convert">Konvertuj</string>
+    <string formatted="false" name="am_merge">Spoji</string>
+    <string formatted="false" name="dialog_confirm_delete">Ovo ne možeš da opozoveš!</string>
+    <string formatted="false" name="list_headline_sprites">Likovi i objekti</string>
+    <!-- Options Menu Options -->
+    <string formatted="false" name="backpack">Ranac</string>
+    <string formatted="false" name="copy">Kopiraj</string>
+    <string formatted="false" name="delete">Obriši</string>
+    <string formatted="false" name="rename">Preimenuj</string>
+    <string formatted="false" name="merge">Spoji</string>
+    <string formatted="false" name="show_details">Prikaži detalje</string>
+    <string formatted="false" name="hide_details">Sakrij detalje</string>
+    <string formatted="false" name="project_options">Opcije projekta</string>
+    <string formatted="false" name="from_local">Dodaj sa uređaja</string>
+    <string formatted="false" name="sort_projects">Sortiraj</string>
+    <string formatted="false" name="unsort_projects">Poništi sortiranje</string>
+    <string formatted="false" name="import_from_project">Izaberi projekat iz kog uvoziš</string>
+    <!-- New Dialog Titles -->
+    <string formatted="false" name="new_scene_dialog">Nova scena</string>
+    <!-- Delete Dialog Titles -->
+    <plurals name="delete_projects">
+        <item quantity="one">Obrisati ovaj projekat?</item>
+        <item quantity="few">Obrisati ove projekte?</item>
+        <item quantity="other">Obrisati ove projekte?</item>
+    </plurals>
+    <plurals name="delete_scenes">
+        <item quantity="one">Obrisati ovu scenu?</item>
+        <item quantity="few">Obrisati ove scene?</item>
+        <item quantity="other">Obrisati ove scene?</item>
+    </plurals>
+    <plurals name="delete_sprites">
+        <item quantity="one">Obrisati ovaj lik ili objekat?</item>
+        <item quantity="few">Obrisati ove likove ili objekte?</item>
+        <item quantity="other">Obrisati ove likove ili objekte?</item>
+    </plurals>
+    <plurals name="delete_looks">
+        <item quantity="one">Obrisati ovaj izgled?</item>
+        <item quantity="few">Obrisati ove izglede?</item>
+        <item quantity="other">Obrisati ove izglede?</item>
+    </plurals>
+    <plurals name="delete_sounds">
+        <item quantity="one">Obrisati ovaj zvuk?</item>
+        <item quantity="few">Obrisati ove zvukove?</item>
+        <item quantity="other">Obrisati ove zvukove?</item>
+    </plurals>
+    <plurals name="delete_nfc_tags">
+        <item quantity="one">Obrisati ovu oznaku?</item>
+        <item quantity="few">Obrisati ove oznake?</item>
+        <item quantity="other">Obrisati ove oznake?</item>
+    </plurals>
+    <plurals name="delete_scripts">
+        <item quantity="one">Obrisati ovu skriptu?</item>
+        <item quantity="few">Obrisati ove skripte?</item>
+        <item quantity="other">Obrisati ove skripte?</item>
+    </plurals>
+    <!-- Dialog Labels -->
+    <string formatted="false" name="project_name_label">Ime projekta</string>
+    <string formatted="false" name="scene_name_label">Ime scene</string>
+    <string formatted="false" name="sprite_name_label">Ime lika ili objekta</string>
+    <string formatted="false" name="sprite_group_name_label">Ime grupe</string>
+    <string formatted="false" name="script_group_label">Ime grupe skripti</string>
+    <string formatted="false" name="look_name_label">Ime izgleda</string>
+    <string formatted="false" name="sound_name_label">Ime zvuka</string>
+    <string formatted="false" name="nfc_tag_name_label">Ime NFC oznake</string>
+    <string formatted="false" name="string_label">Tekst</string>
+    <string formatted="false" name="data_label">Ime</string>
+    <string formatted="false" name="keyword_label">Pretraga</string>
+    <string formatted="false" name="html_label">Unesi HTML tekst</string>
+    <string formatted="false" name="Image_format_not_supported">Format slike nije podržan</string>
+    <string formatted="false" name="import_conflicting_variables">Lik ili objekat nije mogao da se doda.</string>
+    <string formatted="false" name="import_conflicting_variables_reason">Razlog je to što su sledeća imena promenljivih ili lista u sukobu: koriste se za sve likove i objekte, a isto ime se koristi i za samo jedan lik ili objekat:</string>
+    <string formatted="false" name="import_conflicting_variables_try_again">Preimenuj jednu od ovih promenljivih ili lista i pokušaj ponovo.</string>
+    <!-- Details -->
+    <string formatted="false" name="project_details">Poslednji pristup: %s, veličina: %s</string>
+    <string formatted="false" name="last_access_today">danas, %s</string>
+    <string formatted="false" name="scene_details">Likovi i objekti: %d, izgledi: %d, zvukovi: %d</string>
+    <string formatted="false" name="sprite_details">Blokovi: %d, izgledi: %d, zvukovi: %d</string>
+    <string formatted="false" name="look_details">Rezolucija: %s, veličina: %s</string>
+    <string formatted="false" name="sound_duration">Trajanje: %s</string>
+    <string formatted="false" name="sound_details">Trajanje: %s, veličina: %s</string>
+    <!--  -->
+    <!-- Rename Dialog Titles -->
+    <string formatted="false" name="rename_project">Preimenuj projekat</string>
+    <string formatted="false" name="rename_scene_dialog">Preimenuj scenu</string>
+    <string formatted="false" name="rename_sprite_dialog">Preimenuj lik ili objekat</string>
+    <string formatted="false" name="rename_look_dialog">Preimenuj izgled</string>
+    <string formatted="false" name="rename_sound_dialog">Preimenuj zvuk</string>
+    <string formatted="false" name="rename_nfctag_dialog">Preimenuj NFC oznaku</string>
+    <string formatted="false" name="rename_data_dialog">Preimenuj</string>
+    <!-- New Script Group Dialog -->
+    <string formatted="false" name="new_group">Nova grupa</string>
+    <string formatted="false" name="default_group_name">Grupa</string>
+    <!-- New Scene Menu -->
+    <string formatted="false" name="new_scene">Nova scena</string>
+    <!-- Action Toasts -->
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_empty">Ranac je prazan. Nema šta da se raspakuje.</string>
+    <plurals name="packed_scenes">
+        <item quantity="one">U ranac je spakovana %d scena.</item>
+        <item quantity="few">U ranac su spakovane %d scene.</item>
+        <item quantity="other">U ranac je spakovano %d scena.</item>
+    </plurals>
+    <plurals name="packed_sprites">
+        <item quantity="one">U ranac je spakovan %d lik ili objekat.</item>
+        <item quantity="few">U ranac su spakovana %d lika ili objekta.</item>
+        <item quantity="other">U ranac je spakovano %d likova ili objekata.</item>
+    </plurals>
+    <plurals name="packed_looks">
+        <item quantity="one">U ranac je spakovan %d izgled.</item>
+        <item quantity="few">U ranac su spakovana %d izgleda.</item>
+        <item quantity="other">U ranac je spakovano %d izgleda.</item>
+    </plurals>
+    <plurals name="packed_sounds">
+        <item quantity="one">U ranac je spakovan %d zvuk.</item>
+        <item quantity="few">U ranac su spakovana %d zvuka.</item>
+        <item quantity="other">U ranac je spakovano %d zvukova.</item>
+    </plurals>
+    <string formatted="false" name="packed_script_group">U ranac je spakovana jedna grupa skripti.</string>
+    <!-- Unpack -->
+    <plurals name="unpacked_scenes">
+        <item quantity="one">Raspakovana je %d scena.</item>
+        <item quantity="few">Raspakovane su %d scene.</item>
+        <item quantity="other">Raspakovano je %d scena.</item>
+    </plurals>
+    <plurals name="unpacked_sprites">
+        <item quantity="one">Raspakovan je %d lik ili objekat.</item>
+        <item quantity="few">Raspakovana su %d lika ili objekta.</item>
+        <item quantity="other">Raspakovano je %d likova ili objekata.</item>
+    </plurals>
+    <plurals name="unpacked_looks">
+        <item quantity="one">Raspakovan je %d izgled.</item>
+        <item quantity="few">Raspakovana su %d izgleda.</item>
+        <item quantity="other">Raspakovano je %d izgleda.</item>
+    </plurals>
+    <plurals name="unpacked_sounds">
+        <item quantity="one">Raspakovan je %d zvuk.</item>
+        <item quantity="few">Raspakovana su %d zvuka.</item>
+        <item quantity="other">Raspakovano je %d zvukova.</item>
+    </plurals>
+    <plurals name="unpacked_scripts">
+        <item quantity="one">Raspakovana je %d skripta.</item>
+        <item quantity="few">Raspakovane su %d skripte.</item>
+        <item quantity="other">Raspakovano je %d skripti.</item>
+    </plurals>
+    <!-- Copy -->
+    <plurals name="copied_scenes">
+        <item quantity="one">Kopirana je %d scena.</item>
+        <item quantity="few">Kopirane su %d scene.</item>
+        <item quantity="other">Kopirano je %d scena.</item>
+    </plurals>
+    <plurals name="copied_sprites">
+        <item quantity="one">Kopiran je %d lik ili objekat.</item>
+        <item quantity="few">Kopirana su %d lika ili objekta.</item>
+        <item quantity="other">Kopirano je %d likova ili objekata.</item>
+    </plurals>
+    <plurals name="copied_looks">
+        <item quantity="one">Kopiran je %d izgled.</item>
+        <item quantity="few">Kopirana su %d izgleda.</item>
+        <item quantity="other">Kopirano je %d izgleda.</item>
+    </plurals>
+    <plurals name="copied_sounds">
+        <item quantity="one">Kopiran je %d zvuk.</item>
+        <item quantity="few">Kopirana su %d zvuka.</item>
+        <item quantity="other">Kopirano je %d zvukova.</item>
+    </plurals>
+    <plurals name="copied_nfc_tags">
+        <item quantity="one">Kopirana je %d NFC oznaka.</item>
+        <item quantity="few">Kopirane su %d NFC oznake.</item>
+        <item quantity="other">Kopirano je %d NFC oznaka.</item>
+    </plurals>
+    <!-- Delete -->
+    <plurals name="deleted_projects">
+        <item quantity="one">Obrisan je %d projekat.</item>
+        <item quantity="few">Obrisana su %d projekta.</item>
+        <item quantity="other">Obrisano je %d projekata.</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="one">Obrisana je %d scena.</item>
+        <item quantity="few">Obrisane su %d scene.</item>
+        <item quantity="other">Obrisano je %d scena.</item>
+    </plurals>
+    <plurals name="deleted_sprites">
+        <item quantity="one">Obrisan je %d lik ili objekat.</item>
+        <item quantity="few">Obrisana su %d lika ili objekta.</item>
+        <item quantity="other">Obrisano je %d likova ili objekata.</item>
+    </plurals>
+    <plurals name="deleted_looks">
+        <item quantity="one">Obrisan je %d izgled.</item>
+        <item quantity="few">Obrisana su %d izgleda.</item>
+        <item quantity="other">Obrisano je %d izgleda.</item>
+    </plurals>
+    <plurals name="deleted_sounds">
+        <item quantity="one">Obrisan je %d zvuk.</item>
+        <item quantity="few">Obrisana su %d zvuka.</item>
+        <item quantity="other">Obrisano je %d zvukova.</item>
+    </plurals>
+    <plurals name="deleted_nfc_tags">
+        <item quantity="one">Obrisana je %d NFC oznaka.</item>
+        <item quantity="few">Obrisane su %d NFC oznake.</item>
+        <item quantity="other">Obrisano je %d NFC oznaka.</item>
+    </plurals>
+    <plurals name="deleted_scripts">
+        <item quantity="one">Obrisana je %d skripta.</item>
+        <item quantity="few">Obrisane su %d skripte.</item>
+        <item quantity="other">Obrisano je %d skripti.</item>
+    </plurals>
+    <plurals name="deleted_Items">
+        <item quantity="one">Obrisana je %d stavka.</item>
+        <item quantity="few">Obrisane su %d stavke.</item>
+        <item quantity="other">Obrisano je %d stavki.</item>
+    </plurals>
+    <!-- Imported -->
+    <plurals name="imported_projects">
+        <item quantity="one">Uvezen je %d projekat.</item>
+        <item quantity="few">Uvezena su %d projekta.</item>
+        <item quantity="other">Uvezeno je %d projekata.</item>
+    </plurals>
+    <!-- Renamed -->
+    <string formatted="false" name="renamed_project">Projekat je preimenovan</string>
+    <!--  -->
+    <!-- ProjectListActivity and ProjectListFragment -->
+    <string formatted="false" name="project_list_title">Projekti</string>
+    <string formatted="false" name="last_used">Poslednji pristup:</string>
+    <string formatted="false" name="size">Veličina:</string>
+    <string formatted="false" name="description">Opis:</string>
+    <string formatted="false" name="set_description">Postavi opis</string>
+    <string formatted="false" name="notes_and_credits_title">Napomene i zasluge:</string>
+    <string formatted="false" name="set_notes_and_credits">Postavi napomene i zasluge</string>
+    <string formatted="false" name="details_date_today">Danas</string>
+    <string formatted="false" name="import_project">Uvezi projekat</string>
+    <string formatted="false" name="export_project">Izvezi projekat</string>
+    <string formatted="false" name="error_import_project">Došlo je do greške pri uvozu projekata.</string>
+    <string formatted="false" name="no_projects_selected">Nijedan projekat nije izabran za uvoz</string>
+    <string formatted="false" name="only_select_catrobat_files">Izaberi samo datoteke projekata</string>
+    <string formatted="false" name="error_no_files_found">Nije pronađena nijedna datoteka projekta.</string>
+    <string formatted="false" name="import_sprite_from_project_launcher">Uvezi objekat iz projekta na uređaju</string>
+    <!-- ProjectOptionsFragment -->
+    <string formatted="false" name="project_options_description">Opis</string>
+    <string formatted="false" name="project_options_notes_and_credits">Napomene i zasluge</string>
+    <string formatted="false" name="project_options_tags">Oznake</string>
+    <string formatted="false" name="project_options_aspect_ratio">Zadrži izvorni odnos širine i visine</string>
+    <string formatted="false" name="project_options_more_details">Svojstva projekta</string>
+    <string formatted="false" name="project_options_delete_project">Obriši projekat</string>
+    <!-- ScriptListFragment -->
+    <string formatted="false" name="fragment_script_text_description">Dodirni „+“ da dodaš skripte</string>
+    <!--  -->
+    <!-- SpriteListFragment -->
+    <string formatted="false" name="fragment_sprite_text_description">Dodirni „+“ da dodaš likove ili objekte</string>
+    <string formatted="false" name="default_sprite_name">Moj lik ili objekat</string>
+    <!--  -->
+    <!-- LookListFragment -->
+    <string formatted="false" name="fragment_look_text_description">Dodirni „+“ da dodaš izglede</string>
+    <string formatted="false" name="select_look_from_gallery">Izaberi sliku</string>
+    <string formatted="false" name="select_look_from_camera">Izaberi fotografiju</string>
+    <!--  -->
+    <!-- SoundListFragment -->
+    <string formatted="false" name="fragment_sound_text_description">Dodirni „+“ da dodaš zvukove</string>
+    <string formatted="false" name="sound_select_source">Izaberi zvuk</string>
+    <!--  -->
+    <!-- NfcTagListFragment -->
+    <string formatted="false" name="fragment_nfctag_text_description">Skeniraj NFC oznake da bi ih dodao</string>
+    <string formatted="false" name="ndef_record_label">kao vrstu zapisa</string>
+    <string formatted="false" name="brick_set_nfc_tag">Sačekaj sledeću NFC oznaku i upiši</string>
+    <string formatted="false" name="brick_set_nfc_tag_default_value">www.catrobat.org</string>
+    <string formatted="false" name="default_tag_name">NFC oznaka</string>
+    <string formatted="false" name="tnf_empty">Prazno</string>
+    <string formatted="false" name="tnf_external_type">Spoljni tip</string>
+    <string formatted="false" name="tnf_mime_media">Tekst</string>
+    <string formatted="false" name="tnf_well_known_http">HTTP</string>
+    <string formatted="false" name="tnf_well_known_https">HTTPS</string>
+    <string formatted="false" name="tnf_well_known_tel">Broj telefona</string>
+    <string formatted="false" name="tnf_well_known_sms">SMS</string>
+    <string formatted="false" name="tnf_well_known_mailto">E-pošta</string>
+    <!--  -->
+    <!-- DataListFragment -->
+    <string formatted="false" name="multiplayer_vars_headline">Promenljive za povezane uređaje</string>
+    <string formatted="false" name="global_vars_headline">Promenljive za sve likove i objekte</string>
+    <string formatted="false" name="local_vars_headline">Promenljive samo za ovaj lik ili objekat</string>
+    <string formatted="false" name="global_lists_headline">Liste za sve likove i objekte</string>
+    <string formatted="false" name="local_lists_headline">Liste samo za ovaj lik ili objekat</string>
+    <string formatted="false" name="fragment_data_text_description">Dodirni „+“ da dodaš\npromenljive ili liste</string>
+    <plurals name="user_defined_brick_input_headline">
+        <item quantity="one">Ulaz za ovaj blok</item>
+        <item quantity="few">Ulazi za ovaj blok</item>
+        <item quantity="other">Ulazi za ovaj blok</item>
+    </plurals>
+    <!-- NewDataDialog -->
+    <string formatted="false" name="new_data_for_all_sprites">Za sve likove, objekte i klonove u svim scenama</string>
+    <string formatted="false" name="new_data_for_this_sprite_only">Samo za ovaj lik ili objekat, ili jedan od njegovih klonova</string>
+    <string formatted="false" name="new_data_for_connected_devices">Za sve likove, objekte i klonove u svim scenama projekata na povezanim uređajima za više igrača</string>
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_title">Tvoj ranac</string>
+    <string formatted="false" name="actor_object_title">Likovi i objekti</string>
+    <string formatted="false" name="pack">Spakuj</string>
+    <string formatted="false" name="unpack">Raspakuj</string>
+    <!--  -->
+    <!-- NewProjectDialog -->
+    <string name="new_project_title">Napravi projekat</string>
+    <string formatted="false" name="new_project_dialog_example_project">Primer projekta</string>
+    <string name="new_project_dialog_portrait">Uspravno</string>
+    <string name="new_project_dialog_landscape">Položeno</string>
+    <string name="new_project_dialog_cast">Prebacivanje</string>
+    <!--  -->
+    <!-- NewMergedProjectDialog -->
+    <string formatted="false" name="new_merge_project_dialog_title">Spojeni projekat</string>
+    <string formatted="false" name="merging_project_text">Ova dva projekta još ne mogu da se spoje</string>
+    <!--  -->
+    <!-- NewSpriteDialog -->
+    <string formatted="false" name="new_sprite_dialog_title">Novi lik ili objekat</string>
+    <!--  -->
+    <!-- NewLookDialog -->
+    <string formatted="false" name="new_look_dialog_title">Dodaj izgled</string>
+    <string formatted="false" name="add_look_from_camera">Kamera</string>
+    <string formatted="false" name="add_look_object_library">Biblioteka</string>
+    <string formatted="false" name="add_look_draw_new_image">Nacrtaj</string>
+    <string formatted="false" name="add_look_choose_image">Galerija</string>
+    <string formatted="false" name="add_look_media_library">Izgledi</string>
+    <string formatted="false" name="add_look_from_local_project">Projekti na uređaju</string>
+    <string name="add_look_empty_object">Prazan objekat</string>
+    <string name="add_look_actors_and_object">Likovi i objekti na uređaju</string>
+    <!--  -->
+    <!-- NewSoundDialog -->
+    <string formatted="false" name="new_sound_dialog_title">Dodaj zvuk</string>
+    <string formatted="false" name="add_sound_from_recorder">Snimi zvuk</string>
+    <string formatted="false" name="add_sound_choose_file">Izaberi datoteku</string>
+    <string formatted="false" name="add_sound_music">Kompozitor muzike</string>
+    <string formatted="false" name="add_sound_choose_sound">Zvukovi</string>
+    <!-- NotePickerDialog -->
+    <string formatted="false" name="note_picker_title">Izbor note</string>
+    <!--  -->
+    <!-- Rating Dialog -->
+    <string formatted="false" name="rating_dialog_title">Oceni aplikaciju</string>
+    <string formatted="false" name="rating_google_play_dialog_text">Ako ti se sviđa ova aplikacija, oceni nas u prodavnici aplikacija.</string>
+    <string formatted="false" name="rating_dialog_rate_now">Sada</string>
+    <string formatted="false" name="rating_dialog_rate_later">Kasnije</string>
+    <string formatted="false" name="rating_dialog_rate_never">Nikad</string>
+    <!--  -->
+    <!-- Terms of Use Dialog -->
+    <string formatted="false" name="dialog_terms_of_use_title">Uslovi korišćenja</string>
+    <string formatted="false" name="dialog_terms_of_use_info">Da bi smeo da koristiš aplikacije i druge usluge projekta Catrobat, moraš da prihvatiš naše uslove korišćenja. Kada koristiš naše aplikacije i druge usluge, moraš dosledno da poštuješ te uslove. Tačan tekst uslova naći ćeš na linku ispod.\n</string>
+    <string formatted="false" name="dialog_terms_of_use_link_text">Uslovi korišćenja</string>
+    <!--  -->
+    <!-- Privacy Policy -->
+    <string formatted="false" name="disclaimer_privacy_police_header_headline">Dobro došao!</string>
+    <string formatted="false" name="disclaimer_privacy_policy_header">Da bi koristio ovu aplikaciju, prihvati našu</string>
+    <!-- -->
+    <!-- About Dialog -->
+    <string formatted="false" name="dialog_about_title">O aplikaciji</string>
+    <string formatted="false" name="dialog_about_license_info">Ova aplikacija nudi okruženje za programiranje i interpreter za vizuelni programski jezik Catrobat.\n Izvorni kod ove aplikacije uglavnom je licenciran pod licencom GNU AGPL v3. Više detalja o licenci naći ćeš na linku ispod.\n</string>
+    <string formatted="false" name="dialog_about_license_link_text">Licenca izvornog koda</string>
+    <string formatted="false" name="dialog_about_catrobat_link_text">O projektu Catrobat</string>
+    <string formatted="false" name="dialog_about_catrobat_language_version">Verzija jezika Catrobat</string>
+    <string formatted="false" name="dialog_about_version">verzija:</string>
+    <!--  -->
+    <!-- NetworkAlertDialog -->
+    <string formatted="false" name="error_no_network_title">Nema mreže</string>
+    <!-- UploadProjectDialog -->
+    <string formatted="false" name="upload_project_dialog_title">Otpremi projekat</string>
+    <string formatted="false" name="upload_description">Opis:</string>
+    <string formatted="false" name="upload_notes_and_credits">Napomene i zasluge:</string>
+    <string formatted="false" name="upload_notes_and_credits_explanation">Kako si napravio ovaj projekat? Da li si koristio ideje, skripte ili slike drugih ljudi? Zahvali im se ovde.</string>
+    <string formatted="false" name="upload_tag_dialog_title">Izaberi najviše tri kategorije</string>
+    <string formatted="false" name="upload_tags_maximum_error">Ne možeš da izabereš više od 3 oznake.</string>
+    <!-- Save Project to External Storage -->
+    <string formatted="false" name="save_to_external_storage_button">Izvezi projekat</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_pending">Čuvanje projekta u spoljnu memoriju.</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_open">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_open">"Projekat je sačuvan u %1$s"</string>
+    <string formatted="false" name="save_project_to_external_storage_io_exception_message">Čuvanje projekta nije uspelo, nema dovoljno memorije!</string>
+    <!--  -->
+    <!-- SoundRecorderActivity -->
+    <string formatted="false" name="soundrecorder_name">Snimač zvuka</string>
+    <string formatted="false" name="soundrecorder_error">Snimanje zvuka nije uspelo</string>
+    <string formatted="false" name="soundrecorder_recorded_filename">snimak</string>
+    <string formatted="false" name="soundrecorder_text_view">Dodirni ikonu iznad da započneš i zaustaviš snimanje.</string>
+    <!--  -->
+    <!-- Brick context dialog -->
+    <string formatted="false" name="brick_context_dialog_move_brick">Pomeri blok</string>
+    <string formatted="false" name="brick_context_dialog_move_script">Pomeri skriptu</string>
+    <string formatted="false" name="brick_context_dialog_move_definition">Pomeri ovu definiciju</string>
+    <string formatted="false" name="brick_context_dialog_delete_brick">Obriši blok</string>
+    <string formatted="false" name="brick_context_dialog_copy_brick">Kopiraj blok</string>
+    <string formatted="false" name="brick_context_dialog_copy_script">Kopiraj skriptu</string>
+    <string formatted="false" name="brick_context_dialog_formula_edit_brick">Izmeni formulu</string>
+    <string formatted="false" name="brick_context_dialog_delete_script">Obriši skriptu</string>
+    <string formatted="false" name="brick_context_dialog_delete_definition">Obriši ovu definiciju</string>
+    <string formatted="false" name="brick_context_dialog_comment_in">Uključi blok</string>
+    <string formatted="false" name="brick_context_dialog_comment_out">Isključi blok</string>
+    <string formatted="false" name="brick_context_dialog_highlight_brick_parts">Istakni delove bloka</string>
+    <string formatted="false" name="brick_context_dialog_comment_in_script">Uključi skriptu</string>
+    <string formatted="false" name="brick_context_dialog_comment_out_script">Isključi skriptu</string>
+    <string formatted="false" name="brick_context_dialog_help">Pomoć</string>
+    <string formatted="false" name="comment_in_out">Isključi/uključi</string>
+    <!--  -->
+    <!-- Play scene dialog -->
+    <string formatted="false" name="play_scene_dialog_title">Pokreni scenu:</string>
+    <string formatted="false" name="play_scene_dialog_default">Prva scena (%1$s)</string>
+    <string formatted="false" name="play_scene_dialog_current">Trenutna scena (%1$s)</string>
+    <!--  -->
+    <!-- Sign In dialogs -->
+    <string formatted="false" name="sign_in_dialog_title">Prijavi se</string>
+    <string formatted="false" name="username">Korisničko ime</string>
+    <string formatted="false" name="password">Lozinka</string>
+    <string formatted="false" name="reset_password">Resetuj lozinku</string>
+    <string formatted="false" name="new_user_registered">Novi nalog je napravljen</string>
+    <string formatted="false" name="user_logged_in">Prijava je uspela</string>
+    <string formatted="false" name="register_error">Prijava nije ispravna</string>
+    <string formatted="false" name="register_terms">Registracijom prihvataš naše</string>
+    <string formatted="false" name="register_code_terms_of_use_text">Uslove korišćenja i usluga</string>
+    <string formatted="false" name="login">Prijava</string>
+    <string formatted="false" name="register">Registracija</string>
+    <string formatted="false" name="password_confirm">Potvrdi lozinku</string>
+    <string formatted="false" name="accountName">E-pošta</string>
+    <string formatted="false" name="signin_thanks">Hvala što si se registrovao!</string>
+    <string formatted="false" name="signin_choose_username">Izaberi svoje korisničko ime:</string>
+    <string formatted="false" name="signin_choose_username_empty">Unesi korisničko ime.</string>
+    <string formatted="false" name="signin_choose_username_hint">Korisničko ime ne bi trebalo da bude tvoje pravo ime ni adresa e-pošte.</string>
+    <string formatted="false" name="oauth_username_taken">Neko drugi već koristi ovo ime. Izaberi neko drugo!</string>
+    <string formatted="false" name="show_password">Prikaži lozinku</string>
+    <string formatted="false" name="sign_in_error">Došlo je do greške pri prijavljivanju.</string>
+    <string formatted="false" name="error_google_plus_sign_in">Greška pri Google prijavi. Status: %s</string>
+    <string formatted="false" name="error_session_expired">Sesija je istekla, prijavi se ponovo.</string>
+    <string formatted="false" name="error_register_empty_username">Korisničko ime je prazno</string>
+    <string formatted="false" name="error_register_username_as_email">Adresa e-pošte ne može da se koristi kao korisničko ime</string>
+    <string formatted="false" name="error_register_invalid_username">Korisničko ime sme da sadrži samo slova (a–z), brojeve (0–9), crtice (-), donje crte (_) i tačke (.).</string>
+    <string formatted="false" name="error_register_username_start_with">Korisničko ime ne sme da počinje crticom (-), donjom crtom (_) ili tačkom (.).</string>
+    <string formatted="false" name="error_register_invalid_email_format">Neispravan format adrese e-pošte</string>
+    <string formatted="false" name="error_register_empty_password">Polje za lozinku je prazno</string>
+    <string formatted="false" name="error_register_password_at_least_6_characters">Lozinka mora da ima najmanje 6 znakova</string>
+    <string formatted="false" name="error_register_passwords_mismatch">Lozinke se ne podudaraju</string>
+    <string formatted="false" name="error_register_empty_confirm_password">Polje za potvrdu lozinke je prazno</string>
+    <string formatted="false" name="error_register_username_already_exists">Korisničko ime već postoji</string>
+    <string formatted="false" name="error_register_email_exists">Adresa e-pošte već postoji</string>
+    <!--  -->
+    <!-- OverwriteRenameDialog Strings -->
+    <string formatted="false" name="overwrite_title">Projekat postoji.</string>
+    <string formatted="false" name="overwrite_text">Projekat sa ovim imenom već postoji.</string>
+    <string formatted="false" name="overwrite_replace">Zameni projekat</string>
+    <string formatted="false" name="overwrite_rename">Izaberi novo ime</string>
+    <!--  -->
+    <!-- Music activity -->
+    <string formatted="false" name="pocket_music_default_project_name">Pesma bez naslova</string>
+    <string formatted="false" name="pocket_music_default_track_name">Numera 1</string>
+    <!--  -->
+    <!-- Resource initialization fka PrestageActivity -->
+    <string formatted="false" name="prestage_text_to_speech_engine_not_installed">Mehanizam za pretvaranje teksta u govor nije instaliran!\nDa li želiš da ga instaliraš?</string>
+    <string formatted="false" name="prestage_resource_not_available_title">Komponenta nije dostupna</string>
+    <string formatted="false" name="prestage_resource_not_available_text">Nažalost, ovaj projekat ne radi na tvom uređaju. Sledeće komponente nisu dostupne:\n\n</string>
+    <string formatted="false" name="prestage_no_vibration_available">\u2022 Vibracija\n</string>
+    <string formatted="false" name="prestage_no_acceleration_sensor_available">\u2022 Senzor ubrzanja\n</string>
+    <string formatted="false" name="prestage_no_inclination_sensor_available">\u2022 Senzor nagiba\n</string>
+    <string formatted="false" name="prestage_no_compass_sensor_available">\u2022 Kompas\n</string>
+    <string formatted="false" name="prestage_no_gps_sensor_available">\u2022 Geolokacija\n</string>
+    <string formatted="false" name="prestage_text_to_speech_error">\u2022 Mehanizam za pretvaranje teksta u govor\n</string>
+    <string formatted="false" name="prestage_no_back_camera_available">\u2022 Zadnja kamera\n</string>
+    <string formatted="false" name="prestage_no_face_detection_available">\u2022 Prepoznavanje lica\n</string>
+    <string formatted="false" name="prestage_no_face_name_detection_available">\u2022 Prepoznavanje imena po licu\n</string>
+    <string formatted="false" name="prestage_no_object_detection_available">\u2022 Prepoznavanje predmeta\n</string>
+    <string formatted="false" name="prestage_no_pose_detection_available">\u2022 Prepoznavanje položaja tela\n</string>
+    <string formatted="false" name="prestage_no_text_detection_available">\u2022 Prepoznavanje teksta\n</string>
+    <string formatted="false" name="prestage_no_front_camera_available">\u2022 Prednja kamera\n</string>
+    <string formatted="false" name="prestage_no_camera_available">\u2022 Kamera\n</string>
+    <string formatted="false" name="prestage_no_flash_available">\u2022 Blic\n</string>
+    <string formatted="false" name="prestage_default_resource_not_available">\u2022 Nepoznata komponenta\n</string>
+    <string formatted="false" name="no_nfc_available">NFC nije dostupan</string>
+    <string formatted="false" name="nfc_not_activated">Uključi NFC i pritisni „Nazad“ da se vratiš u aplikaciju.</string>
+    <string formatted="false" name="nfc_facedetection_support">Istovremeno korišćenje NFC-a i prepoznavanja lica može da uspori rad.</string>
+    <!--  -->
+    <!-- Stage menu dialog -->
+    <string formatted="false" name="stage_dialog_back">Nazad</string>
+    <string formatted="false" name="stage_dialog_resume">Nastavi</string>
+    <string formatted="false" name="stage_dialog_restart">Počni ispočetka</string>
+    <string formatted="false" name="stage_dialog_axes_on">Prikaži ose</string>
+    <string formatted="false" name="stage_dialog_axes_off">Sakrij ose</string>
+    <string formatted="false" name="stage_dialog_maximize">Uvećaj/\nrastegni</string>
+    <string formatted="false" name="stage_dialog_screenshot">Pregled</string>
+    <string formatted="false" name="stage_dialog_embroidery">Vez</string>
+    <!--  -->
+    <!-- Broadcast spinner -->
+    <string formatted="false" name="dialog_new_broadcast_message_title">Nova poruka</string>
+    <string formatted="false" name="dialog_broadcast_message_name">poruka:</string>
+    <string formatted="false" name="dialog_edit_broadcast_message_title">Izmeni poruku</string>
+    <!--  -->
+    <!-- NFC spinner -->
+    <string formatted="false" name="brick_when_nfc_edit_list_of_nfc_tags">Izmeni listu NFC oznaka</string>
+    <string formatted="false" name="brick_when_nfc_default_all">sve</string>
+    <!-- -->
+    <!-- Brick categories -->
+    <string formatted="false" name="categories">Kategorije</string>
+    <string formatted="false" name="category_embroidery">Vez</string>
+    <string formatted="false" name="category_motion">Kretanje</string>
+    <string formatted="false" name="category_looks">Izgledi</string>
+    <string formatted="false" name="category_pen">Olovka</string>
+    <string formatted="false" name="category_plot">Crtanje</string>
+    <string formatted="false" name="category_laser">Laserski rezač</string>
+    <string formatted="false" name="category_sound">Zvuk</string>
+    <string formatted="false" name="category_control">Kontrola</string>
+    <string formatted="false" name="category_event">Događaji</string>
+    <string formatted="false" name="category_user_bricks">Tvoji blokovi</string>
+    <string formatted="false" name="category_data">Podaci</string>
+    <string formatted="false" name="category_device">Uređaj</string>
+    <string formatted="false" name="category_lego_nxt">Lego NXT</string>
+    <string formatted="false" name="category_lego_ev3">Lego EV3</string>
+    <string formatted="false" name="category_drone">AR.Drone 2.0</string>
+    <string formatted="false" name="category_jumping_sumo">Jumping Sumo</string>
+    <string formatted="false" name="category_phiro">Phiro</string>
+    <string formatted="false" name="category_arduino">Arduino</string>
+    <string formatted="false" name="category_cast">Chromecast</string>
+    <string formatted="false" name="category_raspi">Raspberry Pi</string>
+    <string formatted="false" name="category_assertions">Testiranje</string>
+    <string formatted="false" name="category_search_bricks">Pretraži blokove</string>
+    <!--  -->
+    <!-- User Defined Bricks -->
+    <string formatted="false" name="brick_user_defined_add_label">Dodaj natpis</string>
+    <string formatted="false" name="brick_user_defined_add_input">Dodaj ulaz</string>
+    <string formatted="false" name="brick_user_defined_add_input_description">Dodaj ulaz za ovaj blok:</string>
+    <string formatted="false" name="brick_user_defined_add_label_description">Dodaj natpis za ovaj blok:</string>
+    <string formatted="false" name="brick_user_defined_default_input_name">Ime ulaza</string>
+    <string formatted="false" name="brick_user_defined_default_label">Tekst natpisa</string>
+    <string formatted="false" name="brick_user_defined_already_exists">Blok sa ovim natpisima već postoji. Dodaj još natpisa ili ulaza.</string>
+    <string formatted="false" name="brick_user_defined_script_define">Definiši</string>
+    <string formatted="false" name="brick_user_defined_script_screen_refresh_as">ekrana</string>
+    <string formatted="false" name="brick_user_defined_with_screen_refreshing">sa osvežavanjem</string>
+    <string formatted="false" name="brick_user_defined_without_screen_refreshing">bez osvežavanja</string>
+    <string formatted="false" name="brick_user_defined_list_empty">Dodirni „+“ da dodaš svoje nove blokove.</string>
+    <string formatted="false" name="brick_report">Vrati</string>
+    <!--  -->
+    <!-- Motion bricks -->
+    <string formatted="false" name="brick_place_at">"Postavi na"</string>
+    <string formatted="false" name="brick_option_place_visually">Postavi vizuelno</string>
+    <string formatted="false" name="x_label">"x:"</string>
+    <string formatted="false" name="y_label">"y:"</string>
+    <string formatted="false" name="brick_set_x">"Postavi x na"</string>
+    <string formatted="false" name="brick_set_y">"Postavi y na"</string>
+    <string formatted="false" name="brick_change_x_by">"Promeni x za"</string>
+    <string formatted="false" name="brick_change_y_by">"Promeni y za"</string>
+    <string formatted="false" name="brick_go_back">Idi nazad za</string>
+    <string formatted="false" name="brick_set_rotation_style">"Postavi način rotacije"</string>
+    <string formatted="false" name="brick_set_rotation_style_lr">samo levo-desno</string>
+    <string formatted="false" name="brick_set_rotation_style_normal">u svim pravcima</string>
+    <string formatted="false" name="brick_set_rotation_style_no">bez rotacije</string>
+    <plurals name="brick_go_back_layer_plural">
+        <item quantity="one">sloj</item>
+        <item quantity="few">sloja</item>
+        <item quantity="other">slojeva</item>
+    </plurals>
+    <string formatted="false" name="brick_come_to_front">Idi u prvi plan</string>
+    <string formatted="false" name="brick_if_on_edge_bounce">Ako si na ivici, odbij se</string>
+    <string formatted="false" name="brick_move">Pomeri se</string>
+    <plurals name="brick_move_n_step_plural">
+        <item quantity="one">korak</item>
+        <item quantity="few">koraka</item>
+        <item quantity="other">koraka</item>
+    </plurals>
+    <string formatted="false" name="brick_turn_left">Okreni se ulevo za</string>
+    <string formatted="false" name="brick_turn_right">Okreni se udesno za</string>
+    <string formatted="false" name="brick_point_in_direction">Okreni se u pravcu</string>
+    <string formatted="false" name="brick_point_to">Okreni se prema</string>
+    <string formatted="false" name="brick_glide">Klizi</string>
+    <string formatted="false" name="brick_glide_to_x">do x:</string>
+    <string formatted="false" name="brick_go_to">Idi na</string>
+    <string formatted="false" name="brick_go_to_touch_position">položaj dodira</string>
+    <string formatted="false" name="brick_go_to_random_position">nasumičan položaj</string>
+    <!--  -->
+    <!-- Physics -->
+    <string formatted="false" name="brick_set_physics_object_type">Postavi vrstu kretanja na</string>
+    <string formatted="false" name="brick_set_physics_object_type_dynamic">kreće se i odbija pod dejstvom gravitacije</string>
+    <string formatted="false" name="brick_set_physics_object_type_fixed">ne kreće se pod dejstvom gravitacije, ali se drugi odbijaju od tebe</string>
+    <string formatted="false" name="brick_set_physics_object_type_no">ne kreće se i ne odbija pod dejstvom gravitacije (podrazumevano)</string>
+    <string formatted="false" name="brick_set_mass">"Postavi masu na"</string>
+    <string formatted="false" name="brick_set_mass_unit">kg</string>
+    <string formatted="false" name="brick_set_gravity_to">"Postavi gravitaciju za sve likove i objekte na"</string>
+    <string formatted="false" name="brick_set_gravity_unit">koraka/sekundi²</string>
+    <string formatted="false" name="brick_set_velocity_to">"Postavi brzinu na"</string>
+    <string formatted="false" name="brick_set_velocity_unit">koraka/sekundi</string>
+    <string formatted="false" name="brick_turn_speed_unit">stepeni/sekundi</string>
+    <string formatted="false" name="brick_set_friction">"Postavi trenje na"</string>
+    <string formatted="false" name="brick_set_bounce_factor">"Postavi faktor odbijanja na"</string>
+    <string formatted="false" name="brick_rotate_left">"Vrti se ulevo"</string>
+    <string formatted="false" name="brick_rotate_right">"Vrti se udesno"</string>
+    <!-- Look bricks -->
+    <string formatted="false" name="brick_set_look">Prebaci na izgled</string>
+    <string formatted="false" name="brick_set_look_by_index">Prebaci na izgled sa brojem</string>
+    <string formatted="false" name="brick_and_wait">i čekaj</string>
+    <string formatted="false" name="brick_set_background">Postavi pozadinu</string>
+    <string formatted="false" name="brick_set_background_and_wait">Postavi pozadinu i čekaj</string>
+    <string formatted="false" name="brick_set_background_by_index">Postavi pozadinu sa brojem</string>
+    <string formatted="false" name="brick_when_background">Kada se pozadina promeni u</string>
+    <string formatted="false" name="brick_set_size_to">Postavi veličinu na</string>
+    <string formatted="false" name="brick_change_size_by">Promeni veličinu za</string>
+    <string formatted="false" name="brick_hide">Sakrij se</string>
+    <string formatted="false" name="brick_show">Prikaži se</string>
+    <string formatted="false" name="brick_set_transparency">"Postavi providnost"</string>
+    <string formatted="false" name="brick_change_ghost_effect">"Promeni providnost"</string>
+    <string formatted="false" name="brick_set_brightness">"Postavi osvetljenost"</string>
+    <string formatted="false" name="brick_change_brightness">"Promeni osvetljenost"</string>
+    <string formatted="false" name="brick_set_color">"Postavi boju"</string>
+    <string formatted="false" name="brick_change_color">"Promeni boju"</string>
+    <string formatted="false" name="by_label">za</string>
+    <string formatted="false" name="to_label">na</string>
+    <string formatted="false" name="brick_clear_graphic_effect">Ukloni grafičke efekte</string>
+    <string formatted="false" name="brick_next_look">Sledeći izgled</string>
+    <string formatted="false" name="brick_next_background">Sledeća pozadina</string>
+    <string formatted="false" name="brick_previous_look">Prethodni izgled</string>
+    <string formatted="false" name="brick_previous_background">Prethodna pozadina</string>
+    <string formatted="false" name="brick_edit_look">Izmeni izgled</string>
+    <string formatted="false" name="brick_edit_background">Izmeni pozadinu</string>
+    <string formatted="false" name="brick_delete_look">Obriši izgled</string>
+    <string formatted="false" name="brick_delete_background">Obriši pozadinu</string>
+    <string formatted="false" name="brick_flash">Podesi blic:</string>
+    <string formatted="false" name="brick_face_name">Dodaj uzorke lica i treniraj</string>
+    <string formatted="false" name="brick_flash_on">uključen</string>
+    <string formatted="false" name="brick_flash_off">isključen</string>
+    <string formatted="false" name="brick_vibration">Vibriraj</string>
+    <string formatted="false" name="brick_ask_label">Pitaj</string>
+    <string formatted="false" name="brick_ask_store">i sačuvaj pisani odgovor u</string>
+    <string formatted="false" name="brick_ask_default_question">Kako se zoveš?</string>
+    <string formatted="false" name="brick_ask_dialog_hint">"Unesi odgovor:"</string>
+    <string formatted="false" name="brick_ask_dialog_submit">Pošalji odgovor</string>
+    <string formatted="false" name="brick_ask_speech_label">Pitaj</string>
+    <string formatted="false" name="brick_ask_speech_store">i sačuvaj izgovoreni odgovor u</string>
+    <string formatted="false" name="brick_ask_speech_default_question">Kako se zoveš?</string>
+    <string formatted="false" name="brick_paint_new_look">Nacrtaj novi izgled</string>
+    <string formatted="false" name="brick_paint_new_background">Nacrtaj novu pozadinu</string>
+    <string formatted="false" name="brick_paint_new_look_name">"ime novog izgleda"</string>
+    <string formatted="false" name="brick_copy_look">Kopiraj izgled i nazovi ga</string>
+    <string formatted="false" name="brick_copy_look_name">ime kopiranog izgleda</string>
+    <string formatted="false" name="brick_copy_background">Kopiraj pozadinu i nazovi je</string>
+    <string formatted="false" name="brick_focus_point">Postani tačka fokusa sa</string>
+    <string formatted="false" name="brick_horizontal_and">horizontalne i</string>
+    <string formatted="false" name="brick_vertical_flex">vertikalne fleksibilnosti</string>
+    <!--  -->
+    <!-- Pen bricks -->
+    <string formatted="false" name="brick_pen_down">Spusti olovku</string>
+    <string formatted="false" name="brick_pen_up">Podigni olovku</string>
+    <string formatted="false" name="brick_pen_size">Postavi veličinu olovke na</string>
+    <string formatted="false" name="brick_pen_color">Postavi boju olovke na</string>
+    <string formatted="false" name="brick_clear_background">Obriši crteže</string>
+    <string formatted="false" name="brick_stamp">Ostavi otisak</string>
+    <!--  -->
+    <!-- Sound bricks -->
+    <string formatted="false" name="brick_play_sound">Pokreni zvuk</string>
+    <string formatted="false" name="brick_play_sound_and_wait">Pokreni zvuk i čekaj</string>
+    <string formatted="false" name="brick_stop_sound">Zaustavi zvuk</string>
+    <string formatted="false" name="brick_stop_all_sounds">Zaustavi sve zvukove</string>
+    <string formatted="false" name="brick_set_volume_to">Postavi jačinu zvuka na</string>
+    <string formatted="false" name="brick_change_volume_by">Promeni jačinu zvuka za</string>
+    <string formatted="false" name="brick_speak">Izgovori</string>
+    <string formatted="false" name="brick_speak_default_value">Zdravo!</string>
+    <string formatted="false" name="brick_speak_and_wait">i čekaj</string>
+    <string formatted="false" name="brick_start_listening_to_voice">Počni da slušaš glas i sačuvaj izgovorene reči u</string>
+    <string formatted="false" name="speech_recognition_not_available">Prepoznavanje govora nije dostupno.</string>
+    <string formatted="false" name="speech_recognition_offline_mode_error_dialog_title">Nedostaju podaci za rad van mreže</string>
+    <string formatted="false" name="speech_recognition_offline_mode_missing_data_error_dialog_msg">Prepoznavanje govora van mreže za %s nedostaje ili mora da se ažurira. Da li želiš sada da ga preuzmeš ili ažuriraš?</string>
+    <string formatted="false" name="brick_set_listening_language">Postavi jezik slušanja na</string>
+    <string formatted="false" name="set_instrument_to">Postavi instrument na</string>
+    <string formatted="false" name="set_tempo_to">Postavi tempo na</string>
+    <string formatted="false" name="change_tempo_by">Promeni tempo za</string>
+    <string formatted="false" name="pause_for">Pauziraj u trajanju od</string>
+    <string formatted="false" name="play_drum">Sviraj bubanj</string>
+    <string formatted="false" name="beats">otkucaja</string>
+    <string formatted="false" name="play_note">Sviraj notu</string>
+    <string formatted="false" name="for_string">u trajanju od</string>
+    <string formatted="false" name="at_string">od</string>
+    <string formatted="false" name="seconds_string">sekundi</string>
+    <!--  -->
+    <!-- Plot bricks -->
+    <string formatted="false" name="brick_save_plot">Sačuvaj crtež kao SVG</string>
+    <string formatted="false" name="brick_share_plot">Podeli crtež kao SVG</string>
+    <string formatted="false" name="brick_stop_plot">Prestani da crtaš</string>
+    <string formatted="false" name="brick_start_plot">Počni da crtaš</string>
+    <string formatted="false" name="brick_stop_cut">Prestani da sečeš</string>
+    <string formatted="false" name="brick_start_cut">Počni da sečeš</string>
+    <string formatted="false" name="brick_save_laser">Sačuvaj podatke za laserski rezač kao SVG</string>
+    <string formatted="false" name="brick_stop_engrave">Prestani da graviraš</string>
+    <string formatted="false" name="brick_start_engrave">Počni da graviraš</string>
+    <string formatted="false" name="brick_default_plot_file">plot.svg</string>
+    <string formatted="false" name="brick_share">Podeli</string>
+    <string formatted="false" name="brick_share_laser">Podeli podatke za laserski rezač kao SVG</string>
+    <string formatted="false" name="brick_default_laser_file">laser.svg</string>
+    <!-- Embroidery bricks -->
+    <string formatted="false" name="brick_stitch">Ubod</string>
+    <string formatted="false" name="brick_running_stitch">Počni pravi bod dužine</string>
+    <string formatted="false" name="brick_zigzag_stitch">Počni cik-cak bod dužine</string>
+    <string formatted="false" name="brick_zigzag_stitch_width">i širine</string>
+    <string formatted="false" name="brick_triple_stitch">Počni trostruki bod dužine</string>
+    <string formatted="false" name="brick_stop_stitch">Zaustavi trenutni bod</string>
+    <string formatted="false" name="brick_write_embroidery">Upiši podatke o vezu u datoteku</string>
+    <string formatted="false" name="brick_default_embroidery_file">embroidery.dst</string>
+    <string formatted="false" name="brick_sew_up">Zašij kraj</string>
+    <string formatted="false" name="brick_thread_color">Postavi boju konca na</string>
+    <string formatted="false" name="embroider_arc_direction">Izvedi luk bodova u pravcu</string>
+    <string formatted="false" name="embroidery_through">Napravi luk kroz</string>
+    <!--  -->
+    <!-- Device bricks -->
+    <string formatted="false" name="brick_reset_timer">Resetuj tajmer</string>
+    <string formatted="false" name="brick_open">Otvori</string>
+    <string formatted="false" name="brick_in_browser">u pregledaču</string>
+    <string formatted="false" name="brick_when_gamepad_button_pressed">pritisnuto</string>
+    <!-- Control bricks -->
+    <string formatted="false" name="brick_when_started">Kada scena počne</string>
+    <string formatted="false" name="brick_when">Kada te neko dodirne</string>
+    <string formatted="false" name="brick_when_condition_when">Kada</string>
+    <string formatted="false" name="brick_when_becomes_true">postane tačno</string>
+    <string formatted="false" name="brick_wait">Čekaj</string>
+    <string formatted="false" name="brick_wait_until">Čekaj dok</string>
+    <string formatted="false" name="brick_wait_until_second_part">ne postane tačno</string>
+    <string formatted="false" name="brick_when_gamepad_button">Kada je dugme kontrolera</string>
+    <string formatted="false" name="brick_when_gamepad_button_tapped">pritisnuto</string>
+    <string formatted="false" name="brick_when_nfc">Kada NFC</string>
+    <string formatted="false" name="brick_stop_script">Zaustavi</string>
+    <string formatted="false" name="brick_stop_this_script">ovu skriptu</string>
+    <string formatted="false" name="brick_stop_all_scripts">sve skripte</string>
+    <string formatted="false" name="brick_stop_other_scripts">ostale skripte ovog lika ili objekta</string>
+    <plurals name="second_plural">
+        <item quantity="one">"sekundu"</item>
+        <item quantity="few">"sekunde"</item>
+        <item quantity="other">"sekundi"</item>
+    </plurals>
+    <string formatted="false" name="brick_collision_receive">Kada se odbiješ od</string>
+    <string formatted="false" name="collision_with_anything">bilo koje ivice, lika ili objekta</string>
+    <string formatted="false" name="brick_broadcast_receive">Kada primiš</string>
+    <string formatted="false" name="brick_broadcast">Pošalji poruku</string>
+    <string formatted="false" name="brick_broadcast_wait">Pošalji poruku i čekaj</string>
+    <string formatted="false" name="brick_scene_transition">Nastavi scenu</string>
+    <string formatted="false" name="brick_scene_start">Pokreni scenu</string>
+    <string formatted="false" name="brick_note">Beleška</string>
+    <string formatted="false" name="brick_think_bubble">Misli</string>
+    <string formatted="false" name="brick_say_bubble">Kaži</string>
+    <string formatted="false" name="brick_think_say_for_text">na</string>
+    <string formatted="false" name="brick_forever">Ponavljaj zauvek</string>
+    <string formatted="false" name="brick_loop_for_values_from">Za vrednosti od</string>
+    <string formatted="false" name="brick_loop_for_each_value_from">Za svaku vrednost iz</string>
+    <string formatted="false" name="brick_loop_in">u</string>
+    <string formatted="false" name="brick_loop_to">do</string>
+    <string formatted="false" name="brick_repeat">Ponovi</string>
+    <string formatted="false" name="brick_repeat_until">Ponavljaj dok ne važi</string>
+    <string formatted="false" name="brick_when_touched">Kada neko dodirne pozornicu</string>
+    <string formatted="false" name="brick_clone">Napravi klon od</string>
+    <string formatted="false" name="brick_clone_this">sebe</string>
+    <string formatted="false" name="brick_when_cloned">Kada počneš kao klon</string>
+    <string formatted="false" name="brick_delete_this_clone">Obriši ovaj klon</string>
+    <string formatted="false" name="brick_assert_that">Proveri da li</string>
+    <string formatted="false" name="brick_is_equal_to">je jednako očekivanom</string>
+    <string formatted="false" name="brick_wait_till_idle">Čekaj dok se sve ostale skripte ne zaustave</string>
+    <string formatted="false" name="brick_tap_at">"Dodirni jednom tačku"</string>
+    <string formatted="false" name="brick_touch_at">"Dodirni tačku"</string>
+    <string formatted="false" name="brick_tap_for">"na"</string>
+    <string formatted="false" name="brick_touch_slide">"Dodirni i prevuci"</string>
+    <string formatted="false" name="brick_touch_from_x">"od x:"</string>
+    <string formatted="false" name="brick_finish_stage">Zaustavi pozornicu</string>
+    <string formatted="false" name="brick_finish_tests">Završi testove</string>
+    <string formatted="false" name="brick_when_stage_exited">Kada se napusti pozornica</string>
+    <string formatted="false" name="brick_assert_lists">Proveri liste</string>
+    <string formatted="false" name="brick_assert_actual">Stvarno:</string>
+    <string formatted="false" name="brick_assert_expected">Očekivano:</string>
+    <string formatted="false" name="brick_parameterized_assert">proveri</string>
+    <string formatted="false" name="brick_parameterized_equals">jednako očekivanoj stavci iz</string>
+    <string formatted="false" name="brick_simulate_gamepad_button">Simuliraj dugme kontrolera</string>
+    <string formatted="false" name="brick_simulate_gamepad_stick">Simuliraj palicu kontrolera</string>
+    <string formatted="false" name="gamepad_stick_left">Leva</string>
+    <string formatted="false" name="gamepad_stick_right">Desna</string>
+    <string formatted="false" name="gamepad_button_state_pressed">pritisnuto</string>
+    <string formatted="false" name="gamepad_button_state_released">otpušteno</string>
+    <string formatted="false" name="gamepad_button_up">Gore</string>
+    <string formatted="false" name="gamepad_button_down">Dole</string>
+    <string formatted="false" name="gamepad_button_left">Levo</string>
+    <string formatted="false" name="gamepad_button_right">Desno</string>
+    <string formatted="false" name="gamepad_button_start">Start</string>
+    <string formatted="false" name="gamepad_button_select">Select</string>
+    <string formatted="false" name="gamepad_button_any">Bilo koje</string>
+    <plurals name="brick_parameterized_foreach_plural">
+        <item quantity="one">Za svaku stavku iz</item>
+        <item quantity="few">Za svaku grupu stavki iz</item>
+        <item quantity="other">Za svaku grupu stavki iz</item>
+    </plurals>
+    <plurals name="brick_parameterized_stored_plural">
+        <item quantity="one">sačuvanu u promenljivoj istog imena</item>
+        <item quantity="few">sačuvane u promenljivama istih imena</item>
+        <item quantity="other">sačuvane u promenljivama istih imena</item>
+    </plurals>
+    <plurals name="list_selection_plural">
+        <item quantity="one">Izabrana je %d lista</item>
+        <item quantity="few">Izabrane su %d liste</item>
+        <item quantity="other">Izabrano je %d lista</item>
+    </plurals>
+    <plurals name="time_plural">
+        <item quantity="one">put</item>
+        <item quantity="few">puta</item>
+        <item quantity="other">puta</item>
+    </plurals>
+    <string formatted="false" name="brick_loop_end">Kraj petlje</string>
+    <string formatted="false" name="brick_if_begin">Ako</string>
+    <string formatted="false" name="brick_if_begin_second_part">je tačno, onda</string>
+    <string formatted="false" name="brick_if_else">Inače</string>
+    <string formatted="false" name="brick_if_end">Kraj uslova</string>
+    <string formatted="false" name="brick_set_variable">Postavi promenljivu</string>
+    <string formatted="false" name="brick_change_variable">Promeni promenljivu</string>
+    <string formatted="false" name="brick_write_variable_on_device">Upiši promenljivu na uređaj</string>
+    <string formatted="false" name="brick_read_variable_from_device">Učitaj promenljivu sa uređaja</string>
+    <string formatted="false" name="brick_write_variable_to_file_top">Upiši promenljivu</string>
+    <string formatted="false" name="brick_write_variable_to_file_bottom">u datoteku</string>
+    <string formatted="false" name="brick_write_variable_to_file_default_value">variable.txt</string>
+    <string formatted="false" name="brick_write_variable_to_file_success">"Podaci su uspešno upisani u %1$s"</string>
+    <string formatted="false" name="brick_read_variable_from_file_top">Učitaj promenljivu</string>
+    <string formatted="false" name="brick_read_variable_from_file_center">iz datoteke</string>
+    <string formatted="false" name="brick_read_variable_from_file_bottom">i</string>
+    <string formatted="false" name="brick_read_variable_from_file_keep">zadrži datoteku</string>
+    <string formatted="false" name="brick_read_variable_from_file_delete">obriši datoteku</string>
+    <string formatted="false" name="brick_write_list_on_device">Upiši listu na uređaj</string>
+    <string formatted="false" name="brick_read_list_from_device">Učitaj listu sa uređaja</string>
+    <string formatted="false" name="brick_note_default_value">ovde dodaj komentar…</string>
+    <string formatted="false" name="brick_think_bubble_default_value">Hmmm!</string>
+    <string formatted="false" name="brick_say_bubble_default_value">Zdravo!</string>
+    <string formatted="false" name="brick_broadcast_default_value">"nova poruka"</string>
+    <string formatted="false" name="brick_add_item_to_userlist_add">Dodaj</string>
+    <string formatted="false" name="brick_add_item_to_userlist">u listu</string>
+    <string formatted="false" name="brick_clear_userlist">Obriši sve stavke iz liste</string>
+    <string formatted="false" name="brick_delete_item_from_userlist_delete">Obriši stavku iz liste</string>
+    <string formatted="false" name="brick_delete_item_from_userlist">na poziciji</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_insert_into">Umetni</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_into_list">u listu</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_at_position">na poziciju</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_replace_in_list">Zameni stavku u listi</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_item_at_index">na poziciji</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_with_value">sa</string>
+    <string formatted="false" name="brick_web_request">Pošalji veb-zahtev na</string>
+    <string formatted="false" name="brick_web_request_default_value">https://share.catrobat.org/brick-defaults/joke.txt</string>
+    <string formatted="false" name="brick_web_request_result">i sačuvaj odgovor u</string>
+    <string formatted="false" name="web_request_warning_title">Dozvoliti pristup vebu?</string>
+    <string formatted="false" name="web_request_warning_message">Budi veoma oprezan pre nego što dozvoliš pristup, jer link može da otkrije tvoje lične podatke, kao što su tvoja tačna geografska lokacija ili tekst koji si uneo, zlonamernim ljudima ili javnosti. Pogledaj naš &lt;a href=%1s&gt;viki&lt;/a&gt; za više informacija o tome zašto ovo može biti izuzetno opasno.</string>
+    <string formatted="false" name="web_request_trust_domain_warning_title">Uvek dozvoliti pristup vebu?</string>
+    <string formatted="false" name="web_request_trust_domain_warning_message">Ako uvek dozvoliš pristup, više nećeš morati da potvrđuješ veb-adrese sa ovog domena.</string>
+    <string formatted="false" name="trusted_domains_edit_hint">Ako kasnije želiš da opozoveš ovu dozvolu, možeš da ukloniš unos sa liste pouzdanih domena u podešavanjima ove aplikacije.</string>
+    <string formatted="false" name="brick_look_request">Preuzmi sliku sa</string>
+    <string formatted="false" name="brick_look_request_result">i koristi je kao trenutni izgled</string>
+    <string formatted="false" name="brick_background_request_result">i koristi je kao trenutnu pozadinu</string>
+    <string formatted="false" name="look_request_http_error_message">"Preuzimanje slike sa %1$s vratilo je HTTP grešku %2$s"</string>
+    <string formatted="false" name="look_request_type_error_message">"Preuzimanje slike sa %1$s nije dalo prepoznatljiv format slike"</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_store">Sačuvaj kolonu</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_of">iz</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_csv">vrednosti razdvojenih zarezima</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_into">u listu</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_data">maca,slatka\nkuče,nestašno\nhobotnica,pametna</string>
+    <!--  -->
+    <!--Instruments-->
+    <string formatted="false" name="piano">klavir</string>
+    <string formatted="false" name="electric_piano">električni klavir</string>
+    <string formatted="false" name="cello">violončelo</string>
+    <string formatted="false" name="flute">flauta</string>
+    <string formatted="false" name="vibraphone">vibrafon</string>
+    <string formatted="false" name="organ">orgulje</string>
+    <string formatted="false" name="guitar">gitara</string>
+    <string formatted="false" name="electric_guitar">električna gitara</string>
+    <string formatted="false" name="bass">bas</string>
+    <string formatted="false" name="pizzicato">picikato</string>
+    <string formatted="false" name="synth_pad">sintisajzerska podloga</string>
+    <string formatted="false" name="choir">hor</string>
+    <string formatted="false" name="synth_lead">sintisajzerska melodija</string>
+    <string formatted="false" name="wooden_flute">drvena flauta</string>
+    <string formatted="false" name="trombone">trombon</string>
+    <string formatted="false" name="saxophone">saksofon</string>
+    <string formatted="false" name="bassoon">fagot</string>
+    <string formatted="false" name="clarinet">klarinet</string>
+    <string formatted="false" name="music_box">muzička kutija</string>
+    <string formatted="false" name="steel_drum">čelični bubanj</string>
+    <string formatted="false" name="marimba">marimba</string>
+    <!--  -->
+    <!--Drums-->
+    <string formatted="false" name="snare_drum">doboš</string>
+    <string formatted="false" name="bass_drum">veliki bubanj</string>
+    <string formatted="false" name="side_stick">udarac po obodu</string>
+    <string formatted="false" name="crash_cymbal">kreš činela</string>
+    <string formatted="false" name="open_hi_hat">otvoreni haj-het</string>
+    <string formatted="false" name="closed_hi_hat">zatvoreni haj-het</string>
+    <string formatted="false" name="tambourine">tamburina</string>
+    <string formatted="false" name="hand_clap">pljesak</string>
+    <string formatted="false" name="claves">klaves</string>
+    <string formatted="false" name="wood_block">drveni blok</string>
+    <string formatted="false" name="cowbell">kravlje zvono</string>
+    <string formatted="false" name="triangle">triangl</string>
+    <string formatted="false" name="bongo">bongo</string>
+    <string formatted="false" name="conga">konga</string>
+    <string formatted="false" name="cabasa">kabasa</string>
+    <string formatted="false" name="guiro">giro</string>
+    <string formatted="false" name="vibraslap">vibraslep</string>
+    <string formatted="false" name="open_cuica">otvorena kuika</string>
+    <!--  -->
+    <!-- Default Values -->
+    <string formatted="false" name="default_project_name">Moj projekat</string>
+    <string formatted="false" name="default_variable_name">Promenljiva</string>
+    <string formatted="false" name="default_scene_name">Scena</string>
+    <string formatted="false" name="default_script_group_name">Grupa skripti</string>
+    <string formatted="false" name="default_broadcast_message_name">Poruka</string>
+    <string formatted="false" name="default_list_name">Lista</string>
+    <string formatted="false" name="default_project_background_name">Pozadina</string>
+    <string formatted="false" name="default_project_cloud_name">Oblaci</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_1">Oblaci1</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_2">Oblaci2</string>
+    <string formatted="false" name="default_project_sprites_animal_name">Životinja</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_up">Krila gore</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_down">Krila dole</string>
+    <string formatted="false" name="default_project_sprites_tweet_1">Cvrkut1</string>
+    <string formatted="false" name="default_project_sprites_tweet_2">Cvrkut2</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_needle_name">Igla</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_outer_loop">Spoljna petlja</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_inner_loop">Unutrašnja petlja</string>
+    <!-- Default ChromeCast Values -->
+    <string formatted="false" name="default_cast_project_background_name">Pozadina</string>
+    <string formatted="false" name="default_cast_project_cloud_name">Oblaci</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name1">Oblaci1</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name2">Oblaci2</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name">Ptica</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up">Ptica krila gore</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down">Ptica krila dole</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up_left">Ptica krila gore levo</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down_left">Ptica krila dole levo</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_1">Cvrkut1</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_2">Cvrkut2</string>
+    <string formatted="false" name="default_cast_project_var_direction">pravac</string>
+    <string formatted="false" name="default_cast_project_name">Moj prvi Chromecast projekat</string>
+    <!-- Default Drone Values -->
+    <string formatted="false" name="drone_brick_set_text">Tekst</string>
+    <string formatted="false" name="drone_brick_set_x">X:</string>
+    <!--  -->
+    <!-- Drone config spinner values  -->
+    <string formatted="false" name="drone_config_indoor_with_hull">u zatvorenom, sa zaštitnim okvirom</string>
+    <string formatted="false" name="drone_config_indoor_without_hull">u zatvorenom, bez zaštitnog okvira</string>
+    <string formatted="false" name="drone_config_outdoor_with_hull">na otvorenom, sa zaštitnim okvirom</string>
+    <string formatted="false" name="drone_config_outdoor_without_hull">na otvorenom, bez zaštitnog okvira</string>
+    <!-- Drone altitude limit values  -->
+    <string formatted="false" name="drone_set_altitude_max_3m">3 metra</string>
+    <string formatted="false" name="drone_set_altitude_max_5m">5 metara</string>
+    <string formatted="false" name="drone_set_altitude_max_10m">10 metara</string>
+    <string formatted="false" name="drone_set_altitude_max_100m">100 metara</string>
+    <!-- Drone max vertical speed limit values  -->
+    <string formatted="false" name="drone_set_vertical_min">200 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_indoor">700 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_outdoor">1000 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_max">2000 mm/s</string>
+    <!-- Drone max rotation speed limit values  -->
+    <string formatted="false" name="drone_set_rotation_min">40 stepeni/s</string>
+    <string formatted="false" name="drone_set_rotation_indoor">100 stepeni/s</string>
+    <string formatted="false" name="drone_set_rotation_outdoor">200 stepeni/s</string>
+    <string formatted="false" name="drone_set_rotation_max">350 stepeni/s</string>
+    <!-- Drone max tilt limit values  -->
+    <string formatted="false" name="drone_set_tilt_min">5 stepeni</string>
+    <string formatted="false" name="drone_set_tilt_indoor">12 stepeni</string>
+    <string formatted="false" name="drone_set_tilt_outdoor">20 stepeni</string>
+    <string formatted="false" name="drone_set_tilt_max">30 stepeni</string>
+    <!-- Notification Channel -->
+    <string formatted="false" name="channel_description">Kanal obaveštenja za %1$s</string>
+    <!--  -->
+    <!-- Notifications -->
+    <string formatted="false" name="notification_screenshot_ok">Slika za pregled je sačuvana</string>
+    <string formatted="false" name="notification_download_project_cancel">Otkaži preuzimanje projekta</string>
+    <string formatted="false" name="notification_reconvert_download_program_cancel">Preuzimanje/ponovno konvertovanje projekta je otkazano</string>
+    <string formatted="false" name="notification_upload_title_pending">"Otpremanje"</string>
+    <string formatted="false" name="notification_upload_title_finished">"Pogledaj na"</string>
+    <string formatted="false" name="notification_upload_pending">Otpremanje je u toku</string>
+    <string formatted="false" name="notification_upload_finished">Otpremanje je uspelo</string>
+    <string formatted="false" name="notification_upload_rejected">Otpremljeni projekat je odbijen</string>
+    <string formatted="false" name="notification_upload_retry">Pokušaj ponovo</string>
+    <string formatted="false" name="notification_open_play_store">Otvori prodavnicu aplikacija</string>
+    <string formatted="false" name="notification_download_title_pending">"Preuzimanje"</string>
+    <string formatted="false" name="notification_download_pending">Preuzimanje je u toku</string>
+    <string formatted="false" name="notification_download_finished">Preuzimanje je uspelo</string>
+    <string formatted="false" name="notification_title_open">"Otvori"</string>
+    <string formatted="false" name="size_of_project">Veličina:</string>
+    <!--  -->
+    <!-- Runtime permission messages -->
+    <string formatted="false" name="runtime_permission_general">Ovoj aplikaciji su potrebne tražene dozvole da bi ispravno radila. Na primer, bloku „Kamera“ potreban je pristup kameri uređaja, elementu formule „lokacija“ potreban je pristup senzoru geolokacije, a za uvoz i izvoz projekata iz lokalne memorije i u nju aplikaciji je potreban pristup za čitanje i pisanje. Dozvole uvek možeš da promeniš u podešavanjima uređaja.</string>
+    <!-- Error messages -->
+    <string formatted="false" name="error_project_upload">Došlo je do greške pri otpremanju projekta.</string>
+    <string formatted="false" name="error_project_download">Došlo je do greške pri preuzimanju projekta.</string>
+    <string formatted="false" name="error_project_already_in_queue">"Projekat %s je već u redu čekanja."</string>
+    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Preuzimanje nije moglo da počne, izgleda da postoji problem sa našim serverom."</string>
+    <string formatted="false" name="error_new_project">Došlo je do greške pri pravljenju novog projekta.</string>
+    <string formatted="false" name="error_rename_scene">Došlo je do greške pri preimenovanju scene.</string>
+    <string formatted="false" name="error_load_project">Došlo je do greške pri učitavanju projekta.</string>
+    <string formatted="false" name="error_screenshot_failed">Došlo je do greške pri čuvanju slike za pregled.</string>
+    <string formatted="false" name="error_internet_connection">Došlo je do nepoznate greške. Proveri internet vezu.</string>
+    <string formatted="false" name="error_project_compatibility">Projekat nije kompatibilan sa ovom verzijom aplikacije.</string>
+    <string formatted="false" name="error_outdated_version">Ova verzija aplikacije je zastarela. Ažurirati sada?</string>
+    <string formatted="false" name="error_upload_project_with_default_name">Ne možeš da otpremiš projekat sa imenom „%s“. Preimenuj projekat.</string>
+    <string formatted="false" name="error_upload_default_project">Ne možeš da otpremiš neizmenjen primer projekta. Promeni nešto i pokušaj ponovo.</string>
+    <string formatted="false" name="error_adding_brick">Došlo je do greške pri dodavanju ovog bloka.</string>
+    <string formatted="false" name="error_copying_brick">Došlo je do greške pri kopiranju ovog bloka.</string>
+    <string formatted="false" name="error_embroidery_file_export">Došlo je do greške pri deljenju datoteke veza.</string>
+    <string formatted="false" name="error_embroidery_file_write">Došlo je do greške pri upisu datoteke veza.</string>
+    <string formatted="false" name="error_embroidery_data_not_found">Vez nedostaje.</string>
+    <string formatted="false" name="error_plot_file_write">Došlo je do greške pri upisu SVG datoteke crteža.</string>
+    <string formatted="false" name="error_plot_data_not_found">Crtež nedostaje.</string>
+    <string formatted="false" name="error_unknown_error">Došlo je do greške.</string>
+    <string formatted="false" name="error_gps_not_available">Podaci o geolokaciji nisu dostupni.</string>
+    <string formatted="false" name="error_set_description">Došlo je do greške pri čuvanju novog opisa.</string>
+    <string formatted="false" name="error_set_notes_and_credits">Došlo je do greške pri čuvanju novih napomena i zasluga.</string>
+    <string formatted="false" name="error_no_whatsapp">WhatsApp nije instaliran</string>
+    <string formatted="false" name="error_unsupported_bricks_chromecast">Ova skripta ne može da se doda u Chromecast projekat.</string>
+    <!--  -->
+    <!-- Bluetooth Connection Strings -->
+    <string formatted="false" name="notification_blueth_err">Ne mogu da uključim Bluetooth. Pokušaj da ga isključiš i ponovo uključiš.</string>
+    <string formatted="false" name="title_paired_devices">Upareni uređaji</string>
+    <string formatted="false" name="title_other_devices">Dostupni uređaji</string>
+    <string formatted="false" name="bluetooth_connection_title">Bluetooth veza</string>
+    <string formatted="false" name="skip_bluetooth_connection">Preskoči</string>
+    <string formatted="false" name="connecting_please_wait">Povezivanje sa uređajem.\nSačekaj…</string>
+    <string formatted="false" name="bt_connection_failed">Povezivanje sa uređajem nije uspelo!</string>
+    <string formatted="false" name="none_found">Nije pronađen nijedan neupareni uređaj</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information_title">Potrebna je Bluetooth veza!</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information">Za igru sa više igrača potrebna je Bluetooth veza. Oba igrača moraju da pokrenu igru i budu na ovom ekranu da bi veza ispravno radila!</string>
+    <!--  -->
+    <!-- Arduino Bricks -->
+    <string formatted="false" name="brick_arduino_select_digital_value">Postavi Arduino digitalni pin</string>
+    <string formatted="false" name="brick_arduino_select_analog_value">Postavi Arduino PWM~ pin</string>
+    <string formatted="false" name="brick_arduino_set_pin_value_to">na</string>
+    <!--  -->
+    <!-- Raspi Bricks -->
+    <string formatted="false" name="brick_raspi_select_digital_value">Postavi Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_set_pin_value_to">na</string>
+    <string formatted="false" name="brick_raspi_if_begin">Ako Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_if_begin_second_part">ima vrednost tačno, onda</string>
+    <string formatted="false" name="brick_raspi_when_begin">Kada Raspberry Pi pin</string>
+    <string formatted="false" name="brick_raspi_when_equals">promeni stanje u</string>
+    <string formatted="false" name="brick_raspi_pressed_text">visoko</string>
+    <string formatted="false" name="brick_raspi_released_text">nisko</string>
+    <string formatted="false" name="brick_raspi_set_pwm">Postavi Raspberry Pi PWM pin</string>
+    <!--  -->
+    <!-- Raspi Settings -->
+    <string formatted="false" name="raspi_settings_title_name">Podešavanja za Raspberry Pi</string>
+    <string formatted="false" name="raspi_settings_gpio_version">Verzija GPIO</string>
+    <string formatted="false" name="error_connecting_to">Greška: povezivanje sa %s : %d nije uspelo</string>
+    <!--  -->
+    <!-- MQTT Settings -->
+    <string formatted="false" name="preference_title_enable_mqtt_bricks">Proširenje MQTT</string>
+    <string formatted="false" name="preference_description_mqtt_bricks">Dozvoli aplikaciji da se povezuje sa MQTT brokerima</string>
+    <string formatted="false" name="preference_title_mqtt_enabled">Uključi MQTT blokove</string>
+    <string formatted="false" name="preference_description_mqtt_enabled">Uključi blokove i senzore za MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_category">Podešavanja za MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_broker_host">Host brokera</string>
+    <string formatted="false" name="preference_description_mqtt_broker_host">IP adresa ili ime hosta MQTT brokera</string>
+    <string formatted="false" name="preference_title_mqtt_broker_port">Port brokera</string>
+    <string formatted="false" name="preference_description_mqtt_broker_port">Broj porta MQTT brokera (1–65535)</string>
+    <string formatted="false" name="preference_title_mqtt_use_tls">Koristi TLS</string>
+    <string formatted="false" name="preference_title_mqtt_username">Korisničko ime</string>
+    <string formatted="false" name="preference_title_mqtt_password">Lozinka</string>
+    <string formatted="false" name="preference_title_mqtt_client_id">ID klijenta</string>
+    <string formatted="false" name="preference_mqtt_port_invalid">Port mora da bude broj između 1 i 65535</string>
+    <!--  -->
+    <!-- Lego Mindstorms Strings -->
+    <string formatted="false" name="nxt_brick_motor_move">Postavi NXT motor</string>
+    <string formatted="false" name="nxt_motor_speed_to">na</string>
+    <string formatted="false" name="nxt_motor_speed">brzine</string>
+    <string formatted="false" name="nxt_brick_motor_turn_angle">Okreni NXT motor</string>
+    <string formatted="false" name="nxt_motor_move_by">za</string>
+    <string formatted="false" name="nxt_motor_stop">Zaustavi NXT motor</string>
+    <string formatted="false" name="nxt_play_tone">Pusti NXT ton</string>
+    <string formatted="false" name="nxt_tone_duration">Trajanje</string>
+    <string formatted="false" name="nxt_tone_frequency">Frekvencija</string>
+    <string formatted="false" name="nxt_tone_hundred_hz">×100Hz</string>
+    <string formatted="false" name="nxt_motor_a">A</string>
+    <string formatted="false" name="nxt_motor_b">B</string>
+    <string formatted="false" name="nxt_motor_c">C</string>
+    <string formatted="false" name="nxt_motor_b_and_c">B+C</string>
+    <string formatted="false" name="nxt_motor_all">Svi</string>
+    <string formatted="false" name="nxt_choose_sensor_1">Senzor povezan na port 1</string>
+    <string formatted="false" name="nxt_choose_sensor_2">Senzor povezan na port 2</string>
+    <string formatted="false" name="nxt_choose_sensor_3">Senzor povezan na port 3</string>
+    <string formatted="false" name="nxt_choose_sensor_4">Senzor povezan na port 4</string>
+    <string formatted="false" name="nxt_no_sensor">nijedan</string>
+    <string formatted="false" name="nxt_sensor_touch">NXT senzor dodira</string>
+    <string formatted="false" name="nxt_sensor_sound">NXT senzor zvuka</string>
+    <string formatted="false" name="nxt_sensor_light">NXT senzor svetlosti</string>
+    <string formatted="false" name="nxt_sensor_light_active">NXT senzor svetlosti (aktivan)</string>
+    <string formatted="false" name="nxt_sensor_ultrasonic">NXT ultrazvučni senzor</string>
+    <string formatted="false" name="nxt_sensor_not_found">Senzor nije pronađen!</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_title">Konfiguracija NXT senzora</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog">Isključi dijalog sa informacijama</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog_description">NXT podešavanja projekta se ne prikazuju pri otvaranju projekta.</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors_description">Raspored NXT senzora po portovima zavisi od projekta i može da se podesi samo za otvorene projekte.</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_text">Trenutni projekat koristi Lego Mindstorms NXT blokove ili senzore. Da bi sve ispravno radilo, poveži senzore sa robotom na sledeći način</string>
+    <string formatted="false" name="lego_port_1">Port 1</string>
+    <string formatted="false" name="lego_port_2">Port 2</string>
+    <string formatted="false" name="lego_port_3">Port 3</string>
+    <string formatted="false" name="lego_port_4">Port 4</string>
+    <string formatted="false" name="lego_sensor_config_dont_show_again">Ne prikazuj ponovo ovu poruku.</string>
+    <string formatted="false" name="lego_sensor_port_config_dialog_title">Izaberi port za povezivanje sa %1$s.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_title">Konfiguracija EV3 senzora</string>
+    <string formatted="false" name="preference_disable_ev3_info_dialog_description">EV3 podešavanja projekta se ne prikazuju pri otvaranju projekta.</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors_description">Raspored EV3 senzora po portovima zavisi od projekta i može da se podesi samo za otvorene projekte.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_text">Trenutni projekat koristi Lego Mindstorms EV3 blokove ili senzore. Da bi sve ispravno radilo, poveži senzore sa robotom na sledeći način</string>
+    <string formatted="false" name="ev3_choose_sensor_1">Senzor povezan na port 1</string>
+    <string formatted="false" name="ev3_choose_sensor_2">Senzor povezan na port 2</string>
+    <string formatted="false" name="ev3_choose_sensor_3">Senzor povezan na port 3</string>
+    <string formatted="false" name="ev3_choose_sensor_4">Senzor povezan na port 4</string>
+    <string formatted="false" name="ev3_no_sensor">nijedan</string>
+    <string formatted="false" name="ev3_sensor_touch">EV3 senzor dodira</string>
+    <string formatted="false" name="ev3_sensor_infrared">EV3 infracrveni senzor</string>
+    <string formatted="false" name="ev3_sensor_color">EV3 senzor boje</string>
+    <string formatted="false" name="ev3_sensor_color_ambient">EV3 senzor boje (ambijentalno svetlo)</string>
+    <string formatted="false" name="ev3_sensor_color_reflected">EV3 senzor boje (odbijeno svetlo)</string>
+    <string formatted="false" name="ev3_sensor_hitechnic_color">HiTechnic senzor boje</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_c">NXT senzor temperature (°C)</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_f">NXT senzor temperature (°F)</string>
+    <string formatted="false" name="ev3_sensor_nxt_light">NXT senzor svetlosti</string>
+    <string formatted="false" name="ev3_sensor_nxt_light_active">NXT senzor svetlosti (aktivan)</string>
+    <string formatted="false" name="ev3_sensor_nxt_sound">NXT senzor zvuka</string>
+    <string formatted="false" name="ev3_sensor_nxt_ultrasonic">NXT ultrazvučni senzor</string>
+    <string formatted="false" name="ev3_motor_a">A</string>
+    <string formatted="false" name="ev3_motor_b">B</string>
+    <string formatted="false" name="ev3_motor_c">C</string>
+    <string formatted="false" name="ev3_motor_d">D</string>
+    <string formatted="false" name="ev3_motor_b_and_c">B+C</string>
+    <string formatted="false" name="ev3_motor_all">Svi</string>
+    <string formatted="false" name="ev3_play_tone">Pusti EV3 ton</string>
+    <string formatted="false" name="ev3_tone_duration_for">na</string>
+    <string formatted="false" name="ev3_tone_volume">Jačina zvuka</string>
+    <string formatted="false" name="ev3_tone_percent">%</string>
+    <string formatted="false" name="ev3_motor_stop">Zaustavi EV3 motor</string>
+    <string formatted="false" name="ev3_motor_move">Postavi EV3 motor</string>
+    <string formatted="false" name="ev3_brick_motor_turn_angle">Okreni EV3 motor</string>
+    <string formatted="false" name="ev3_motor_move_by">za</string>
+    <string formatted="false" name="ev3_set_led_status">Postavi stanje EV3 LED svetla</string>
+    <string formatted="false" name="ev3_led_status_off">Isključeno</string>
+    <string formatted="false" name="ev3_led_status_green">Zeleno</string>
+    <string formatted="false" name="ev3_led_status_red">Crveno</string>
+    <string formatted="false" name="ev3_led_status_orange">Narandžasto</string>
+    <string formatted="false" name="ev3_led_status_green_flashing">Zeleno treperi</string>
+    <string formatted="false" name="ev3_led_status_red_flashing">Crveno treperi</string>
+    <string formatted="false" name="ev3_led_status_orange_flashing">Narandžasto treperi</string>
+    <string formatted="false" name="ev3_led_status_green_pulse">Zeleno pulsira</string>
+    <string formatted="false" name="ev3_led_status_red_pulse">Crveno pulsira</string>
+    <string formatted="false" name="ev3_led_status_orange_pulse">Narandžasto pulsira</string>
+    <!--  -->
+    <!-- Drone Bricks -->
+    <string formatted="false" name="brick_drone_takeoff_land">Poleti / sleti AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_play_led_animation">Pusti animaciju svetala na AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_flip">Prevrni AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_move_left">Pomeri AR.Drone 2.0 ulevo</string>
+    <string formatted="false" name="brick_drone_move_right">Pomeri AR.Drone 2.0 udesno</string>
+    <string formatted="false" name="brick_drone_move_forward">Pomeri AR.Drone 2.0 napred</string>
+    <string formatted="false" name="brick_drone_move_backward">Pomeri AR.Drone 2.0 nazad</string>
+    <string formatted="false" name="brick_drone_move_up">Pomeri AR.Drone 2.0 nagore</string>
+    <string formatted="false" name="brick_drone_move_down">Pomeri AR.Drone 2.0 nadole</string>
+    <string formatted="false" name="brick_drone_emergency">Hitno zaustavljanje AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_turn_right">Okreni AR.Drone 2.0 udesno</string>
+    <string formatted="false" name="brick_drone_turn_left">Okreni AR.Drone 2.0 ulevo</string>
+    <string formatted="false" name="brick_drone_set_config">Postavi konfiguraciju AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_switch_camera">Promeni kameru na AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_set_altitude">Ograničenje visine</string>
+    <string formatted="false" name="brick_drone_set_vertical_speed">Ograničenje vertikalne brzine</string>
+    <string formatted="false" name="brick_drone_set_rotation_speed">Ograničenje brzine rotacije</string>
+    <string formatted="false" name="brick_drone_set_tilt_limit">Ograničenje nagiba</string>
+    <string formatted="false" name="brick_drone_with.">sa</string>
+    <string formatted="false" name="brick_drone_power">snage</string>
+    <!--  -->
+    <!-- Drone play led animation strings -->
+    <string formatted="false" name="drone_animation_blinkgreenred">Treperi zeleno-crveno</string>
+    <string formatted="false" name="drone_animation_blinkgreen">Treperi zeleno</string>
+    <string formatted="false" name="drone_animation_blinkred">Treperi crveno</string>
+    <string formatted="false" name="drone_animation_blinkorange">Treperi narandžasto</string>
+    <string formatted="false" name="drone_animation_snakegreenred">Zmija zeleno-crveno</string>
+    <string formatted="false" name="drone_animation_fire">Vatra</string>
+    <string formatted="false" name="drone_animation_standard">Standardno</string>
+    <string formatted="false" name="drone_animation_red">Crveno</string>
+    <string formatted="false" name="drone_animation_green">Zeleno</string>
+    <string formatted="false" name="drone_animation_redsnake">Crvena zmija</string>
+    <string formatted="false" name="drone_animation_blank">Prazno</string>
+    <string formatted="false" name="drone_animation_rightmissile">Desna raketa</string>
+    <string formatted="false" name="drone_animation_leftmissile">Leva raketa</string>
+    <string formatted="false" name="drone_animation_doublemissile">Dvostruka raketa</string>
+    <string formatted="false" name="drone_animation_frontleftgreenothersred">Prednje levo zeleno, ostala crvena</string>
+    <string formatted="false" name="drone_animation_frontrightgreenothersred">Prednje desno zeleno, ostala crvena</string>
+    <string formatted="false" name="drone_animation_rearrightgreenothersred">Zadnje desno zeleno, ostala crvena</string>
+    <string formatted="false" name="drone_animation_rearleftgreenothersred">Zadnje levo zeleno, ostala crvena</string>
+    <string formatted="false" name="drone_animation_leftgreenrightred">Levo zeleno, desno crveno</string>
+    <string formatted="false" name="drone_animation_leftredrightgreen">Levo crveno, desno zeleno</string>
+    <string formatted="false" name="drone_animation_blinkstandard">Standardno treptanje</string>
+    <!-- Jumping Sumo Bricks -->
+    <string formatted="false" name="brick_jumping_sumo_move_forward">Pomeri Jumping Sumo napred</string>
+    <string formatted="false" name="brick_jumping_sumo_move_backward">Pomeri Jumping Sumo nazad</string>
+    <string formatted="false" name="brick_jumping_sumo_animation">Jumping Sumo animacije</string>
+    <string formatted="false" name="brick_jumping_sumo_no_sound">Isključi zvuk za Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_long">Jumping Sumo skok u dalj</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_high">Jumping Sumo skok uvis</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_left">Okreni Jumping Sumo ulevo</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_right">Okreni Jumping Sumo udesno</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_text">stepeni</string>
+    <string formatted="false" name="brick_jumping_sumo_turn">Prevrni Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_taking_picture">Jumping Sumo snima fotografiju</string>
+    <!--  -->
+    <!-- defaultJumpingSumoValues -->
+    <string formatted="false" name="default_jumping_sumo_project_sprites_sound">Zvuk</string>
+    <!--  -->
+    <!-- Jumping Sumo animation strings -->
+    <string formatted="false" name="animation_spin">Okretanje</string>
+    <string formatted="false" name="animation_tab">Tapkanje</string>
+    <string formatted="false" name="animation_slowshake">Sporo tresenje</string>
+    <string formatted="false" name="animation_metronome">Metronom</string>
+    <string formatted="false" name="animation_ondulation">Talasanje</string>
+    <string formatted="false" name="animation_spinjump">Skok sa okretom</string>
+    <string formatted="false" name="animation_spiral">Spirala</string>
+    <string formatted="false" name="animation_slalom">Slalom</string>
+    <!-- Jumping Sumo sound strings -->
+    <string formatted="false" name="jumping_sumo_volume">Jačina zvuka</string>
+    <string formatted="false" name="sound_default">Normalan</string>
+    <string formatted="false" name="sound_robot">Robot</string>
+    <string formatted="false" name="sound_insect">Insekt</string>
+    <string formatted="false" name="sound_monster">Čudovište</string>
+    <!--  -->
+    <!-- Shared arc and go-through strings -->
+    <string formatted="false" name="direction_left">levo</string>
+    <string formatted="false" name="direction_right">desno</string>
+    <string formatted="false" name="arc_direction">Idi u luku</string>
+    <string formatted="false" name="go_through">Prođi kroz</string>
+    <string formatted="false" name="go_through_target">pa do</string>
+    <string formatted="false" name="arc_with_radius">sa poluprečnikom</string>
+    <string formatted="false" name="arc_for_degrees">za</string>
+    <!--  -->
+    <!-- Phiro bricks -->
+    <!-- motor -->
+    <string formatted="false" name="phiro_motor_stop">Zaustavi Phiro motor</string>
+    <string formatted="false" name="brick_phiro_motor_forward_action">Pokreni Phiro motor napred</string>
+    <string formatted="false" name="brick_phiro_motor_backward_action">Pokreni Phiro motor nazad</string>
+    <string formatted="false" name="phiro_motor_speed">Brzina</string>
+    <!-- sensor -->
+    <string formatted="false" name="brick_phiro_sensor_begin">Ako je Phiro</string>
+    <string formatted="false" name="brick_phiro_sensor_second_part">aktiviran</string>
+    <!-- tone -->
+    <string formatted="false" name="phiro_play_tone">Sviraj Phiro muziku\n</string>
+    <string formatted="false" name="phiro_tone_duration">Trajanje</string>
+    <string formatted="false" name="brick_phiro_select_tone">ton</string>
+    <string formatted="false" name="phiro_seconds">sekundi</string>
+    <!-- light -->
+    <string formatted="false" name="brick_phiro_rgb_led_action">Postavi Phiro svetlo</string>
+    <string formatted="false" name="phiro_rgb_led_red">Crvena</string>
+    <string formatted="false" name="phiro_rgb_led_green">Zelena</string>
+    <string formatted="false" name="phiro_rgb_led_blue">Plava</string>
+    <!--  -->
+    <!-- Phiro tone strings -->
+    <string formatted="false" name="phiro_tone_do">Do</string>
+    <string formatted="false" name="phiro_tone_re">Re</string>
+    <string formatted="false" name="phiro_tone_mi">Mi</string>
+    <string formatted="false" name="phiro_tone_fa">Fa</string>
+    <string formatted="false" name="phiro_tone_so">Sol</string>
+    <string formatted="false" name="phiro_tone_la">La</string>
+    <string formatted="false" name="phiro_tone_ti">Si</string>
+    <!--  -->
+    <!-- Phiro motor strings -->
+    <string formatted="false" name="phiro_motor_left">Levi</string>
+    <string formatted="false" name="phiro_motor_right">Desni</string>
+    <string formatted="false" name="phiro_motor_both">Oba</string>
+    <!--  -->
+    <!-- Phiro light strings -->
+    <string formatted="false" name="phiro_light_left">Levo</string>
+    <string formatted="false" name="phiro_light_right">Desno</string>
+    <string formatted="false" name="phiro_light_both">Oba</string>
+    <!--  -->
+    <!-- Phiro sensor strings -->
+    <string formatted="false" name="phiro_sensor_front_left">Prednji levi senzor</string>
+    <string formatted="false" name="phiro_sensor_front_right">Prednji desni senzor</string>
+    <string formatted="false" name="phiro_sensor_side_left">Bočni levi senzor</string>
+    <string formatted="false" name="phiro_sensor_side_right">Bočni desni senzor</string>
+    <string formatted="false" name="phiro_sensor_bottom_left">Donji levi senzor</string>
+    <string formatted="false" name="phiro_sensor_bottom_right">Donji desni senzor</string>
+    <!--  -->
+    <string formatted="false" name="color_red">crvena</string>
+    <string formatted="false" name="color_green">zelena</string>
+    <string formatted="false" name="color_blue">plava</string>
+    <!-- -->
+    <!-- Formula editor strings -->
+    <string formatted="false" name="formula_editor_data">Podaci</string>
+    <string formatted="false" name="formula_editor_true">tačno</string>
+    <string formatted="false" name="formula_editor_false">netačno</string>
+    <string formatted="false" name="formula_editor_decimal_mark">.</string>
+    <string formatted="false" name="formula_editor_title">Uređivač formula</string>
+    <string formatted="false" name="formula_editor_changes_discarded">Izmene su odbačene!</string>
+    <string formatted="false" name="formula_editor_parse_fail">Formula nije ispravna!</string>
+    <string formatted="false" name="formula_nothing_selected">Zadaj ulaznu vrednost</string>
+    <string formatted="false" name="formula_editor_parse_fail_formula_too_long">Formula je predugačka!</string>
+    <string formatted="false" name="formula_editor_choose_object_variable">Svojstva ovog lika ili objekta</string>
+    <string formatted="false" name="formula_editor_bracket_open">(</string>
+    <string formatted="false" name="formula_editor_bracket_close">)</string>
+    <string formatted="false" name="formula_editor_function_sin">sinus</string>
+    <string formatted="false" name="formula_editor_function_sin_parameter">(90)</string>
+    <string formatted="false" name="formula_editor_function_cos">kosinus</string>
+    <string formatted="false" name="formula_editor_function_cos_parameter">(360)</string>
+    <string formatted="false" name="formula_editor_function_tan">tangens</string>
+    <string formatted="false" name="formula_editor_function_tan_parameter">(45)</string>
+    <string formatted="false" name="formula_editor_function_ln">prirodni logaritam</string>
+    <string formatted="false" name="formula_editor_function_ln_parameter">(2.718281828459)</string>
+    <string formatted="false" name="formula_editor_function_log">dekadni logaritam</string>
+    <string formatted="false" name="formula_editor_function_log_parameter">(10)</string>
+    <string formatted="false" name="formula_editor_function_pi">pi</string>
+    <string formatted="false" name="formula_editor_function_pi_parameter"></string>
+    <string formatted="false" name="formula_editor_object_color">boja</string>
+    <string formatted="false" name="formula_editor_function_sqrt">kvadratni koren</string>
+    <string formatted="false" name="formula_editor_function_sqrt_parameter">(4)</string>
+    <string formatted="false" name="formula_editor_function_rand">nasumična vrednost od do</string>
+    <string formatted="false" name="formula_editor_function_rand_parameter">(1,6)</string>
+    <string formatted="false" name="formula_editor_function_abs">apsolutna vrednost</string>
+    <string formatted="false" name="formula_editor_function_abs_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_round">zaokruži</string>
+    <string formatted="false" name="formula_editor_function_round_parameter">(1.6)</string>
+    <string formatted="false" name="formula_editor_function_mod">modulo</string>
+    <string formatted="false" name="formula_editor_function_mod_parameter">(3,2)</string>
+    <string formatted="false" name="formula_editor_function_arcsin">arksinus</string>
+    <string formatted="false" name="formula_editor_function_arcsin_parameter">(0.5)</string>
+    <string formatted="false" name="formula_editor_function_arccos">arkkosinus</string>
+    <string formatted="false" name="formula_editor_function_arccos_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_arctan">arktangens</string>
+    <string formatted="false" name="formula_editor_function_arctan_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_arctan2">arktangens2</string>
+    <string formatted="false" name="formula_editor_function_arctan2_parameter">(-1, 0)</string>
+    <string formatted="false" name="formula_editor_function_exp">eksponent</string>
+    <string formatted="false" name="formula_editor_function_exp_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_power">stepen</string>
+    <string formatted="false" name="formula_editor_function_power_parameter">(2,3)</string>
+    <string formatted="false" name="formula_editor_function_floor">zaokruži naniže</string>
+    <string formatted="false" name="formula_editor_function_floor_parameter">(0.7)</string>
+    <string formatted="false" name="formula_editor_function_ceil">zaokruži naviše</string>
+    <string formatted="false" name="formula_editor_function_ceil_parameter">(0.3)</string>
+    <string formatted="false" name="formula_editor_function_max">maksimum od</string>
+    <string formatted="false" name="formula_editor_function_max_parameter">(5,4)</string>
+    <string formatted="false" name="formula_editor_function_min">minimum od</string>
+    <string formatted="false" name="formula_editor_function_min_parameter">(7,2)</string>
+    <string formatted="false" name="formula_editor_function_if_then_else">ako onda inače</string>
+    <string formatted="false" name="formula_editor_function_if_then_else_parameter">(netačno, 2, 3)</string>
+    <string formatted="false" name="formula_editor_function_true">tačno</string>
+    <string formatted="false" name="formula_editor_function_false">netačno</string>
+    <string formatted="false" name="formula_editor_function_length">dužina</string>
+    <string formatted="false" name="formula_editor_function_length_parameter">(\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_letter">slovo</string>
+    <string formatted="false" name="formula_editor_function_letter_parameter">(1,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_subtext">podtekst</string>
+    <string formatted="false" name="formula_editor_function_subtext_parameter">(3,5,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_join">spoji</string>
+    <string formatted="false" name="formula_editor_function_join_parameter">(\'hello\',\' world\')</string>
+    <string formatted="false" name="formula_editor_function_join3">spoji</string>
+    <string formatted="false" name="formula_editor_function_join3_parameter">(\'hello\',\' world\',\'!\')</string>
+    <string formatted="false" name="formula_editor_function_regex">regularni izraz</string>
+    <string formatted="false" name="formula_editor_function_regex_parameter">(\' an? ([^ .]+)\',\'I am a panda.\')</string>
+    <string formatted="false" name="formula_editor_function_regex_assistant">Pomoćnik za regularne izraze</string>
+    <string formatted="false" name="formula_editor_dialog_regular_expression_assistant_title">Pomoćnik za regularne izraze</string>
+    <string formatted="false" name="formula_editor_function_regex_html_extractor_not_found">Ključna reč nije pronađena.</string>
+    <string formatted="false" name="formula_editor_function_regex_json_extractor_title">JSON izdvajač</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_digital">arduino digitalni pin</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_analog">arduino analogni pin</string>
+    <string formatted="false" name="formula_editor_function_raspi_read_pin_value_digital">raspberry pi pin</string>
+    <string formatted="false" name="formula_editor_function_pin_default_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_finger_x">dodir pozornice x</string>
+    <string formatted="false" name="formula_editor_function_finger_y">dodir pozornice y</string>
+    <string formatted="false" name="formula_editor_function_is_finger_touching">pozornica je dodirnuta</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_x">dodir pozornice x</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_y">dodir pozornice y</string>
+    <string formatted="false" name="formula_editor_function_is_multi_finger_touching">pozornica je dodirnuta</string>
+    <string formatted="false" name="formula_editor_function_index_of_last_finger">indeks poslednjeg dodira pozornice</string>
+    <string formatted="false" name="formula_editor_function_number_of_current_touches">broj trenutnih dodira</string>
+    <string formatted="false" name="formula_editor_function_index_of_current_touch">indeks trenutnog dodira</string>
+    <string formatted="false" name="formula_editor_function_no_parameter"></string>
+    <string formatted="false" name="formula_editor_function_touch_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_list_item">stavka</string>
+    <string formatted="false" name="formula_editor_function_list_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_contains">sadrži</string>
+    <string formatted="false" name="formula_editor_function_contains_parameter">(*list name*,1)</string>
+    <string formatted="false" name="formula_editor_function_index_of_item">indeks stavke</string>
+    <string formatted="false" name="formula_editor_function_index_of_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_number_of_items">broj stavki</string>
+    <string formatted="false" name="formula_editor_function_number_of_items_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_flatten">spoj stavke</string>
+    <string formatted="false" name="formula_editor_function_flatten_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_collision">dodiruje lik ili objekat</string>
+    <string formatted="false" name="formula_editor_function_collides_with_edge">dodiruje ivicu</string>
+    <string formatted="false" name="formula_editor_function_touched">dodiruje prst</string>
+    <string formatted="false" name="formula_editor_function_collides_with_color">dodiruje boju</string>
+    <string formatted="false" name="formula_editor_function_color_touches_color">boja dodiruje boju</string>
+    <string formatted="false" name="formula_editor_sensor_color_at_x_y">boja na x y</string>
+    <string formatted="false" name="formula_editor_sensor_color_equals_color">boja jednaka boji uz toleranciju u %</string>
+    <string formatted="false" name="formula_editor_sensor_x_acceleration">ubrzanje x</string>
+    <string formatted="false" name="formula_editor_sensor_y_acceleration">ubrzanje y</string>
+    <string formatted="false" name="formula_editor_sensor_z_acceleration">ubrzanje z</string>
+    <string formatted="false" name="formula_editor_sensor_compass_direction">smer kompasa</string>
+    <string formatted="false" name="formula_editor_sensor_latitude">geografska širina</string>
+    <string formatted="false" name="formula_editor_sensor_longitude">geografska dužina</string>
+    <string formatted="false" name="formula_editor_sensor_location_accuracy">tačnost lokacije</string>
+    <string formatted="false" name="formula_editor_sensor_altitude">nadmorska visina</string>
+    <string formatted="false" name="formula_editor_sensor_user_language">jezik korisnika</string>
+    <string formatted="false" name="formula_editor_sensor_x_inclination">nagib x</string>
+    <string formatted="false" name="formula_editor_sensor_y_inclination">nagib y</string>
+    <string formatted="false" name="formula_editor_sensor_loudness">jačina zvuka</string>
+    <string formatted="false" name="formula_editor_sensor_timer">tajmer</string>
+    <string formatted="false" name="formula_editor_sensor_date_year">godina</string>
+    <string formatted="false" name="formula_editor_sensor_date_month">mesec</string>
+    <string formatted="false" name="formula_editor_sensor_date_day">dan</string>
+    <string formatted="false" name="formula_editor_sensor_date_weekday">dan u nedelji</string>
+    <string formatted="false" name="formula_editor_sensor_time_hour">sat</string>
+    <string formatted="false" name="formula_editor_sensor_time_minute">minut</string>
+    <string formatted="false" name="formula_editor_sensor_time_second">sekunda</string>
+    <string formatted="false" name="formula_editor_sensor_drone_battery_status">stanje baterije drona</string>
+    <string formatted="false" name="formula_editor_sensor_drone_emergency_state">hitno stanje drona</string>
+    <string formatted="false" name="formula_editor_sensor_drone_flying">dron leti</string>
+    <string formatted="false" name="formula_editor_sensor_drone_initialized">dron je pokrenut</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_active">USB drona je aktivan</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_remaining_time">preostalo vreme USB-a drona</string>
+    <string formatted="false" name="formula_editor_sensor_drone_camera_ready">kamera drona je spremna</string>
+    <string formatted="false" name="formula_editor_sensor_drone_record_ready">snimanje drona je spremno</string>
+    <string formatted="false" name="formula_editor_sensor_drone_recording">kamera drona snima</string>
+    <string formatted="false" name="formula_editor_sensor_drone_num_frames">broj kadrova kamere drona</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_1">NXT senzor 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_2">NXT senzor 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_3">NXT senzor 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_4">NXT senzor 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_1">EV3 senzor 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_2">EV3 senzor 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_3">EV3 senzor 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_4">EV3 senzor 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_touch">NXT dodir</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_sound">NXT zvuk</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light">NXT svetlost</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light_active">NXT svetlost (aktivno)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_ultrasonic">NXT ultrazvuk</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_touch">EV3 dodir</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_infrared">EV3 infracrveno</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color">EV3 boja</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_ambient">EV3 boja ambijentalnog svetla</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_reflected">EV3 boja odbijenog svetla</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_hitechnic_color">EV3 HiTechnic boja</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_c">EV3 NXT temperatura u °C</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_f">EV3 NXT temperatura u °F</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light">EV3 NXT svetlost</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light_active">EV3 NXT svetlost (aktivno)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_sound">EV3 NXT zvuk</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_ultrasonic">EV3 NXT ultrazvuk</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_a_pressed">kontroler A pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_b_pressed">kontroler B pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_up_pressed">kontroler gore pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_down_pressed">kontroler dole pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_pressed">kontroler levo pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_pressed">kontroler desno pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_a_pressed">dugme kontrolera A▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_b_pressed">dugme kontrolera B▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_x_pressed">dugme kontrolera X▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_y_pressed">dugme kontrolera Y▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_up_pressed">dugme kontrolera gore▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_down_pressed">dugme kontrolera dole▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_left_pressed">dugme kontrolera levo▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_right_pressed">dugme kontrolera desno▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_start_pressed">dugme kontrolera start▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_select_pressed">dugme kontrolera select▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l1_pressed">dugme kontrolera L1▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l2_pressed">dugme kontrolera L2▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r1_pressed">dugme kontrolera R1▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r2_pressed">dugme kontrolera R2▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_any_pressed">dugme kontrolera bilo koje▾ pritisnuto</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_x">leva palica kontrolera x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_y">leva palica kontrolera y</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_x">desna palica kontrolera x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_y">desna palica kontrolera y</string>
+    <string formatted="false" name="preference_title_enable_physical_gamepad_bricks">Proširenje kontroler</string>
+    <string formatted="false" name="preference_description_physical_gamepad_bricks">Dozvoli korišćenje fizičkog kontrolera</string>
+    <string formatted="false" name="preference_gamepad_enable_bricks">Uključi blokove i senzore</string>
+    <string formatted="false" name="preference_title_gamepad_swap_face_buttons">Zameni A/B i X/Y</string>
+    <string formatted="false" name="preference_description_gamepad_swap_face_buttons">Za kontrolere koji A i B, kao i X i Y, prijavljuju obrnuto</string>
+    <string formatted="false" name="preference_title_gamepad_detect_face_buttons">Prepoznaj raspored dugmadi</string>
+    <string formatted="false" name="preference_description_gamepad_detect_face_buttons">Jednim pritiskom na A saznaj da li treba zameniti A/B i X/Y</string>
+    <string formatted="false" name="dialog_gamepad_detect_face_buttons">Pritisni dugme označeno sa A na kontroleru ili donje dugme ako dugmad ima simbole.</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_as_labeled">A se prijavljuje kao A, pa A/B i X/Y nisu zamenjeni</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_swapped">A se prijavljuje kao B, pa su A/B i X/Y zamenjeni</string>
+    <string formatted="false" name="preference_title_gamepad_keylinker">Aplikacija KeyLinker</string>
+    <string formatted="false" name="preference_description_gamepad_keylinker">Neki kontroleri mogu da se podese aplikacijom KeyLinker kompanije ShenZhen ZhiXu Technology Co., Ltd., na primer za drugačiji raspored dugmadi ili za podešavanje centra i krive odziva palica.</string>
+    <string formatted="false" name="formula_editor_sensor_stage_width">širina pozornice</string>
+    <string formatted="false" name="formula_editor_sensor_stage_height">visina pozornice</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_left">phiro prednji levi senzor</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_right">phiro prednji desni senzor</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_left">phiro bočni levi senzor</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_right">phiro bočni desni senzor</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_left">phiro donji levi senzor</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_right">phiro donji desni senzor</string>
+    <string formatted="false" name="formula_editor_nfc_tag_id">ID NFC oznake</string>
+    <string formatted="false" name="formula_editor_nfc_tag_message">poruka NFC oznake</string>
+    <string formatted="false" name="formula_editor_object_x">položaj x</string>
+    <string formatted="false" name="formula_editor_object_y">položaj y</string>
+    <string formatted="false" name="formula_editor_object_transparency">providnost</string>
+    <string formatted="false" name="formula_editor_object_brightness">osvetljenost</string>
+    <string formatted="false" name="formula_editor_object_size">veličina</string>
+    <string formatted="false" name="formula_editor_object_rotation">smer kretanja</string>
+    <string formatted="false" name="formula_editor_object_rotation_look">smer izgleda</string>
+    <string formatted="false" name="formula_editor_object_layer">sloj</string>
+    <string formatted="false" name="formula_editor_object_x_velocity">brzina x</string>
+    <string formatted="false" name="formula_editor_object_y_velocity">brzina y</string>
+    <string formatted="false" name="formula_editor_object_angular_velocity">ugaona brzina</string>
+    <string formatted="false" name="formula_editor_object_look_number">broj izgleda</string>
+    <string formatted="false" name="formula_editor_object_look_name">ime izgleda</string>
+    <string formatted="false" name="formula_editor_object_number_of_looks">broj izgleda ukupno</string>
+    <string formatted="false" name="formula_editor_object_background_number">broj pozadine</string>
+    <string formatted="false" name="formula_editor_object_background_name">ime pozadine</string>
+    <string formatted="false" name="formula_editor_object_number_of_backgrounds">broj pozadina ukupno</string>
+    <string formatted="false" name="formula_editor_object_distance_to">udaljenost do položaja dodira</string>
+    <string formatted="false" name="formula_editor_confirm">Potvrdi</string>
+    <string formatted="false" name="formula_editor_object">Svojstva</string>
+    <string formatted="false" name="formula_editor_functions">Funkcije</string>
+    <string formatted="false" name="formula_editor_logic">Logika</string>
+    <string formatted="false" name="formula_editor_device">Senzori</string>
+    <string formatted="false" name="formula_editor_device_sensors">Senzori uređaja</string>
+    <string formatted="false" name="formula_editor_functions_maths">Matematika</string>
+    <string formatted="false" name="formula_editor_functions_strings">Tekst</string>
+    <string formatted="false" name="formula_editor_functions_lists">Liste</string>
+    <string formatted="false" name="formula_editor_logic_boolean">Logički (Bulovi) operatori i konstante</string>
+    <string formatted="false" name="formula_editor_logic_comparison">Operatori poređenja</string>
+    <string formatted="false" name="formula_editor_object_look">Svojstva izgleda</string>
+    <string formatted="false" name="formula_editor_object_movement">Svojstva kretanja</string>
+    <string formatted="false" name="formula_editor_device_face_detection">Prepoznavanje lica</string>
+    <string formatted="false" name="formula_editor_device_face_name_detection">Prepoznavanje imena po licu</string>
+    <string formatted="false" name="formula_editor_device_pose_detection">Prepoznavanje položaja tela</string>
+    <string formatted="false" name="formula_editor_device_text_recognition">Prepoznavanje teksta</string>
+    <string formatted="false" name="formula_editor_device_object_recognition">Prepoznavanje predmeta</string>
+    <string formatted="false" name="formula_editor_device_date_and_time">Datum i vreme</string>
+    <string formatted="false" name="formula_editor_device_touch_detection">Prepoznavanje dodira</string>
+    <string formatted="false" name="formula_editor_device_lego_nxt">Lego Mindstorms NXT</string>
+    <string formatted="false" name="formula_editor_device_lego_ev3">Lego Mindstorms EV3</string>
+    <string formatted="false" name="formula_editor_device_arduino">Arduino</string>
+    <string formatted="false" name="formula_editor_device_phiro">Phiro</string>
+    <string formatted="false" name="formula_editor_device_raspberry">Raspberry Pi</string>
+    <string formatted="false" name="formula_editor_device_drone">Dron</string>
+    <string formatted="false" name="formula_editor_device_nfc">NFC</string>
+    <string formatted="false" name="formula_editor_device_cast">Chromecast</string>
+    <string formatted="false" name="formula_editor_device_gamepad">Kontroler</string>
+    <string formatted="false" name="formula_editor_string">Abv</string>
+    <string formatted="false" name="formula_editor_logic_notequal">≠</string>
+    <string formatted="false" name="formula_editor_logic_lesserthan">&lt;</string>
+    <string formatted="false" name="formula_editor_logic_greaterthan">&gt;</string>
+    <string formatted="false" name="formula_editor_logic_and">i</string>
+    <string formatted="false" name="formula_editor_logic_or">ili</string>
+    <string formatted="false" name="formula_editor_logic_not">ne</string>
+    <string formatted="false" name="formula_editor_logic_greaterequal">≥</string>
+    <string formatted="false" name="formula_editor_logic_leserequal">≤</string>
+    <string formatted="false" name="formula_editor_logic_equal">=</string>
+    <string formatted="false" name="formula_editor_operator_mult">×</string>
+    <string formatted="false" name="formula_editor_operator_plus">+</string>
+    <string formatted="false" name="formula_editor_operator_minus">-</string>
+    <string formatted="false" name="formula_editor_operator_divide">÷</string>
+    <string formatted="false" name="formula_editor_operator_power">^</string>
+    <string formatted="false" name="formula_editor_image_button_description_delete">obriši</string>
+    <string formatted="false" name="formula_editor_image_button_description_calculate">izračunaj</string>
+    <string formatted="false" name="formula_editor_image_button_description_confirm">potvrdi</string>
+    <string formatted="false" name="formula_editor_image_button_description_color_picker">birač boja</string>
+    <string formatted="false" name="formula_editor_image_button_description_functions_toggle">prikaži/sakrij funkcije</string>
+    <string formatted="false" name="formula_editor_variable_dialog_title">Nova promenljiva</string>
+    <string formatted="false" name="formula_editor_list_dialog_title">Nova lista</string>
+    <string formatted="false" name="formula_editor_regex_html_extractor_dialog_title">HTML izdvajač</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_message">Da li želiš da sačuvaš izmene?</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_title">Sačuvati izmene?</string>
+    <string formatted="false" name="formula_editor_new_string_name">Novi tekst</string>
+    <string formatted="false" name="formula_editor_dialog_change_text">Izmeni tekst</string>
+    <string formatted="false" name="formula_editor_dialog_change_regular_expression">Izmeni regularni izraz</string>
+    <string formatted="false" name="formula_editor_fragment_data_current_items">trenutne stavke</string>
+    <string formatted="false" name="formula_editor_data_dialog_is_list">Neka bude lista</string>
+    <string formatted="false" name="formula_editor_sensor_face_detected">prvo lice je vidljivo</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold">prepoznato ime lica sa pragom</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold_parameter">(0.53)</string>
+    <string formatted="false" name="formula_editor_sensor_face_size">veličina prvog lica</string>
+    <string formatted="false" name="formula_editor_sensor_face_x_position">položaj x prvog lica</string>
+    <string formatted="false" name="formula_editor_sensor_face_y_position">položaj y prvog lica</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_detected">drugo lice je vidljivo</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_size">veličina drugog lica</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_x_position">položaj x drugog lica</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_y_position">položaj y drugog lica</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_x">vrh glave x</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_y">vrh glave y</string>
+    <string formatted="false" name="formula_editor_sensor_neck_x">vrat x</string>
+    <string formatted="false" name="formula_editor_sensor_neck_y">vrat y</string>
+    <string formatted="false" name="formula_editor_sensor_nose_x">nos x</string>
+    <string formatted="false" name="formula_editor_sensor_nose_y">nos y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_x">unutrašnji ugao levog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_y">unutrašnji ugao levog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_x">sredina levog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_y">sredina levog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_x">spoljašnji ugao levog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_y">spoljašnji ugao levog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_x">unutrašnji ugao desnog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_y">unutrašnji ugao desnog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_x">sredina desnog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_y">sredina desnog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_x">spoljašnji ugao desnog oka x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_y">spoljašnji ugao desnog oka y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_x">levo uvo x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_y">levo uvo y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_x">desno uvo x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_y">desno uvo y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_x">levi ugao usana x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_y">levi ugao usana y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_x">desni ugao usana x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_y">desni ugao usana y</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_x">levo rame x</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_y">levo rame y</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_x">desno rame x</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_y">desno rame y</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_x">levi lakat x</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_y">levi lakat y</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_x">desni lakat x</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_y">desni lakat y</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_x">levi ručni zglob x</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_y">levi ručni zglob y</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_x">desni ručni zglob x</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_y">desni ručni zglob y</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_x">zglob levog malog prsta x</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_y">zglob levog malog prsta y</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_x">zglob desnog malog prsta x</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_y">zglob desnog malog prsta y</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_x">zglob levog kažiprsta x</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_y">zglob levog kažiprsta y</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_x">zglob desnog kažiprsta x</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_y">zglob desnog kažiprsta y</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_x">zglob levog palca x</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_y">zglob levog palca y</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_x">zglob desnog palca x</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_y">zglob desnog palca y</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_x">levi kuk x</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_y">levi kuk y</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_x">desni kuk x</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_y">desni kuk y</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_x">levo koleno x</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_y">levo koleno y</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_x">desno koleno x</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_y">desno koleno y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_x">levi skočni zglob x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_y">levi skočni zglob y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_x">desni skočni zglob x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_y">desni skočni zglob y</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_x">leva peta x</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_y">leva peta y</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_x">desna peta x</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_y">desna peta y</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_x">vrh levog stopala x</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_y">vrh levog stopala y</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_x">vrh desnog stopala x</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_y">vrh desnog stopala y</string>
+    <string formatted="false" name="formula_editor_sensor_text_from_camera">tekst sa kamere</string>
+    <string formatted="false" name="formula_editor_sensor_text_blocks_number">broj blokova teksta</string>
+    <string formatted="false" name="formula_editor_function_text_block_x">x bloka teksta sa kamere</string>
+    <string formatted="false" name="formula_editor_function_text_block_y">y bloka teksta sa kamere</string>
+    <string formatted="false" name="formula_editor_function_text_block_size">veličina bloka teksta sa kamere</string>
+    <string formatted="false" name="formula_editor_function_text_block_from_camera">blok teksta sa kamere</string>
+    <string formatted="false" name="formula_editor_function_text_block_language_from_camera">jezik bloka teksta sa kamere</string>
+    <string formatted="false" name="formula_editor_function_text_block_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_get_id_of_detected_object">ID prepoznatog predmeta</string>
+    <string formatted="false" name="formula_editor_function_object_with_id_visible">predmet sa ID je vidljiv</string>
+    <string formatted="false" name="formula_editor_intro_title_formula_editor">Uređivač formula</string>
+    <string formatted="false" name="formula_editor_intro_summary_formula_editor">U uređivaču formula možeš da praviš matematičke i logičke formule koje možeš da koristiš u svojim blokovima.\n\nNastavi dodirom na „DALJE“ ili izađi pomoću „PRESKOČI“.</string>
+    <string formatted="false" name="formula_editor_intro_title_input_field">Polje za unos</string>
+    <string formatted="false" name="formula_editor_intro_summary_input_field">Ovde možeš da vidiš i izmeniš svoju formulu.</string>
+    <string formatted="false" name="formula_editor_intro_title_keyboard">Tastatura</string>
+    <string formatted="false" name="formula_editor_intro_summary_keyboard">Ovde možeš da napraviš svoju formulu, baš kao na kalkulatoru.</string>
+    <string formatted="false" name="formula_editor_intro_title_compute">Izračunaj</string>
+    <string formatted="false" name="formula_editor_intro_summary_compute">Da bi video trenutni rezultat svoje formule, možeš da koristiš „Izračunaj“.</string>
+    <string formatted="false" name="formula_editor_intro_title_object">Svojstva</string>
+    <string formatted="false" name="formula_editor_intro_summary_object">Ovo je skup vrednosti koje opisuju svojstva tvog trenutnog lika ili objekta. Na primer, x i y koordinate ili trenutna brzina.</string>
+    <string formatted="false" name="formula_editor_intro_title_functions">Funkcije</string>
+    <string formatted="false" name="formula_editor_intro_summary_functions">Kao kalkulator, uređivač formula nudi mnogo matematičkih funkcija.\nU njemu ćeš naći trigonometrijske funkcije kao što su „sin“ i „cos“, generator nasumičnih brojeva i funkcije za tekst i liste.</string>
+    <string formatted="false" name="formula_editor_intro_title_logic">Logika</string>
+    <string formatted="false" name="formula_editor_intro_summary_logic">Logika služi za poređenje vrednosti i kombinovanje logičkih formula.\nZa poređenje vrednosti možeš da koristiš logičke operacije kao što su „&gt;“ (veće od) ili „=“ (jednako).\nZa kombinovanje logičkih formula možeš da koristiš logičke operacije kao što su „I“, „ILI“ i „NE“.</string>
+    <string formatted="false" name="formula_editor_intro_title_device">Senzori</string>
+    <string formatted="false" name="formula_editor_intro_summary_device">U „Senzorima“ možeš da nađeš podatke koje beleži tvoj uređaj.\nNa primer, nagib uređaja ili jačinu zvuka u tvojoj okolini.</string>
+    <string formatted="false" name="formula_editor_intro_title_data">Podaci</string>
+    <string formatted="false" name="formula_editor_intro_summary_data">Ovde možeš da nađeš promenljive i liste koje se koriste u tvom projektu. \nMožeš jednostavno da ih ubaciš u formulu ili da dodaš nove.</string>
+    <string formatted="false" name="formula_editor_listening_language_sensor">jezik slušanja</string>
+    <string formatted="false" name="formula_editor_speech_recognition">Prepoznavanje govora</string>
+    <string formatted="false" name="camera_error_text_detection">Došlo je do problema pri prepoznavanju teksta. Neke komponente se možda još preuzimaju u pozadini. Proveri da li si povezan na internet i pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="warning_formula_recognized">Uneo si tekst koji izgleda kao formula. Ako želiš da koristiš funkcije, senzore, promenljive i druge elemente formule, izaberi ih pomoću dugmadi u uređivaču formula.</string>
+    <!--  -->
+    <!-- Brick Data Editor Strings -->
+    <string formatted="false" name="brick_show_variable">Prikaži promenljivu</string>
+    <string formatted="false" name="brick_hide_variable">Sakrij promenljivu</string>
+    <string formatted="false" name="brick_show_variable_position">na</string>
+    <string formatted="false" name="brick_show_variable_size">veličina:</string>
+    <string formatted="false" name="brick_show_variable_color">boja:</string>
+    <string formatted="false" name="brick_show_variable_aligned">poravnanje</string>
+    <string formatted="false" name="brick_show_variable_aligned_centered">po sredini</string>
+    <string formatted="false" name="brick_show_variable_aligned_left">levo</string>
+    <string formatted="false" name="brick_show_variable_aligned_right">desno</string>
+    <string formatted="false" name="brick_context_dialog_pick_color">Izaberi boju</string>
+    <string formatted="false" name="brick_context_dialog_pick_note">Izaberi notu</string>
+    <!-- -->
+    <!-- Camera related strings -->
+    <string formatted="false" name="brick_video">Podesi kameru:</string>
+    <string formatted="false" name="video_brick_camera_on">uključena</string>
+    <string formatted="false" name="video_brick_camera_off">isključena</string>
+    <string formatted="false" name="brick_choose_camera">Koristi kameru:</string>
+    <string formatted="false" name="choose_camera_front">prednja</string>
+    <string formatted="false" name="choose_camera_back">zadnja</string>
+    <string formatted="false" name="camera_error_generic">Došlo je do greške pri korišćenju kamere.</string>
+    <string formatted="false" name="camera_error_face_detection">Došlo je do problema pri prepoznavanju lica. Neke komponente se možda još preuzimaju u pozadini. Proveri da li si povezan na internet i pokušaj ponovo kasnije.</string>
+    <!-- -->
+    <!-- Cast strings -->
+    <string formatted="false" name="cast_gamepad_A">A</string>
+    <string formatted="false" name="cast_gamepad_B">B</string>
+    <string formatted="false" name="cast_gamepad_up">gore</string>
+    <string formatted="false" name="cast_gamepad_down">dole</string>
+    <string formatted="false" name="cast_gamepad_left">levo</string>
+    <string formatted="false" name="cast_gamepad_right">desno</string>
+    <string formatted="false" name="cast_error_not_connected_msg">Prvo se poveži sa svojim Chromecast uređajem</string>
+    <string formatted="false" name="cast_error_cast_bricks_in_no_cast_project">Tvoj projekat koristi Chromecast blokove i ne može da se pokrene lokalno</string>
+    <string formatted="false" name="cast_device_selector_dialog_title">Prebaci na</string>
+    <string formatted="false" name="cast_button_menu_item_title">Dugme za prebacivanje</string>
+    <string formatted="false" name="cast_ready_to_cast">Spremno za prebacivanje na</string>
+    <string formatted="false" name="cast_enable_cast_feature">Chromecast funkcije su isključene. Uključi ih u podešavanjima.</string>
+    <string formatted="false" name="cast_searching_for_cast_devices">Traženje Chromecast uređaja</string>
+    <string formatted="false" name="cast_trouble_finding_devices_tip">.\nNe vidiš svoj uređaj? Pokušaj da isključiš i ponovo uključiš Wi-Fi na uređaju.</string>
+    <string formatted="false" name="cast_connection_timout_msg">Vreme za povezivanje je isteklo. Pokušaj ponovo.</string>
+    <string formatted="false" name="cast_screen_pause_text">Pauzirano</string>
+    <!-- -->
+    <string formatted="false" name="deletion_alert_title">Obrisati?</string>
+    <string formatted="false" name="deletion_alert_text">Brisanje promenljive ili liste koja se još koristi može da izazove greške. Ovo ne možeš da opozoveš!</string>
+    <!-- Upload progress dialog -->
+    <string formatted="false" name="progress_upload_dialog_message">Tvoj projekat se otprema na sajt za deljenje ove aplikacije, gde drugi mogu da ga koriste i preuzmu. Svoj projekat možeš da preuzmeš i kao samostalnu aplikaciju.</string>
+    <string formatted="false" name="progress_upload_dialog_failed">Otpremanje nije uspelo. Funkcija otpremanja trenutno nije dostupna. Pokušaj ponovo kasnije.</string>
+    <string formatted="false" name="progress_upload_dialog_show_program">Prikaži projekat</string>
+    <!--  -->
+    <!-- unchanged upload dialog -->
+    <string formatted="false" name="unchanged_upload_warning">Projekat koji pokušavaš da otpremiš već postoji na platformi zajednice u potpuno istom obliku. Izmeni svoj projekat, najbolje tako što ćeš ga poboljšati, pre nego što otpremiš svoj remiks.</string>
+    <string formatted="false" name="unchanged_upload_info">Razmisli o tome da originalnom autoru uputiš nekoliko lepih reči u odeljku „Zasluge“ na sajtu zajednice ili u opcijama projekta. Imaj na umu da će taj korisnik dobiti obaveštenje kada uspešno otpremiš projekat.</string>
+    <string formatted="false" name="unchanged_upload_url">Da saznaš više o remiksima, poseti %1s.</string>
+    <!-- -->
+    <!-- Snackbar hints -->
+    <string formatted="false" name="got_it">Razumem</string>
+    <string formatted="false" name="preference_description_hints">Uključi da bi se prikazivali saveti</string>
+    <string formatted="false" name="preference_title_enable_hints">Prikaži savete</string>
+    <string formatted="false" name="hint_category">Svi blokovi su razvrstani u kategorije. Izaberi kategoriju koju tražiš.</string>
+    <string formatted="false" name="hint_bricks">Da dodaš blok u skriptu, dodirni blok koji želiš da koristiš.</string>
+    <string formatted="false" name="hint_scripts">Skripta određuje ponašanje tvog lika ili objekta. Da dodaš blokove u skriptu, dodirni simbol „+“.</string>
+    <string formatted="false" name="hint_looks">Ovde su različiti izgledi tvog lika ili objekta. Da dodaš novi izgled, dodirni simbol „+“.</string>
+    <string formatted="false" name="hint_sounds">Ovde možeš da dodaš nove zvukove svom liku ili objektu. Ne zaboravi da koristiš blok iz kategorije „Zvuk“.</string>
+    <string formatted="false" name="hint_objects">Tvoj program se sastoji od različitih likova i objekata koji mogu da utiču jedni na druge. Da dodaš novi lik ili objekat, dodirni simbol „+“.</string>
+    <!--  -->
+    <!-- Dialog Disable hints -->
+    <string formatted="false" name="dialog_disable_hints_title">Prikazivati savete?</string>
+    <string formatted="false" name="dialog_disable_hints_text">Saveti ti pružaju korisne informacije dok praviš svoj prvi projekat.\n\nPrikazivanje saveta možeš da promeniš u podešavanjima.</string>
+    <string formatted="false" name="dialog_disable_hints_button_hide">SAKRIJ</string>
+    <string formatted="false" name="dialog_disable_hints_button_show">PRIKAŽI</string>
+    <!--  -->
+    <!-- Crash report dialog -->
+    <!--  -->
+    <!-- Multilingual List -->
+    <string formatted="false" name="device_language">Jezik tvog uređaja</string>
+    <!-- Symbols -->
+    <string formatted="false" name="percent_symbol">%</string>
+    <string formatted="false" name="hertz_symbol">㎐</string>
+    <string formatted="false" name="no_internet_connection">Nema internet veze. Proveri da li su uključeni Wi-Fi ili mobilni podaci.</string>
+    <string formatted="false" name="edit">Izmeni</string>
+    <string formatted="false" name="data_value">Vrednost</string>
+    <string formatted="false" name="category_recently_used">Nedavno korišćeno</string>
+    <string formatted="false" name="new_sprite_dialog_place_visually">Postavi vizuelno</string>
+    <string formatted="false" name="place_visually_text">Od tebe će biti zatraženo da postaviš novi lik ili objekat na pozornicu.</string>
+    <string formatted="false" name="new_empty_sprite_note">Napomena: lik ili objekat će biti napravljen bez izgleda.</string>
+    <!-- Information -->
+    <string formatted="false" name="no_variable_selected">Nije izabrana nijedna promenljiva</string>
+    <string formatted="false" name="search">Pretraga</string>
+    <string formatted="false" name="no_results_found">Nema rezultata</string>
+    <string formatted="false" name="query_field_is_empty">Polje za pretragu je prazno</string>
+    <string formatted="false" name="paste">Nalepi</string>
+    <!-- Particle Effects -->
+    <string formatted="false" name="fade_particle_effect">Efekat čestica:</string>
+    <string formatted="false" name="particle_effects_fade_in">postepeno pojavljivanje</string>
+    <string formatted="false" name="particle_effects_fade_out">postepeno nestajanje</string>
+    <string formatted="false" name="turn_particle_effect_additivity">Aditivnost efekta čestica:</string>
+    <string formatted="false" name="particle_effects_additive_on">uključena</string>
+    <string formatted="false" name="particle_effects_additive_off">isključena</string>
+    <string formatted="false" name="set_particle_color_to">Postavi boju čestica na</string>
+    <string formatted="false" name="undo_sort">Poništi sortiranje</string>
+    <string formatted="false" name="sort">Sortiraj</string>
+    <string formatted="false" name="checkbox">polje za potvrdu</string>
+    <!-- Shortcut strings -->
+    <string formatted="false" name="pin_to_home_screen">Zakači na početni ekran</string>
+    <string formatted="false" name="shortcut_not_supported">Prečice nisu podržane na ovom uređaju</string>
+    <string formatted="false" name="project_busy_try_again">Projekat je zauzet, pokušaj ponovo</string>
+    <string formatted="false" name="shortcut_project_not_found">Projekat nije pronađen, prečica je onemogućena</string>
+    <string formatted="false" name="shortcut_permission_required_message">Ovaj uređaj zahteva dozvolu za prečice pre dodavanja prečice na početni ekran. Daj dozvolu u podešavanjima.</string>
+    <string formatted="false" name="miui_open_settings">Otvori podešavanja</string>
+    <string formatted="false" name="shortcut_already_pinned">Ovaj projekat je već zakačen na tvoj početni ekran</string>
+    <string formatted="false" name="face_train_title">Imena lica</string>
+    <string formatted="false" name="face_train_choose_name">Dodirni ime da dodaš fotografije</string>
+    <string formatted="false" name="face_train_retrain">Prepoznavanje lica je ažurirano. Dodirni svako ime i ponovo dodaj njegove fotografije</string>
+    <string formatted="false" name="face_train_add_new_name">Dodaj novo ime</string>
+    <string formatted="false" name="face_train_no_names">Još nema imena.</string>
+    <string formatted="false" name="face_train_name_hint">Unesi ime</string>
+    <string formatted="false" name="face_train_name_subtitle">Upiši ime, a zatim izaberi fotografije na kojima je samo ta osoba</string>
+    <string formatted="false" name="face_train_delete">Obriši ime</string>
+    <string formatted="false" name="face_train_delete_choose_title">Koje ime obrisati?</string>
+    <string formatted="false" name="face_train_delete_title">Obrisati \"%1$s\"?</string>
+    <string formatted="false" name="face_train_progress_title">Treniranje</string>
+    <string formatted="false" name="face_train_progress_photo">Fotografija %1$d od %2$d</string>
+    <string formatted="false" name="face_train_success">Uspešno istrenirano</string>
+    <string formatted="false" name="face_train_no_face">Na izabranim fotografijama nije pronađeno lice</string>
+    <string formatted="false" name="face_train_several_people">Izaberi fotografije na kojima je samo ova osoba</string>
+    <string formatted="false" name="face_train_success_some_skipped">Uspešno istrenirano. Fotografije sa više osoba su preskočene</string>
+    <string formatted="false" name="face_train_error">Treniranje nije uspelo: %1$s</string>
+    <string formatted="false" name="face_train_no_photos">Nije izabrana nijedna fotografija</string>
+    <string formatted="false" name="face_train_no_photo_picker">Nije pronađena aplikacija za izbor fotografija</string>
+    <string formatted="false" name="face_train_name_rejected">Ovo ime ne može da se koristi</string>
+    <string formatted="false" name="face_train_not_available">Prepoznavanje lica nije moglo da se pokrene</string>
+    <string formatted="false" name="face_train_name_missing">To ime više nije na listi</string>
+    <string formatted="false" name="face_train_not_saved">Imena nije moguće sačuvati</string>
+    <string formatted="false" name="face_train_name_line_break">Ime ne može da sadrži prelom reda</string>
+</resources>

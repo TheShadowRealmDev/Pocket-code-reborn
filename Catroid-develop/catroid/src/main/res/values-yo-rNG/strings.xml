@@ -1,0 +1,2038 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- General terms -->
+    <string formatted="false" name="stage">Ìtàgé</string>
+    <string formatted="false" name="play">Ṣeré</string>
+    <string formatted="false" name="settings">Ètò</string>
+    <string formatted="false" name="redo">Tún ṣe</string>
+    <string formatted="false" name="undo">Dá padà</string>
+    <string formatted="false" name="new_option">tuntun…</string>
+    <string formatted="false" name="edit_option">ṣàtúnṣe…</string>
+    <string formatted="false" name="confirm">Jẹ́rìísí</string>
+    <string formatted="false" name="ignore">Fojú fò ó</string>
+    <string formatted="false" name="cancel">Fagilé</string>
+    <string formatted="false" name="save">Fi pamọ́</string>
+    <string formatted="false" name="help">Ìrànlọ́wọ́</string>
+    <string formatted="false" name="discard">Jù sílẹ̀</string>
+    <string formatted="false" name="next">Tó kàn</string>
+    <string formatted="false" name="ok">OK</string>
+    <string formatted="false" name="done">Ó ti parí</string>
+    <string formatted="false" name="close">Pa á dé</string>
+    <string formatted="false" name="assistant">Olùrànlọ́wọ́</string>
+    <string formatted="false" name="yes">Bẹ́ẹ̀ ni</string>
+    <string formatted="false" name="no">Bẹ́ẹ̀ kọ́</string>
+    <string formatted="false" name="once">Ẹ̀ẹ̀kan</string>
+    <string formatted="false" name="always">Nígbà gbogbo</string>
+    <string formatted="false" name="deny">Kọ̀ ọ́</string>
+    <string formatted="false" name="do_not_show_again">MÁ ṢE FI HÀN MỌ́</string>
+    <string formatted="false" name="accept">Gbà á</string>
+    <string formatted="false" name="decline">Kọ̀ ọ́</string>
+    <string formatted="false" name="select_all">Yan gbogbo</string>
+    <string formatted="false" name="deselect_all">Má yan ọ̀kankan</string>
+    <string formatted="false" name="skip">fò ó</string>
+    <string formatted="false" name="warning">Ìkìlọ̀</string>
+    <string formatted="false" name="error">Àṣìṣe</string>
+    <string formatted="false" name="loading">Ó ń ṣí…</string>
+    <string formatted="false" name="please_wait">Jọ̀wọ́ dúró</string>
+    <string formatted="false" name="search_hint">Wá</string>
+    <string formatted="false" name="backpack_add">Fi sínú àpò ẹ̀yìn</string>
+    <string formatted="false" name="share_website_text">share.catrobat.org</string>
+    <!-- Security warning dialog -->
+    <string formatted="false" name="security_warning_dialog_msg">Iṣẹ́ àkànṣe tí o gbà sílẹ̀ ń tẹ́tí sí ohùn rẹ ní abẹ́lẹ̀, ó sì ń fi dátà ránṣẹ́ sí íńtánẹ́ẹ̀tì. Èyí lè má léwu, ó sì lè jẹ́ dandan fún iṣẹ́ rẹ̀. Síbẹ̀, jọ̀wọ́ rí i dájú pé ohun tí ò ń sọ nígbà tí iṣẹ́ àkànṣe náà ń ṣiṣẹ́ kò léwu. Tí o bá ṣiyèméjì, jọ̀wọ́ pa iṣẹ́ àkànṣe tí o gbà sílẹ̀ náà rẹ́. O tún lè fi ẹjọ́ iṣẹ́ àkànṣe náà sùn lójú ìwé rẹ̀ lórí pèpéle àwùjọ Catrobat tí o bá dá ọ lójú pé ó léwu.</string>
+    <!-- Replace Api dialog -->
+    <string formatted="false" name="api_replacement_dialog_neutral">Gbé e sókè láìyí nǹkan padà</string>
+    <string formatted="false" name="api_replacement_dialog_accept">Gbé e sókè pẹ̀lú àwọn kọ́kọ́rọ́ tí a ti rọ́pò</string>
+    <string formatted="false" name="api_replacement_dialog_warning">Iṣẹ́ àkànṣe yìí ní àwọn búlọ́ọ̀kù tí ń lo íńtánẹ́ẹ̀tì, ó sì dà bí ẹni pé ó ní àwọn kọ́kọ́rọ́ API. Jọ̀wọ́ wo %1s láti mọ ìdí tí gbígbé àwọn kọ́kọ́rọ́ wọ̀nyí sókè fi lè léwu.</string>
+    <string formatted="false" name="api_replacement">fi kọ́kọ́rọ́ API síbí</string>
+    <!-- -->
+    <!-- Login/Logout Mechanism -->
+    <string formatted="false" name="loading_check_oauth_token">Ó ń ṣàyẹ̀wò dátà ìwọlé…</string>
+    <string formatted="false" name="loading_google_exchange_code">Ó ń pàṣípààrọ̀ dátà ìwọlé Google…</string>
+    <string formatted="false" name="loading_google_login">Ìwọlé Google lórí sáfà wa ti parí…</string>
+    <string formatted="false" name="logout_successful">O ti jáde ní àṣeyọrí</string>
+    <string formatted="false" name="degrees">dígírì</string>
+    <string formatted="false" name="background">Àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="landscape">ìbú</string>
+    <string formatted="false" name="portrait">ìnàró</string>
+    <string formatted="false" name="unknown">àìmọ̀</string>
+    <string formatted="false" name="disconnect">Gé ìsopọ̀</string>
+    <!--  -->
+    <!-- Main Menu -->
+    <string formatted="false" name="main_menu_continue">Tẹ̀síwájú iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="main_menu_new">Iṣẹ́ àkànṣe tuntun</string>
+    <string formatted="false" name="main_menu_programs">Àwọn iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="main_menu_help">Ìrànlọ́wọ́</string>
+    <string formatted="false" name="main_menu_web">Catrobat</string>
+    <string formatted="false" name="main_menu_upload">Gbé iṣẹ́ àkànṣe sókè</string>
+    <string formatted="false" name="main_menu_play">Ṣeré iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="main_menu_rate_app">Fún wa ní máàkì!</string>
+    <string formatted="false" name="main_menu_terms_of_use">Àwọn òfin ìlò</string>
+    <string formatted="false" name="main_menu_privacy_policy">Ìlànà àṣírí</string>
+    <string formatted="false" name="main_menu_about">Nípa áàpù yìí</string>
+    <string formatted="false" name="main_menu_login">Wọlé</string>
+    <string formatted="false" name="main_menu_logout">Jáde</string>
+    <string formatted="false" name="main_menu_scratch_converter">Olùyípadà Scratch</string>
+    <string formatted="false" name="main_menu_play_store_not_installed">A kò rí ilé ìtajà áàpù</string>
+    <!--  -->
+    <!-- Marketing activity -->
+    <string formatted="false" name="marketing_created_with">A ṣẹ̀dá rẹ̀ pẹ̀lú</string>
+    <string formatted="false" name="marketing_app_details">Àlàyé nípa áàpù yìí</string>
+    <string formatted="false" name="marketing_more_on_google_play">Àwọn áàpù míràn lórí ilé ìtajà áàpù</string>
+    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Háà! A kò lè ṣí Huawei AppGallery, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
+    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
+    <!-- NFC activity -->
+    <string formatted="false" name="nfc_activity_title">Àwọn àmì NFC</string>
+    <!-- Settings activity -->
+    <string formatted="false" name="preference_title">Ètò</string>
+    <string formatted="false" name="preference_title_language">Èdè</string>
+    <string formatted="false" name="preference_description_language">Ṣètò èdè áàpù</string>
+    <string formatted="false" name="preference_title_web_access">Ìráyèsí íńtánẹ́ẹ̀tì</string>
+    <string formatted="false" name="preference_description_web_access">Ṣàtúnṣe láti fi kún tàbí yọ àwọn àgbègbè tí o gbẹ́kẹ̀lé kúrò</string>
+    <string formatted="false" name="preference_screen_web_access_title">Ṣàtúnṣe àwọn àgbègbè tí o gbẹ́kẹ̀lé</string>
+    <string formatted="false" name="preference_title_ai">Àfikún òye àtọwọ́dá (AI)</string>
+    <string formatted="false" name="preference_description_ai">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ AI ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_speech_recognition">Ìdámọ̀ ọ̀rọ̀ sísọ</string>
+    <string formatted="false" name="preference_description_ai_speech_recognition">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìdámọ̀ ọ̀rọ̀ sísọ ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_speech_synthetization">Ìṣẹ̀dá ọ̀rọ̀ sísọ</string>
+    <string formatted="false" name="preference_description_ai_speech_synthetization">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìṣẹ̀dá ọ̀rọ̀ sísọ ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_face_detection">Ìdámọ̀ ojú</string>
+    <string formatted="false" name="preference_title_ai_face_name_detection">Ìdámọ̀ orúkọ ojú</string>
+    <string formatted="false" name="preference_description_ai_face_detection">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìdámọ̀ ojú ṣiṣẹ́</string>
+    <string formatted="false" name="preference_description_ai_face_name_detection">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìdámọ̀ orúkọ ojú ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_pose_detection">Ìdámọ̀ ìdúró ara</string>
+    <string formatted="false" name="preference_description_ai_pose_detection">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìdámọ̀ ìdúró ara ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_text_recognition">Ìdámọ̀ ọ̀rọ̀ kíkọ</string>
+    <string formatted="false" name="preference_description_ai_text_recognition">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ìdámọ̀ ọ̀rọ̀ kíkọ ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_ai_object_recognition">Ìdámọ̀ ohun</string>
+    <string formatted="false" name="preference_description_ai_object_recognition">Mú àwọn sẹ́ńsọ̀ ìdámọ̀ àti ìtọpinpin ohun ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_accessibility">Ìrọ̀rùn ìlò</string>
+    <string formatted="false" name="preference_description_accessibility">Yí ìrísí áàpù padà</string>
+    <string formatted="false" name="preference_title_accessibility_profiles">Àwọn àkọsílẹ̀ ìrọ̀rùn ìlò</string>
+    <string formatted="false" name="preference_title_accessibility_profile">Àwọn àkọsílẹ̀ tí a ti pèsè</string>
+    <string formatted="false" name="preference_title_accessibility_profile_headline">Àwọn àkọsílẹ̀</string>
+    <string formatted="false" name="preference_title_accessibility_predefined_profile_headline">Àwọn àkọsílẹ̀ tí a ti pèsè</string>
+    <string formatted="false" name="preference_description_accessibility_profiles">Yan àkọsílẹ̀ ìrọ̀rùn ìlò tí a ti pèsè</string>
+    <string formatted="false" name="preference_title_accessibility_text_appearance">Ìrísí ọ̀rọ̀</string>
+    <string formatted="false" name="preference_title_accessibility_handling">Ìlò</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_big">Àwọn àmì àwòrán ńlá</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons_big">Mú ìwọ̀n àmì àwòrán tóbi sí i.</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons_high_contrast">Àwọn àmì àwòrán oníyàtọ̀ gíga</string>
+    <string formatted="false" name="preference_title_accessibility_Brick_icons">Àwọn àmì àwòrán</string>
+    <string formatted="false" name="preference_title_accessibility_category_icons">Fi àwọn àmì àwòrán hàn</string>
+    <string formatted="false" name="preference_description_accessibility_category_icons">Fi àwọn àmì àwòrán kún àwọn ẹ̀ka àti búlọ́ọ̀kù.</string>
+    <string formatted="false" name="preference_title_accessibility_high_contrast">Ìyàtọ̀ gíga</string>
+    <string formatted="false" name="preference_description_accessibility_high_contrast">Mú ìyàtọ̀ àwọ̀ ọ̀rọ̀ pọ̀ sí i.</string>
+    <string formatted="false" name="preference_description_accessibility_large_text">Mú ìwọ̀n ọ̀rọ̀ tóbi sí i.</string>
+    <string formatted="false" name="preference_title_accessibility_large_text">Ọ̀rọ̀ ńlá</string>
+    <string formatted="false" name="preference_title_accessibility_element_spacing">Àlàfo ńlá láàrin àwọn ohun</string>
+    <string formatted="false" name="preference_description_accessibility_element_spacing">Mú àlàfo láàrin àwọn ohun inú àkójọ tóbi sí i.</string>
+    <string formatted="false" name="preference_title_accessibility_dragndrop_delay">Ìdádúró fífà-àti-jíjù</string>
+    <string formatted="false" name="preference_description_accessibility_dragndrop_delay">Ìdádúró fífà-àti-jíjù fún àwọn búlọ́ọ̀kù.</string>
+    <string formatted="false" name="preference_title_accessibility_beginner_bricks">Ipò olùbẹ̀rẹ̀</string>
+    <string formatted="false" name="preference_description_accessibility_beginner_bricks">Fi àwọn ẹ̀yà tó rọrùn nìkan hàn.</string>
+    <string formatted="false" name="preference_title_accessibility_font_style">Yan irú ọ̀rọ̀</string>
+    <string formatted="false" name="accessibility_font_regular">Déédé</string>
+    <string formatted="false" name="accessibility_font_serif">Serif</string>
+    <string formatted="false" name="accessibility_font_dyslexic">Fún dyslexia</string>
+    <string formatted="false" name="accessibility_settings_applied">A ti lo àwọn àyípadà</string>
+    <string formatted="false" name="preference_access_title_profile_default">Àtilẹ̀wá</string>
+    <string formatted="false" name="preference_access_summary_profile_default">Ètò àtilẹ̀wá</string>
+    <string formatted="false" name="preference_access_title_profile_custom">Àkọsílẹ̀ tèmi</string>
+    <string formatted="false" name="preference_access_summary_profile_custom">Ètò tèmi</string>
+    <string formatted="false" name="preference_access_title_profile_argus">Argus</string>
+    <string formatted="false" name="preference_access_summary_profile_argus">Ìyàtọ̀ gíga, àwọn àmì àwòrán àfikún</string>
+    <string formatted="false" name="preference_access_title_profile_odin">Odin</string>
+    <string formatted="false" name="preference_access_summary_profile_odin">Ọ̀rọ̀ ńlá, àwọn àmì àwòrán ńlá, àlàfo ńlá láàrin àwọn ohun, ìyàtọ̀ gíga</string>
+    <string formatted="false" name="preference_access_title_profile_fenrir">Fenrir</string>
+    <string formatted="false" name="preference_access_summary_profile_fenrir">Àlàfo ńlá láàrin àwọn ohun, ìdádúró fífà-àti-jíjù</string>
+    <string formatted="false" name="preference_access_title_profile_tiro">Tiro</string>
+    <string formatted="false" name="preference_access_summary_profile_tiro">Ipò olùbẹ̀rẹ̀</string>
+    <string name="preference_dialog_use_full_features">Lo gbogbo ẹ̀yà</string>
+    <string name="preference_dialog_appgallery">AppGallery</string>
+    <string name="preference_dialog_google_play">Google Play</string>
+    <string name="preference_lego_dialog_text">Láti jàǹfààní gbogbo ẹ̀yà àwọn àfikún Lego Mindstorms, jọ̀wọ́ lo áàpù Mindstorms Code EV3 NXT ti Catrobat.</string>
+    <string name="preference_embroidery_dialog_text">Láti jàǹfààní gbogbo ẹ̀yà àfikún iṣẹ́ ọnà abẹ́rẹ́, jọ̀wọ́ lo áàpù Embroidery Designer ti Catrobat.</string>
+    <string name="preference_phiro_dialog_text">Láti jàǹfààní gbogbo ẹ̀yà àfikún rọ́bọ́ọ̀tì Phiro, jọ̀wọ́ lo áàpù Phiro Code ti Catrobat.</string>
+    <!-- Lego/Drone/Raspi/Chromecast/Embroidery -->
+    <string formatted="false" name="preference_title_enable_quadcopter_bricks">Àfikún Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_description_quadcopter_bricks">Gba áàpù láàyè láti darí àwọn dírónù Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_title_enable_jumpingsumo_bricks">Àfikún Parrot Jumping Sumo</string>
+    <string formatted="false" name="preference_description_jumpingsumo_bricks">Gba áàpù láàyè láti darí àwọn rọ́bọ́ọ̀tì Jumping Sumo ti Parrot</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_nxt_bricks">Àfikún Lego Mindstorms NXT</string>
+    <string formatted="false" name="preference_title_enable_mindstorms_ev3_bricks">Àfikún Lego Mindstorms EV3</string>
+    <string formatted="false" name="preference_description_mindstorms_nxt_bricks">Gba áàpù láàyè láti darí àwọn rọ́bọ́ọ̀tì Lego Mindstorms NXT</string>
+    <string formatted="false" name="preference_description_mindstorms_ev3_bricks">Gba áàpù láàyè láti darí àwọn rọ́bọ́ọ̀tì Lego Mindstorms EV3</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors">Àwọn sẹ́ńsọ̀ Lego NXT</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors">Àwọn sẹ́ńsọ̀ Lego EV3</string>
+    <string formatted="false" name="preference_title_drone_config_properties">Ìṣètò Parrot AR.Drone 2.0</string>
+    <string formatted="false" name="preference_title_enable_phiro_bricks">Àfikún Phiro ti RobotixEdu</string>
+    <string formatted="false" name="preference_description_phiro_bricks">Gba áàpù láàyè láti darí àwọn rọ́bọ́ọ̀tì Phiro ti RobotixEdu</string>
+    <string formatted="false" name="preference_title_enable_arduino_bricks">Àfikún Arduino</string>
+    <string formatted="false" name="preference_description_arduino_bricks">Gba áàpù láàyè láti darí àwọn bọ́ọ̀dù Arduino</string>
+    <string formatted="false" name="preference_title_enable_embroidery_bricks">Àfikún iṣẹ́ ọnà abẹ́rẹ́</string>
+    <string formatted="false" name="preference_description_embroidery_bricks">Ṣẹ̀dá àwọn àpẹẹrẹ fún ẹ̀rọ ìránṣọ</string>
+    <string formatted="false" name="preference_title_cast_feature_globally_enabled">Àfikún Chromecast</string>
+    <string formatted="false" name="preference_description_cast_feature_globally_enabled">Fi bọ́tìnnì cast hàn kí o sì mú kíkó iṣẹ́ àkànṣe lọ sí ìbojú míràn ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_enable_plot_bricks">Àfikún yíyàwòrán àti lésà</string>
+    <string formatted="false" name="preference_description_plot_bricks">Ṣẹ̀dá àwọn àpẹẹrẹ fún ẹ̀rọ plotter àti ẹ̀rọ ìgé lésà</string>
+    <string formatted="false" name="preference_title_enable_nfc_bricks">Àfikún Near Field Communication</string>
+    <string formatted="false" name="preference_description_nfc_bricks">Gba áàpù láàyè láti lo àwọn àmì NFC nínú iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="preference_title_enable_crash_reports">Fífi ìròyìn ìjàǹbá ránṣẹ́ láìdárúkọ</string>
+    <string formatted="false" name="preference_description_crash_reports">Gba áàpù láàyè láti fi ìròyìn ìjàǹbá ránṣẹ́ fúnra rẹ̀</string>
+    <!-- -->
+    <string formatted="false" name="preference_title_enable_raspi_bricks">Àfikún Raspberry Pi</string>
+    <string formatted="false" name="preference_description_raspi_bricks">Gba áàpù láàyè láti darí àwọn kọ̀ǹpútà Raspberry Pi</string>
+    <string formatted="false" name="preference_raspi_enable_bricks">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ṣiṣẹ́</string>
+    <string formatted="false" name="preference_raspi_help">Ìrànlọ́wọ́ / bí o ṣe lè bẹ̀rẹ̀</string>
+    <string formatted="false" name="preference_raspi_help_summary">Gba ìrànlọ́wọ́ lórí bí o ṣe lè ṣètò ìsopọ̀</string>
+    <string formatted="false" name="preference_raspi_host">Àdírẹ́sì IP/host Raspberry Pi</string>
+    <string formatted="false" name="preference_raspi_port">Port Raspberry Pi</string>
+    <!--  -->
+    <string formatted="false" name="preference_title_multiplayer_variables_enabled">Àfikún eléré-púpọ̀</string>
+    <string formatted="false" name="preference_description_multiplayer_variables_enabled">Gba áàpù láàyè láti lo àwọn àyípadà eléré-púpọ̀ tí a pín nípasẹ̀ Bluetooth</string>
+    <string formatted="false" name="preference_title_enable_test_bricks">Àfikún ìdánwò</string>
+    <string formatted="false" name="preference_description_test_bricks">Jẹ́ kí o ṣẹ̀dá àwọn ìdánwò</string>
+    <!-- Scratch Converter activity -->
+    <string formatted="false" name="beta">BETA</string>
+    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Háà! Ó dà bí ẹni pé iṣẹ́ àkànṣe náà ti pòórá tàbí o kò ní ìráyèsí sí i mọ́.</string>
+    <string formatted="false" name="error_scratch_project_data_not_available">Háà! Ó dà bí ẹni pé àwọn apá kan nínú iṣẹ́ àkànṣe náà kò sí, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="error_request_timeout">Háà! Sáfà wa kò dáhùn lásìkò, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="error_scratch_program_conversion_failed">Háà! A kò lè yí iṣẹ́ àkànṣe náà padà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Háà! A kò lè yí %1$s padà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="error_scratch_converter_outdated_app_version">Ẹ̀dà áàpù yìí tí o ní ti di àtijọ́. Olùyípadà Scratch wa ń ṣiṣẹ́ lórí ẹ̀dà tuntun jùlọ nìkan. Jọ̀wọ́ ṣe àfikún-ọjọ́ áàpù náà.</string>
+    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Mi ò lè ṣí iṣẹ́ àkànṣe Scratch yìí. Ó dà bí ẹni pé o ti fagilé yíyípadà/gbígbà sílẹ̀ iṣẹ́ àkànṣe Scratch náà, tàbí o ti yí orúkọ rẹ̀ padà/pa á rẹ́ ní àkókò yìí.</string>
+    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">O kò tíì lè ṣí iṣẹ́ àkànṣe náà. Jọ̀wọ́ dúró títí a ó fi gbà á sílẹ̀ tán.</string>
+    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">O kò tíì lè ṣí iṣẹ́ àkànṣe náà. Jọ̀wọ́ kọ́kọ́ gbà á sílẹ̀, lẹ́yìn náà ṣí i.</string>
+    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Mi ò lè yí %1$s padà. Ó dà bí iṣẹ́ àkànṣe Scratch àtijọ́ láti ìgbà ṣáájú %2$s. Jọ̀wọ́ gbìyànjú òmíràn.</string>
+    <plurals name="error_cannot_convert_more_than_x_programs">
+        <item quantity="other">O kò lè yí iṣẹ́ àkànṣe tó ju %d lọ padà ní àkókò kan náà. Jọ̀wọ́ kọ́kọ́ dúró kí àwọn yíyípadà tó ń lọ lọ́wọ́ parí.</item>
+    </plurals>
+    <string formatted="false" name="error_cannot_open_failed_scratch_program">O kò lè ṣí iṣẹ́ àkànṣe náà nítorí pé a kò yí i padà dáadáa. Jọ̀wọ́ gbìyànjú láti yí i padà lẹ́ẹ̀kan sí i.</string>
+    <string formatted="false" name="search_failed">A kò rí nǹkan kan, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="connection_lost_or_closed_by_server">Ìsopọ̀ sáfà ti já.</string>
+    <string formatted="false" name="connection_failed">A kò lè so ọ́ pọ̀ mọ́ sáfà báyìí, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="authentication_failed">Ó dà bí ẹni pé ìṣòro wà pẹ̀lú ìsopọ̀ rẹ sí iṣẹ́ náà. Jọ̀wọ́ kàn sí ẹgbẹ́ Catrobat.</string>
+    <plurals name="scratch_conversion_scheduled_x">
+        <item quantity="other">A ti fi iṣẹ́ àkànṣe Scratch %d kún ìlà ìdúró…</item>
+    </plurals>
+    <string formatted="false" name="scratch_conversion_started">A ti bẹ̀rẹ̀ sí í yí iṣẹ́ àkànṣe Scratch padà…</string>
+    <string formatted="false" name="convert">Yí padà</string>
+    <string formatted="false" name="converting">Ó ń yí i padà…</string>
+    <string formatted="false" name="status_scheduled">A ti ṣètò rẹ̀</string>
+    <string formatted="false" name="status_waiting_for_worker">Ó ń wá òṣìṣẹ́ tí kò ní iṣẹ́ lọ́wọ́… Jọ̀wọ́ dúró…</string>
+    <string formatted="false" name="status_started">Ó ti bẹ̀rẹ̀…</string>
+    <string formatted="false" name="status_conversion_finished">Yíyípadà ti parí</string>
+    <plurals name="status_in_progress_x_jobs">
+        <item quantity="other">Ó ń lọ lọ́wọ́: iṣẹ́ %d</item>
+    </plurals>
+    <plurals name="status_completed_x_jobs">
+        <item quantity="other">Ó ti parí: iṣẹ́ %d</item>
+    </plurals>
+    <string formatted="false" name="status_conversion_failed">Yíyípadà kùnà!</string>
+    <string formatted="false" name="status_downloading">Ó ń gbà á sílẹ̀…</string>
+    <string formatted="false" name="status_download_finished">Gbígbà sílẹ̀ ti parí.</string>
+    <string formatted="false" name="status_download_canceled">A ti fagilé gbígbà sílẹ̀!</string>
+    <string formatted="false" name="scratch_programs_in_progress_title">Ó ń lọ lọ́wọ́</string>
+    <string formatted="false" name="scratch_programs_finished_title">Àwọn iṣẹ́ àkànṣe tí a ti yí padà</string>
+    <string formatted="false" name="by_x">láti ọwọ́ %1$s</string>
+    <string formatted="false" name="warning_program_visibility">ÌKÌLỌ̀:\nÓ dà bí iṣẹ́ àkànṣe àdáni. O lè gbìyànjú láti yí i padà ṣùgbọ́n ó lè má ṣiṣẹ́.</string>
+    <string formatted="false" name="instructions">Ìtọ́sọ́nà</string>
+    <string formatted="false" name="notes_and_credits">Àkíyèsí àti ìdúpẹ́</string>
+    <string formatted="false" name="shared_at_x">Ọjọ́ pínpín: %1$s</string>
+    <string formatted="false" name="modified_at_x">Ọjọ́ àtúnṣe: %1$s</string>
+    <string formatted="false" name="remixes">Àwọn àtúndá</string>
+    <!--  -->
+    <string formatted="false" name="author">Òǹkọ̀wé:</string>
+    <string formatted="false" name="screen_size">Ìwọ̀n ìtàgé:</string>
+    <string formatted="false" name="mode">Ipò:</string>
+    <string formatted="false" name="remix_of">Àtúndá ti:</string>
+    <string formatted="false" name="description_hint">Tẹ ibí láti fi àpèjúwe kún un</string>
+    <string formatted="false" name="notes_and_credits_hint">Tẹ ibí láti fi àkíyèsí àti ìdúpẹ́ kún un</string>
+    <!-- ScratchReconvertDialog Strings -->
+    <string formatted="false" name="reconvert_text">O yí iṣẹ́ àkànṣe yìí padà ní %1$s sẹ́yìn.</string>
+    <plurals name="minutes">
+        <item quantity="other">ìṣẹ́jú %d</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">wákàtí %d</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">ọjọ́ %d</item>
+    </plurals>
+    <string formatted="false" name="reconvert_dialog_download">Gba iṣẹ́ àkànṣe náà sílẹ̀ lẹ́ẹ̀kan sí i</string>
+    <string formatted="false" name="reconvert_dialog_reconvert">Yí iṣẹ́ àkànṣe yìí padà lẹ́ẹ̀kan sí i</string>
+    <!--  -->
+    <!-- ERRORS -->
+    <!-- Terms of Use and Service Error -->
+    <string formatted="false" name="declined_terms_of_use_and_service_alert">Láti lo áàpù wa, o gbọ́dọ̀ gba Àwọn òfin ìlò wa. Ṣùgbọ́n tí èyí kò bá tẹ́ ọ lọ́rùn, o lè lo àwọn iṣẹ́ wẹ́ẹ̀bù ọ̀fẹ́ wa lórí</string>
+    <string formatted="false" name="wtf_error">Àṣìṣe àìròtẹ́lẹ̀ kan ṣẹlẹ̀: mi ò lè dá iṣẹ́ àkànṣe àpẹẹrẹ padà.</string>
+    <!-- Project Handling Errors -->
+    <string formatted="false" name="error_copy_project">Àṣìṣe kan ṣẹlẹ̀ nígbà tí a ń ṣe ẹ̀dà iṣẹ́ àkànṣe</string>
+    <!-- Dialog Errors -->
+    <string formatted="false" name="name_already_exists">A ti ń lo orúkọ yìí, jọ̀wọ́ yan òmíràn.</string>
+    <string formatted="false" name="name_consists_of_spaces_only">Àlàfo nìkan ni o kọ sínú àpótí ọ̀rọ̀, jọ̀wọ́ kọ ọ̀rọ̀ pẹ̀lú lẹ́tà, nọ́ńbà tàbí àwọn àmì míràn.</string>
+    <string formatted="false" name="name_empty">Jọ̀wọ́ kọ ọ̀rọ̀ kan</string>
+    <!-- Recycler View -->
+    <string formatted="false" name="am_empty_list">Kò sí ohunkóhun nínú àkójọ yìí síbẹ̀. Jọ̀wọ́ kọ́kọ́ fi díẹ̀ kún un.</string>
+    <string formatted="false" name="reject_import">A kò lè fi òṣèré tàbí nǹkan náà kún un.</string>
+    <string formatted="false" name="am_merge_error">A kò dà wọ́n pọ̀. O gbọ́dọ̀ yan iṣẹ́ àkànṣe 2 gẹ́lẹ́ láti dà wọ́n pọ̀.</string>
+    <string formatted="false" name="am_backpack">Kó sínú àpò</string>
+    <string formatted="false" name="am_unpack">Kó jáde</string>
+    <string formatted="false" name="am_copy">Ṣe ẹ̀dà</string>
+    <string formatted="false" name="am_delete">Pa rẹ́</string>
+    <string formatted="false" name="am_rename">Yí orúkọ padà</string>
+    <string formatted="false" name="am_convert">Yí padà</string>
+    <string formatted="false" name="am_merge">Dà pọ̀</string>
+    <string formatted="false" name="dialog_confirm_delete">O kò lè dá èyí padà!</string>
+    <string formatted="false" name="list_headline_sprites">Àwọn òṣèré àti nǹkan</string>
+    <!-- Options Menu Options -->
+    <string formatted="false" name="backpack">Àpò ẹ̀yìn</string>
+    <string formatted="false" name="copy">Ṣe ẹ̀dà</string>
+    <string formatted="false" name="delete">Pa rẹ́</string>
+    <string formatted="false" name="rename">Yí orúkọ padà</string>
+    <string formatted="false" name="merge">Dà pọ̀</string>
+    <string formatted="false" name="show_details">Fi àlàyé hàn</string>
+    <string formatted="false" name="hide_details">Fi àlàyé pamọ́</string>
+    <string formatted="false" name="project_options">Àwọn àṣàyàn iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="from_local">Fi kún un láti inú ẹ̀rọ</string>
+    <string formatted="false" name="sort_projects">To lẹ́sẹẹsẹ</string>
+    <string formatted="false" name="unsort_projects">Má ṣe tò ó</string>
+    <string formatted="false" name="import_from_project">Yan iṣẹ́ àkànṣe tí o fẹ́ mú wọlé láti inú rẹ̀</string>
+    <!-- New Dialog Titles -->
+    <string formatted="false" name="new_scene_dialog">Ìran tuntun</string>
+    <!-- Delete Dialog Titles -->
+    <plurals name="delete_projects">
+        <item quantity="other">Ṣé kí a pa àwọn iṣẹ́ àkànṣe wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_scenes">
+        <item quantity="other">Ṣé kí a pa àwọn ìran wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_sprites">
+        <item quantity="other">Ṣé kí a pa àwọn òṣèré tàbí nǹkan wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_looks">
+        <item quantity="other">Ṣé kí a pa àwọn ìrísí wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_sounds">
+        <item quantity="other">Ṣé kí a pa àwọn ìró wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_nfc_tags">
+        <item quantity="other">Ṣé kí a pa àwọn àmì wọ̀nyí rẹ́?</item>
+    </plurals>
+    <plurals name="delete_scripts">
+        <item quantity="other">Ṣé kí a pa àwọn àkọsílẹ̀ wọ̀nyí rẹ́?</item>
+    </plurals>
+    <!-- Dialog Labels -->
+    <string formatted="false" name="project_name_label">Orúkọ iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="scene_name_label">Orúkọ ìran</string>
+    <string formatted="false" name="sprite_name_label">Orúkọ òṣèré tàbí nǹkan</string>
+    <string formatted="false" name="sprite_group_name_label">Orúkọ ẹgbẹ́</string>
+    <string formatted="false" name="script_group_label">Orúkọ ẹgbẹ́ àkọsílẹ̀</string>
+    <string formatted="false" name="look_name_label">Orúkọ ìrísí</string>
+    <string formatted="false" name="sound_name_label">Orúkọ ìró</string>
+    <string formatted="false" name="nfc_tag_name_label">Orúkọ àmì NFC</string>
+    <string formatted="false" name="string_label">Ọ̀rọ̀</string>
+    <string formatted="false" name="data_label">Orúkọ</string>
+    <string formatted="false" name="keyword_label">Wá</string>
+    <string formatted="false" name="html_label">Fi ọ̀rọ̀ HTML sí i</string>
+    <string formatted="false" name="Image_format_not_supported">A kò ṣe àtìlẹ́yìn fún irú àwòrán yìí</string>
+    <string formatted="false" name="import_conflicting_variables">A kò lè fi òṣèré tàbí nǹkan náà kún un.</string>
+    <string formatted="false" name="import_conflicting_variables_reason">Ìdí ni pé àwọn orúkọ àyípadà tàbí àkójọ wọ̀nyí ń takora, nítorí pé a ń lò wọ́n fún gbogbo òṣèré àti nǹkan, a sì tún ń lo orúkọ kan náà fún ọ̀kan péré nínú àwọn òṣèré tàbí nǹkan:</string>
+    <string formatted="false" name="import_conflicting_variables_try_again">Jọ̀wọ́ yí orúkọ ọ̀kan nínú àwọn àyípadà tàbí àkójọ wọ̀nyí padà kí o sì gbìyànjú lẹ́ẹ̀kan sí i.</string>
+    <!-- Details -->
+    <string formatted="false" name="project_details">Ìgbà ìkẹyìn tí o ṣí i: %s, ìwọ̀n: %s</string>
+    <string formatted="false" name="last_access_today">lónìí, %s</string>
+    <string formatted="false" name="scene_details">Òṣèré àti nǹkan: %d, ìrísí: %d, ìró: %d</string>
+    <string formatted="false" name="sprite_details">Búlọ́ọ̀kù: %d, ìrísí: %d, ìró: %d</string>
+    <string formatted="false" name="look_details">Ìpinnu àwòrán: %s, ìwọ̀n: %s</string>
+    <string formatted="false" name="sound_duration">Gígùn: %s</string>
+    <string formatted="false" name="sound_details">Gígùn: %s, ìwọ̀n: %s</string>
+    <!--  -->
+    <!-- Rename Dialog Titles -->
+    <string formatted="false" name="rename_project">Yí orúkọ iṣẹ́ àkànṣe padà</string>
+    <string formatted="false" name="rename_scene_dialog">Yí orúkọ ìran padà</string>
+    <string formatted="false" name="rename_sprite_dialog">Yí orúkọ òṣèré tàbí nǹkan padà</string>
+    <string formatted="false" name="rename_look_dialog">Yí orúkọ ìrísí padà</string>
+    <string formatted="false" name="rename_sound_dialog">Yí orúkọ ìró padà</string>
+    <string formatted="false" name="rename_nfctag_dialog">Yí orúkọ àmì NFC padà</string>
+    <string formatted="false" name="rename_data_dialog">Yí orúkọ padà</string>
+    <!-- New Script Group Dialog -->
+    <string formatted="false" name="new_group">Ẹgbẹ́ tuntun</string>
+    <string formatted="false" name="default_group_name">Ẹgbẹ́</string>
+    <!-- New Scene Menu -->
+    <string formatted="false" name="new_scene">Ìran tuntun</string>
+    <!-- Action Toasts -->
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_empty">Àpò ẹ̀yìn ṣófo. Kò sí nǹkan láti kó jáde.</string>
+    <plurals name="packed_scenes">
+        <item quantity="other">A kó ìran %d sínú àpò ẹ̀yìn.</item>
+    </plurals>
+    <plurals name="packed_sprites">
+        <item quantity="other">A kó òṣèré tàbí nǹkan %d sínú àpò ẹ̀yìn.</item>
+    </plurals>
+    <plurals name="packed_looks">
+        <item quantity="other">A kó ìrísí %d sínú àpò ẹ̀yìn.</item>
+    </plurals>
+    <plurals name="packed_sounds">
+        <item quantity="other">A kó ìró %d sínú àpò ẹ̀yìn.</item>
+    </plurals>
+    <string formatted="false" name="packed_script_group">A kó ẹgbẹ́ àkọsílẹ̀ kan sínú àpò ẹ̀yìn.</string>
+    <!-- Unpack -->
+    <plurals name="unpacked_scenes">
+        <item quantity="other">A kó ìran %d jáde.</item>
+    </plurals>
+    <plurals name="unpacked_sprites">
+        <item quantity="other">A kó òṣèré tàbí nǹkan %d jáde.</item>
+    </plurals>
+    <plurals name="unpacked_looks">
+        <item quantity="other">A kó ìrísí %d jáde.</item>
+    </plurals>
+    <plurals name="unpacked_sounds">
+        <item quantity="other">A kó ìró %d jáde.</item>
+    </plurals>
+    <plurals name="unpacked_scripts">
+        <item quantity="other">A kó àkọsílẹ̀ %d jáde.</item>
+    </plurals>
+    <!-- Copy -->
+    <plurals name="copied_scenes">
+        <item quantity="other">A ṣe ẹ̀dà ìran %d.</item>
+    </plurals>
+    <plurals name="copied_sprites">
+        <item quantity="other">A ṣe ẹ̀dà òṣèré tàbí nǹkan %d.</item>
+    </plurals>
+    <plurals name="copied_looks">
+        <item quantity="other">A ṣe ẹ̀dà ìrísí %d.</item>
+    </plurals>
+    <plurals name="copied_sounds">
+        <item quantity="other">A ṣe ẹ̀dà ìró %d.</item>
+    </plurals>
+    <plurals name="copied_nfc_tags">
+        <item quantity="other">A ṣe ẹ̀dà àmì NFC %d.</item>
+    </plurals>
+    <!-- Delete -->
+    <plurals name="deleted_projects">
+        <item quantity="other">A pa iṣẹ́ àkànṣe %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_scenes">
+        <item quantity="other">A pa ìran %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_sprites">
+        <item quantity="other">A pa òṣèré tàbí nǹkan %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_looks">
+        <item quantity="other">A pa ìrísí %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_sounds">
+        <item quantity="other">A pa ìró %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_nfc_tags">
+        <item quantity="other">A pa àmì NFC %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_scripts">
+        <item quantity="other">A pa àkọsílẹ̀ %d rẹ́.</item>
+    </plurals>
+    <plurals name="deleted_Items">
+        <item quantity="other">A pa ohun %d rẹ́.</item>
+    </plurals>
+    <!-- Imported -->
+    <plurals name="imported_projects">
+        <item quantity="other">A mú iṣẹ́ àkànṣe %d wọlé.</item>
+    </plurals>
+    <!-- Renamed -->
+    <string formatted="false" name="renamed_project">A ti yí orúkọ iṣẹ́ àkànṣe padà</string>
+    <!--  -->
+    <!-- ProjectListActivity and ProjectListFragment -->
+    <string formatted="false" name="project_list_title">Àwọn iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="last_used">Ìgbà ìkẹyìn tí o ṣí i:</string>
+    <string formatted="false" name="size">Ìwọ̀n:</string>
+    <string formatted="false" name="description">Àpèjúwe:</string>
+    <string formatted="false" name="set_description">Kọ àpèjúwe</string>
+    <string formatted="false" name="notes_and_credits_title">Àkíyèsí àti ìdúpẹ́:</string>
+    <string formatted="false" name="set_notes_and_credits">Kọ àkíyèsí àti ìdúpẹ́</string>
+    <string formatted="false" name="details_date_today">Lónìí</string>
+    <string formatted="false" name="import_project">Mú iṣẹ́ àkànṣe wọlé</string>
+    <string formatted="false" name="export_project">Kó iṣẹ́ àkànṣe jáde</string>
+    <string formatted="false" name="error_import_project">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń mú àwọn iṣẹ́ àkànṣe wọlé.</string>
+    <string formatted="false" name="no_projects_selected">A kò yan iṣẹ́ àkànṣe kankan láti mú wọlé</string>
+    <string formatted="false" name="only_select_catrobat_files">Yan fáìlì iṣẹ́ àkànṣe nìkan</string>
+    <string formatted="false" name="error_no_files_found">A kò rí fáìlì iṣẹ́ àkànṣe kankan.</string>
+    <string formatted="false" name="import_sprite_from_project_launcher">Mú nǹkan wọlé láti inú iṣẹ́ àkànṣe lórí ẹ̀rọ</string>
+    <!-- ProjectOptionsFragment -->
+    <string formatted="false" name="project_options_description">Àpèjúwe</string>
+    <string formatted="false" name="project_options_notes_and_credits">Àkíyèsí àti ìdúpẹ́</string>
+    <string formatted="false" name="project_options_tags">Àwọn àmì ẹ̀ka</string>
+    <string formatted="false" name="project_options_aspect_ratio">Pa ìpín ìbú-sí-gígùn àkọ́kọ́ mọ́</string>
+    <string formatted="false" name="project_options_more_details">Àwọn ànímọ́ iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="project_options_delete_project">Pa iṣẹ́ àkànṣe rẹ́</string>
+    <!-- ScriptListFragment -->
+    <string formatted="false" name="fragment_script_text_description">Tẹ \"+\" láti fi àwọn àkọsílẹ̀ kún un</string>
+    <!--  -->
+    <!-- SpriteListFragment -->
+    <string formatted="false" name="fragment_sprite_text_description">Tẹ \"+\" láti fi àwọn òṣèré tàbí nǹkan kún un</string>
+    <string formatted="false" name="default_sprite_name">Òṣèré tàbí nǹkan mi</string>
+    <!--  -->
+    <!-- LookListFragment -->
+    <string formatted="false" name="fragment_look_text_description">Tẹ \"+\" láti fi àwọn ìrísí kún un</string>
+    <string formatted="false" name="select_look_from_gallery">Yan àwòrán</string>
+    <string formatted="false" name="select_look_from_camera">Yan fọ́tò</string>
+    <!--  -->
+    <!-- SoundListFragment -->
+    <string formatted="false" name="fragment_sound_text_description">Tẹ \"+\" láti fi àwọn ìró kún un</string>
+    <string formatted="false" name="sound_select_source">Yan ìró kan</string>
+    <!--  -->
+    <!-- NfcTagListFragment -->
+    <string formatted="false" name="fragment_nfctag_text_description">Ṣàyẹ̀wò àwọn àmì NFC láti fi wọ́n kún un</string>
+    <string formatted="false" name="ndef_record_label">gẹ́gẹ́ bí irú àkọsílẹ̀</string>
+    <string formatted="false" name="brick_set_nfc_tag">Dúró de àmì NFC tó kàn láti kọ sí i</string>
+    <string formatted="false" name="brick_set_nfc_tag_default_value">www.catrobat.org</string>
+    <string formatted="false" name="default_tag_name">Àmì NFC</string>
+    <string formatted="false" name="tnf_empty">Òfo</string>
+    <string formatted="false" name="tnf_external_type">Irú ti òde</string>
+    <string formatted="false" name="tnf_mime_media">Ọ̀rọ̀</string>
+    <string formatted="false" name="tnf_well_known_http">HTTP</string>
+    <string formatted="false" name="tnf_well_known_https">HTTPS</string>
+    <string formatted="false" name="tnf_well_known_tel">Nọ́ńbà fóònù</string>
+    <string formatted="false" name="tnf_well_known_sms">SMS</string>
+    <string formatted="false" name="tnf_well_known_mailto">Ímeèlì</string>
+    <!--  -->
+    <!-- DataListFragment -->
+    <string formatted="false" name="multiplayer_vars_headline">Àwọn àyípadà fún àwọn ẹ̀rọ tí a so pọ̀</string>
+    <string formatted="false" name="global_vars_headline">Àwọn àyípadà fún gbogbo òṣèré àti nǹkan</string>
+    <string formatted="false" name="local_vars_headline">Àwọn àyípadà fún òṣèré tàbí nǹkan yìí nìkan</string>
+    <string formatted="false" name="global_lists_headline">Àwọn àkójọ fún gbogbo òṣèré àti nǹkan</string>
+    <string formatted="false" name="local_lists_headline">Àwọn àkójọ fún òṣèré tàbí nǹkan yìí nìkan</string>
+    <string formatted="false" name="fragment_data_text_description">Tẹ \"+\" láti fi àwọn\nàyípadà tàbí àkójọ kún un</string>
+    <plurals name="user_defined_brick_input_headline">
+        <item quantity="other">Àwọn ohun ìfiwọlé fún búlọ́ọ̀kù yìí</item>
+    </plurals>
+    <!-- NewDataDialog -->
+    <string formatted="false" name="new_data_for_all_sprites">Fún gbogbo òṣèré, nǹkan àti ẹ̀dà ní gbogbo ìran</string>
+    <string formatted="false" name="new_data_for_this_sprite_only">Fún òṣèré tàbí nǹkan yìí nìkan, tàbí ọ̀kan nínú àwọn ẹ̀dà rẹ̀</string>
+    <string formatted="false" name="new_data_for_connected_devices">Fún gbogbo òṣèré, nǹkan àti ẹ̀dà ní gbogbo ìran àwọn iṣẹ́ àkànṣe lórí àwọn ẹ̀rọ eléré-púpọ̀ tí a so pọ̀</string>
+    <!-- Backpack -->
+    <string formatted="false" name="backpack_title">Àpò ẹ̀yìn rẹ</string>
+    <string formatted="false" name="actor_object_title">Àwọn òṣèré àti nǹkan</string>
+    <string formatted="false" name="pack">Kó sínú àpò</string>
+    <string formatted="false" name="unpack">Kó jáde</string>
+    <!--  -->
+    <!-- NewProjectDialog -->
+    <string name="new_project_title">Ṣẹ̀dá iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="new_project_dialog_example_project">Iṣẹ́ àkànṣe àpẹẹrẹ</string>
+    <string name="new_project_dialog_portrait">Ìnàró</string>
+    <string name="new_project_dialog_landscape">Ìbú</string>
+    <string name="new_project_dialog_cast">Cast</string>
+    <!--  -->
+    <!-- NewMergedProjectDialog -->
+    <string formatted="false" name="new_merge_project_dialog_title">Iṣẹ́ àkànṣe tí a dà pọ̀</string>
+    <string formatted="false" name="merging_project_text">A kò tíì lè da àwọn iṣẹ́ àkànṣe méjì yìí pọ̀</string>
+    <!--  -->
+    <!-- NewSpriteDialog -->
+    <string formatted="false" name="new_sprite_dialog_title">Òṣèré tàbí nǹkan tuntun</string>
+    <!--  -->
+    <!-- NewLookDialog -->
+    <string formatted="false" name="new_look_dialog_title">Fi ìrísí kún un</string>
+    <string formatted="false" name="add_look_from_camera">Kámẹ́rà</string>
+    <string formatted="false" name="add_look_object_library">Ibi ìkówèésí</string>
+    <string formatted="false" name="add_look_draw_new_image">Yàwòrán</string>
+    <string formatted="false" name="add_look_choose_image">Ibi àwòrán</string>
+    <string formatted="false" name="add_look_media_library">Àwọn ìrísí</string>
+    <string formatted="false" name="add_look_from_local_project">Àwọn iṣẹ́ àkànṣe lórí ẹ̀rọ</string>
+    <string name="add_look_empty_object">Nǹkan òfo</string>
+    <string name="add_look_actors_and_object">Àwọn òṣèré àti nǹkan lórí ẹ̀rọ</string>
+    <!--  -->
+    <!-- NewSoundDialog -->
+    <string formatted="false" name="new_sound_dialog_title">Fi ìró kún un</string>
+    <string formatted="false" name="add_sound_from_recorder">Gba ìró sílẹ̀</string>
+    <string formatted="false" name="add_sound_choose_file">Yan fáìlì</string>
+    <string formatted="false" name="add_sound_music">Olùkọ orin</string>
+    <string formatted="false" name="add_sound_choose_sound">Àwọn ìró</string>
+    <!-- NotePickerDialog -->
+    <string formatted="false" name="note_picker_title">Ayan nóòtù orin</string>
+    <!--  -->
+    <!-- Rating Dialog -->
+    <string formatted="false" name="rating_dialog_title">Fún áàpù ní máàkì</string>
+    <string formatted="false" name="rating_google_play_dialog_text">Tí áàpù yìí bá wù ọ́, jọ̀wọ́ fún wa ní máàkì lórí ilé ìtajà áàpù.</string>
+    <string formatted="false" name="rating_dialog_rate_now">Báyìí</string>
+    <string formatted="false" name="rating_dialog_rate_later">Nígbà míràn</string>
+    <string formatted="false" name="rating_dialog_rate_never">Láéláé</string>
+    <!--  -->
+    <!-- Terms of Use Dialog -->
+    <string formatted="false" name="dialog_terms_of_use_title">Àwọn òfin ìlò</string>
+    <string formatted="false" name="dialog_terms_of_use_info">Kí o tó lè lo àwọn áàpù àti àwọn iṣẹ́ míràn tí iṣẹ́ àkànṣe Catrobat ń pèsè, o gbọ́dọ̀ gba Àwọn òfin ìlò wa. O gbọ́dọ̀ tẹ̀lé àwọn òfin wọ̀nyí dáadáa nígbà tí o bá ń lo àwọn áàpù àti iṣẹ́ wa. Jọ̀wọ́ wo ìtọ́ka ìsàlẹ̀ yìí fún ọ̀rọ̀ wọn gẹ́lẹ́.\n</string>
+    <string formatted="false" name="dialog_terms_of_use_link_text">Àwọn òfin ìlò</string>
+    <!--  -->
+    <!-- Privacy Policy -->
+    <string formatted="false" name="disclaimer_privacy_police_header_headline">Káàbọ̀!</string>
+    <string formatted="false" name="disclaimer_privacy_policy_header">Láti lo áàpù yìí, jọ̀wọ́ gba</string>
+    <!-- -->
+    <!-- About Dialog -->
+    <string formatted="false" name="dialog_about_title">Nípa áàpù yìí</string>
+    <string formatted="false" name="dialog_about_license_info">Áàpù yìí ń pèsè àyíká kíkọ kóòdù àti olùtúmọ̀ fún èdè ìṣètò àwòrán Catrobat.\n Kóòdù orísun áàpù yìí wà lábẹ́ ìwé-àṣẹ GNU AGPL v3 ní pàtàkì. Fún àlàyé síwájú sí i nípa ìwé-àṣẹ náà, wo ìtọ́ka ìsàlẹ̀ yìí.\n</string>
+    <string formatted="false" name="dialog_about_license_link_text">Ìwé-àṣẹ kóòdù orísun</string>
+    <string formatted="false" name="dialog_about_catrobat_link_text">Nípa Catrobat</string>
+    <string formatted="false" name="dialog_about_catrobat_language_version">Ẹ̀dà èdè Catrobat</string>
+    <string formatted="false" name="dialog_about_version">ẹ̀dà:</string>
+    <!--  -->
+    <!-- NetworkAlertDialog -->
+    <string formatted="false" name="error_no_network_title">Kò sí nẹ́tíwọ̀ọ̀kì</string>
+    <!-- UploadProjectDialog -->
+    <string formatted="false" name="upload_project_dialog_title">Gbé iṣẹ́ àkànṣe sókè</string>
+    <string formatted="false" name="upload_description">Àpèjúwe:</string>
+    <string formatted="false" name="upload_notes_and_credits">Àkíyèsí àti ìdúpẹ́:</string>
+    <string formatted="false" name="upload_notes_and_credits_explanation">Báwo ni o ṣe ṣẹ̀dá iṣẹ́ àkànṣe yìí? Ṣé o lo èrò, àkọsílẹ̀ tàbí iṣẹ́ ọnà àwọn ẹlòmíràn? Dúpẹ́ lọ́wọ́ wọn níbí.</string>
+    <string formatted="false" name="upload_tag_dialog_title">Jọ̀wọ́ yan ẹ̀ka tí kò ju mẹ́ta lọ</string>
+    <string formatted="false" name="upload_tags_maximum_error">O kò lè yan àmì ẹ̀ka tó ju 3 lọ.</string>
+    <!-- Save Project to External Storage -->
+    <string formatted="false" name="save_to_external_storage_button">Kó iṣẹ́ àkànṣe jáde</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_pending">Ó ń fi iṣẹ́ àkànṣe pamọ́ sí ibi ìpamọ́ ìta.</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_title_open">" "</string>
+    <string formatted="false" name="notification_save_project_to_external_storage_open">"A ti fi iṣẹ́ àkànṣe pamọ́ sí %1$s"</string>
+    <string formatted="false" name="save_project_to_external_storage_io_exception_message">A kò lè fi iṣẹ́ àkànṣe pamọ́, ààyè ìpamọ́ kò tó!</string>
+    <!--  -->
+    <!-- SoundRecorderActivity -->
+    <string formatted="false" name="soundrecorder_name">Ẹ̀rọ ìgbóhùnsílẹ̀</string>
+    <string formatted="false" name="soundrecorder_error">Gbígba ìró sílẹ̀ kùnà</string>
+    <string formatted="false" name="soundrecorder_recorded_filename">ìgbàsílẹ̀</string>
+    <string formatted="false" name="soundrecorder_text_view">Tẹ àmì àwòrán òkè yìí láti bẹ̀rẹ̀ àti láti dá gbígba ohùn sílẹ̀ dúró.</string>
+    <!--  -->
+    <!-- Brick context dialog -->
+    <string formatted="false" name="brick_context_dialog_move_brick">Sún búlọ́ọ̀kù</string>
+    <string formatted="false" name="brick_context_dialog_move_script">Sún àkọsílẹ̀</string>
+    <string formatted="false" name="brick_context_dialog_move_definition">Sún ìtumọ̀ yìí</string>
+    <string formatted="false" name="brick_context_dialog_delete_brick">Pa búlọ́ọ̀kù rẹ́</string>
+    <string formatted="false" name="brick_context_dialog_copy_brick">Ṣe ẹ̀dà búlọ́ọ̀kù</string>
+    <string formatted="false" name="brick_context_dialog_copy_script">Ṣe ẹ̀dà àkọsílẹ̀</string>
+    <string formatted="false" name="brick_context_dialog_formula_edit_brick">Ṣàtúnṣe àgbekalẹ̀</string>
+    <string formatted="false" name="brick_context_dialog_delete_script">Pa àkọsílẹ̀ rẹ́</string>
+    <string formatted="false" name="brick_context_dialog_delete_definition">Pa ìtumọ̀ yìí rẹ́</string>
+    <string formatted="false" name="brick_context_dialog_comment_in">Mú búlọ́ọ̀kù ṣiṣẹ́</string>
+    <string formatted="false" name="brick_context_dialog_comment_out">Dá búlọ́ọ̀kù dúró</string>
+    <string formatted="false" name="brick_context_dialog_highlight_brick_parts">Ṣàfihàn àwọn apá búlọ́ọ̀kù</string>
+    <string formatted="false" name="brick_context_dialog_comment_in_script">Mú àkọsílẹ̀ ṣiṣẹ́</string>
+    <string formatted="false" name="brick_context_dialog_comment_out_script">Dá àkọsílẹ̀ dúró</string>
+    <string formatted="false" name="brick_context_dialog_help">Ìrànlọ́wọ́</string>
+    <string formatted="false" name="comment_in_out">Dá dúró/mú ṣiṣẹ́</string>
+    <!--  -->
+    <!-- Play scene dialog -->
+    <string formatted="false" name="play_scene_dialog_title">Ṣeré ìran:</string>
+    <string formatted="false" name="play_scene_dialog_default">Ìran àkọ́kọ́ (%1$s)</string>
+    <string formatted="false" name="play_scene_dialog_current">Ìran lọ́wọ́lọ́wọ́ (%1$s)</string>
+    <!--  -->
+    <!-- Sign In dialogs -->
+    <string formatted="false" name="sign_in_dialog_title">Wọlé</string>
+    <string formatted="false" name="username">Orúkọ oníṣe</string>
+    <string formatted="false" name="password">Ọ̀rọ̀ aṣínà</string>
+    <string formatted="false" name="reset_password">Tún ọ̀rọ̀ aṣínà ṣe</string>
+    <string formatted="false" name="new_user_registered">A ti ṣẹ̀dá àkọọ́lẹ̀ tuntun</string>
+    <string formatted="false" name="user_logged_in">O ti wọlé ní àṣeyọrí</string>
+    <string formatted="false" name="register_error">Ìwọlé kò wúlò</string>
+    <string formatted="false" name="register_terms">Nípa fífi orúkọ sílẹ̀, o gbà</string>
+    <string formatted="false" name="register_code_terms_of_use_text">Àwọn òfin ìlò</string>
+    <string formatted="false" name="login">Wọlé</string>
+    <string formatted="false" name="register">Forúkọ sílẹ̀</string>
+    <string formatted="false" name="password_confirm">Jẹ́rìísí ọ̀rọ̀ aṣínà</string>
+    <string formatted="false" name="accountName">Ímeèlì</string>
+    <string formatted="false" name="signin_thanks">O ṣé fún fífi orúkọ sílẹ̀!</string>
+    <string formatted="false" name="signin_choose_username">Jọ̀wọ́ yan orúkọ oníṣe rẹ:</string>
+    <string formatted="false" name="signin_choose_username_empty">Jọ̀wọ́ kọ orúkọ oníṣe kan.</string>
+    <string formatted="false" name="signin_choose_username_hint">Orúkọ oníṣe kò gbọdọ̀ jẹ́ orúkọ rẹ gidi, kò sì gbọdọ̀ jẹ́ àdírẹ́sì ímeèlì.</string>
+    <string formatted="false" name="oauth_username_taken">Ẹlòmíràn ti ń lo orúkọ yìí. Jọ̀wọ́ yan òmíràn!</string>
+    <string formatted="false" name="show_password">Fi ọ̀rọ̀ aṣínà hàn</string>
+    <string formatted="false" name="sign_in_error">Nǹkan kan ṣẹlẹ̀ nígbà ìwọlé.</string>
+    <string formatted="false" name="error_google_plus_sign_in">Àṣìṣe ìwọlé Google. Ipò: %s</string>
+    <string formatted="false" name="error_session_expired">Àkókò ìwọlé ti parí, jọ̀wọ́ wọlé.</string>
+    <string formatted="false" name="error_register_empty_username">Orúkọ oníṣe ṣófo</string>
+    <string formatted="false" name="error_register_username_as_email">A kò lè lo àdírẹ́sì ímeèlì gẹ́gẹ́ bí orúkọ oníṣe</string>
+    <string formatted="false" name="error_register_invalid_username">Orúkọ oníṣe gbọdọ̀ ní lẹ́tà (a–z), nọ́ńbà (0–9), ìlà kékeré (-), ìlà ìsàlẹ̀ (_) àti àmì ìdúró (.) nìkan.</string>
+    <string formatted="false" name="error_register_username_start_with">Orúkọ oníṣe kò gbọdọ̀ bẹ̀rẹ̀ pẹ̀lú ìlà kékeré (-), ìlà ìsàlẹ̀ (_) tàbí àmì ìdúró (.).</string>
+    <string formatted="false" name="error_register_invalid_email_format">Ìrísí ímeèlì kò tọ́</string>
+    <string formatted="false" name="error_register_empty_password">Àpótí ọ̀rọ̀ aṣínà ṣófo</string>
+    <string formatted="false" name="error_register_password_at_least_6_characters">Ọ̀rọ̀ aṣínà gbọdọ̀ ní ó kéré tán àmì 6</string>
+    <string formatted="false" name="error_register_passwords_mismatch">Àwọn ọ̀rọ̀ aṣínà kò bára mu</string>
+    <string formatted="false" name="error_register_empty_confirm_password">Àpótí ìjẹ́rìísí ọ̀rọ̀ aṣínà ṣófo</string>
+    <string formatted="false" name="error_register_username_already_exists">Orúkọ oníṣe yìí ti wà tẹ́lẹ̀</string>
+    <string formatted="false" name="error_register_email_exists">Àdírẹ́sì ímeèlì yìí ti wà tẹ́lẹ̀</string>
+    <!--  -->
+    <!-- OverwriteRenameDialog Strings -->
+    <string formatted="false" name="overwrite_title">Iṣẹ́ àkànṣe náà ti wà.</string>
+    <string formatted="false" name="overwrite_text">Iṣẹ́ àkànṣe tó ní orúkọ yìí ti wà tẹ́lẹ̀.</string>
+    <string formatted="false" name="overwrite_replace">Kọ ọ́ lé iṣẹ́ àkànṣe náà</string>
+    <string formatted="false" name="overwrite_rename">Yan orúkọ tuntun</string>
+    <!--  -->
+    <!-- Music activity -->
+    <string formatted="false" name="pocket_music_default_project_name">Orin aláìlórúkọ</string>
+    <string formatted="false" name="pocket_music_default_track_name">Ẹ̀ka orin 1</string>
+    <!--  -->
+    <!-- Resource initialization fka PrestageActivity -->
+    <string formatted="false" name="prestage_text_to_speech_engine_not_installed">A kò fi ẹ̀rọ Ọ̀rọ̀-sí-Ohùn sórí ẹ̀rọ yìí!\nṢé o fẹ́ fi sórí ẹ̀rọ?</string>
+    <string formatted="false" name="prestage_resource_not_available_title">Ẹ̀yà ara kò sí</string>
+    <string formatted="false" name="prestage_resource_not_available_text">Ó ṣe ni láàánú, iṣẹ́ àkànṣe yìí kò ṣiṣẹ́ lórí ẹ̀rọ rẹ. Àwọn ẹ̀yà ara wọ̀nyí kò sí:\n\n</string>
+    <string formatted="false" name="prestage_no_vibration_available">\u2022 Ìmìtìtì\n</string>
+    <string formatted="false" name="prestage_no_acceleration_sensor_available">\u2022 Sẹ́ńsọ̀ ìmúyára\n</string>
+    <string formatted="false" name="prestage_no_inclination_sensor_available">\u2022 Sẹ́ńsọ̀ ìtẹ̀sí\n</string>
+    <string formatted="false" name="prestage_no_compass_sensor_available">\u2022 Kọ́ńpáàsì\n</string>
+    <string formatted="false" name="prestage_no_gps_sensor_available">\u2022 Ibùdó (GPS)\n</string>
+    <string formatted="false" name="prestage_text_to_speech_error">\u2022 Ẹ̀rọ Ọ̀rọ̀-sí-Ohùn\n</string>
+    <string formatted="false" name="prestage_no_back_camera_available">\u2022 Kámẹ́rà ẹ̀yìn\n</string>
+    <string formatted="false" name="prestage_no_face_detection_available">\u2022 Ìdámọ̀ ojú\n</string>
+    <string formatted="false" name="prestage_no_face_name_detection_available">\u2022 Ìdámọ̀ orúkọ ojú\n</string>
+    <string formatted="false" name="prestage_no_object_detection_available">\u2022 Ìdámọ̀ ohun\n</string>
+    <string formatted="false" name="prestage_no_pose_detection_available">\u2022 Ìdámọ̀ ìdúró ara\n</string>
+    <string formatted="false" name="prestage_no_text_detection_available">\u2022 Ìdámọ̀ ọ̀rọ̀ kíkọ\n</string>
+    <string formatted="false" name="prestage_no_front_camera_available">\u2022 Kámẹ́rà iwájú\n</string>
+    <string formatted="false" name="prestage_no_camera_available">\u2022 Kámẹ́rà\n</string>
+    <string formatted="false" name="prestage_no_flash_available">\u2022 Iná fìlàṣì\n</string>
+    <string formatted="false" name="prestage_default_resource_not_available">\u2022 Ẹ̀yà ara àìmọ̀\n</string>
+    <string formatted="false" name="no_nfc_available">NFC kò sí</string>
+    <string formatted="false" name="nfc_not_activated">Jọ̀wọ́ tan NFC kí o sì tẹ Padà láti padà sí áàpù.</string>
+    <string formatted="false" name="nfc_facedetection_support">Lílo NFC àti ìdámọ̀ ojú ní àkókò kan náà lè mú kí áàpù lọ́ra.</string>
+    <!--  -->
+    <!-- Stage menu dialog -->
+    <string formatted="false" name="stage_dialog_back">Padà</string>
+    <string formatted="false" name="stage_dialog_resume">Tẹ̀síwájú</string>
+    <string formatted="false" name="stage_dialog_restart">Tún bẹ̀rẹ̀</string>
+    <string formatted="false" name="stage_dialog_axes_on">Fi ìlà àgbéléwọ̀n hàn</string>
+    <string formatted="false" name="stage_dialog_axes_off">Fi ìlà àgbéléwọ̀n pamọ́</string>
+    <string formatted="false" name="stage_dialog_maximize">Sọ di ńlá/\nnà án</string>
+    <string formatted="false" name="stage_dialog_screenshot">Àwòtẹ́lẹ̀</string>
+    <string formatted="false" name="stage_dialog_embroidery">Iṣẹ́ ọnà abẹ́rẹ́</string>
+    <!--  -->
+    <!-- Broadcast spinner -->
+    <string formatted="false" name="dialog_new_broadcast_message_title">Ìránṣẹ́ tuntun</string>
+    <string formatted="false" name="dialog_broadcast_message_name">ìránṣẹ́:</string>
+    <string formatted="false" name="dialog_edit_broadcast_message_title">Ṣàtúnṣe ìránṣẹ́</string>
+    <!--  -->
+    <!-- NFC spinner -->
+    <string formatted="false" name="brick_when_nfc_edit_list_of_nfc_tags">Ṣàtúnṣe àkójọ àwọn àmì NFC</string>
+    <string formatted="false" name="brick_when_nfc_default_all">gbogbo</string>
+    <!-- -->
+    <!-- Brick categories -->
+    <string formatted="false" name="categories">Àwọn ẹ̀ka</string>
+    <string formatted="false" name="category_embroidery">Iṣẹ́ ọnà abẹ́rẹ́</string>
+    <string formatted="false" name="category_motion">Ìrìn</string>
+    <string formatted="false" name="category_looks">Ìrísí</string>
+    <string formatted="false" name="category_pen">Kálámù</string>
+    <string formatted="false" name="category_plot">Yíyàwòrán</string>
+    <string formatted="false" name="category_laser">Ẹ̀rọ ìgé lésà</string>
+    <string formatted="false" name="category_sound">Ìró</string>
+    <string formatted="false" name="category_control">Ìdarí</string>
+    <string formatted="false" name="category_event">Ìṣẹ̀lẹ̀</string>
+    <string formatted="false" name="category_user_bricks">Búlọ́ọ̀kù tìrẹ</string>
+    <string formatted="false" name="category_data">Dátà</string>
+    <string formatted="false" name="category_device">Ẹ̀rọ</string>
+    <string formatted="false" name="category_lego_nxt">Lego NXT</string>
+    <string formatted="false" name="category_lego_ev3">Lego EV3</string>
+    <string formatted="false" name="category_drone">AR.Drone 2.0</string>
+    <string formatted="false" name="category_jumping_sumo">Jumping Sumo</string>
+    <string formatted="false" name="category_phiro">Phiro</string>
+    <string formatted="false" name="category_arduino">Arduino</string>
+    <string formatted="false" name="category_cast">Chromecast</string>
+    <string formatted="false" name="category_raspi">Raspberry Pi</string>
+    <string formatted="false" name="category_assertions">Ìdánwò</string>
+    <string formatted="false" name="category_search_bricks">Wá búlọ́ọ̀kù</string>
+    <!--  -->
+    <!-- User Defined Bricks -->
+    <string formatted="false" name="brick_user_defined_add_label">Fi àkọlé kún un</string>
+    <string formatted="false" name="brick_user_defined_add_input">Fi ohun ìfiwọlé kún un</string>
+    <string formatted="false" name="brick_user_defined_add_input_description">Fi ohun ìfiwọlé kún búlọ́ọ̀kù yìí:</string>
+    <string formatted="false" name="brick_user_defined_add_label_description">Fi àkọlé kún búlọ́ọ̀kù yìí:</string>
+    <string formatted="false" name="brick_user_defined_default_input_name">Orúkọ ohun ìfiwọlé</string>
+    <string formatted="false" name="brick_user_defined_default_label">Ọ̀rọ̀ àkọlé</string>
+    <string formatted="false" name="brick_user_defined_already_exists">Búlọ́ọ̀kù tó ní àwọn àkọlé wọ̀nyí ti wà tẹ́lẹ̀. Jọ̀wọ́ fi àwọn àkọlé tàbí ohun ìfiwọlé míràn kún un.</string>
+    <string formatted="false" name="brick_user_defined_script_define">Ṣàlàyé</string>
+    <string formatted="false" name="brick_user_defined_script_screen_refresh_as">ìtúnṣe ìbojú bí</string>
+    <string formatted="false" name="brick_user_defined_with_screen_refreshing">pẹ̀lú</string>
+    <string formatted="false" name="brick_user_defined_without_screen_refreshing">láìsí</string>
+    <string formatted="false" name="brick_user_defined_list_empty">Tẹ \"+\" láti fi àwọn búlọ́ọ̀kù tuntun tìrẹ kún un.</string>
+    <string formatted="false" name="brick_report">Jábọ̀</string>
+    <!--  -->
+    <!-- Motion bricks -->
+    <string formatted="false" name="brick_place_at">"Gbé e sí"</string>
+    <string formatted="false" name="brick_option_place_visually">Gbé e sí ibi tí o fojú yàn</string>
+    <string formatted="false" name="x_label">"x:"</string>
+    <string formatted="false" name="y_label">"y:"</string>
+    <string formatted="false" name="brick_set_x">"Ṣètò x sí"</string>
+    <string formatted="false" name="brick_set_y">"Ṣètò y sí"</string>
+    <string formatted="false" name="brick_change_x_by">"Yí x padà ní"</string>
+    <string formatted="false" name="brick_change_y_by">"Yí y padà ní"</string>
+    <string formatted="false" name="brick_go_back">Padà sẹ́yìn</string>
+    <string formatted="false" name="brick_set_rotation_style">"Ṣètò ọ̀nà yíyípo"</string>
+    <string formatted="false" name="brick_set_rotation_style_lr">òsì-ọ̀tún nìkan</string>
+    <string formatted="false" name="brick_set_rotation_style_normal">yíká gbogbo</string>
+    <string formatted="false" name="brick_set_rotation_style_no">má ṣe yípo</string>
+    <plurals name="brick_go_back_layer_plural">
+        <item quantity="other">ìpele</item>
+    </plurals>
+    <string formatted="false" name="brick_come_to_front">Wá sí iwájú</string>
+    <string formatted="false" name="brick_if_on_edge_bounce">Tí o bá kan etí, fò padà</string>
+    <string formatted="false" name="brick_move">Rìn</string>
+    <plurals name="brick_move_n_step_plural">
+        <item quantity="other">ìgbésẹ̀</item>
+    </plurals>
+    <string formatted="false" name="brick_turn_left">Yí sí òsì</string>
+    <string formatted="false" name="brick_turn_right">Yí sí ọ̀tún</string>
+    <string formatted="false" name="brick_point_in_direction">Kọjú sí ìhà</string>
+    <string formatted="false" name="brick_point_to">Kọjú sí</string>
+    <string formatted="false" name="brick_glide">Yọ̀ lọ ní</string>
+    <string formatted="false" name="brick_glide_to_x">sí x:</string>
+    <string formatted="false" name="brick_go_to">Lọ sí</string>
+    <string formatted="false" name="brick_go_to_touch_position">ibi tí a fọwọ́ kàn</string>
+    <string formatted="false" name="brick_go_to_random_position">ibi àìròtẹ́lẹ̀</string>
+    <!--  -->
+    <!-- Physics -->
+    <string formatted="false" name="brick_set_physics_object_type">Ṣètò irú ìrìn rẹ sí</string>
+    <string formatted="false" name="brick_set_physics_object_type_dynamic">ń rìn, ó sì ń fò padà lábẹ́ agbára òòfà</string>
+    <string formatted="false" name="brick_set_physics_object_type_fixed">kì í rìn lábẹ́ agbára òòfà, ṣùgbọ́n àwọn míràn ń fò padà kúrò lára rẹ</string>
+    <string formatted="false" name="brick_set_physics_object_type_no">kì í rìn, kì í sì í fò padà lábẹ́ agbára òòfà (àtilẹ̀wá)</string>
+    <string formatted="false" name="brick_set_mass">"Ṣètò ìwúwo sí"</string>
+    <string formatted="false" name="brick_set_mass_unit">kìlógíráàmù</string>
+    <string formatted="false" name="brick_set_gravity_to">"Ṣètò agbára òòfà fún gbogbo òṣèré àti nǹkan sí"</string>
+    <string formatted="false" name="brick_set_gravity_unit">ìgbésẹ̀/ìṣẹ́jú-àáyá²</string>
+    <string formatted="false" name="brick_set_velocity_to">"Ṣètò ìyára sí"</string>
+    <string formatted="false" name="brick_set_velocity_unit">ìgbésẹ̀/ìṣẹ́jú-àáyá</string>
+    <string formatted="false" name="brick_turn_speed_unit">dígírì/ìṣẹ́jú-àáyá</string>
+    <string formatted="false" name="brick_set_friction">"Ṣètò ìfọ̀raparọ̀ sí"</string>
+    <string formatted="false" name="brick_set_bounce_factor">"Ṣètò ìwọ̀n fífò padà sí"</string>
+    <string formatted="false" name="brick_rotate_left">"Yípo sí òsì"</string>
+    <string formatted="false" name="brick_rotate_right">"Yípo sí ọ̀tún"</string>
+    <!-- Look bricks -->
+    <string formatted="false" name="brick_set_look">Yí padà sí ìrísí</string>
+    <string formatted="false" name="brick_set_look_by_index">Yí padà sí ìrísí nọ́ńbà</string>
+    <string formatted="false" name="brick_and_wait">kí o sì dúró</string>
+    <string formatted="false" name="brick_set_background">Ṣètò àwòrán ẹ̀yìn sí</string>
+    <string formatted="false" name="brick_set_background_and_wait">Ṣètò àwòrán ẹ̀yìn kí o sì dúró</string>
+    <string formatted="false" name="brick_set_background_by_index">Ṣètò àwòrán ẹ̀yìn sí nọ́ńbà</string>
+    <string formatted="false" name="brick_when_background">Nígbà tí àwòrán ẹ̀yìn bá yí padà sí</string>
+    <string formatted="false" name="brick_set_size_to">Ṣètò ìwọ̀n sí</string>
+    <string formatted="false" name="brick_change_size_by">Yí ìwọ̀n padà ní</string>
+    <string formatted="false" name="brick_hide">Fara pamọ́</string>
+    <string formatted="false" name="brick_show">Farahàn</string>
+    <string formatted="false" name="brick_set_transparency">"Ṣètò ìṣípayá"</string>
+    <string formatted="false" name="brick_change_ghost_effect">"Yí ìṣípayá padà"</string>
+    <string formatted="false" name="brick_set_brightness">"Ṣètò ìmọ́lẹ̀"</string>
+    <string formatted="false" name="brick_change_brightness">"Yí ìmọ́lẹ̀ padà"</string>
+    <string formatted="false" name="brick_set_color">"Ṣètò àwọ̀"</string>
+    <string formatted="false" name="brick_change_color">"Yí àwọ̀ padà"</string>
+    <string formatted="false" name="by_label">ní</string>
+    <string formatted="false" name="to_label">sí</string>
+    <string formatted="false" name="brick_clear_graphic_effect">Pa àwọn ipa àwòrán rẹ́</string>
+    <string formatted="false" name="brick_next_look">Ìrísí tó kàn</string>
+    <string formatted="false" name="brick_next_background">Àwòrán ẹ̀yìn tó kàn</string>
+    <string formatted="false" name="brick_previous_look">Ìrísí tó ṣáájú</string>
+    <string formatted="false" name="brick_previous_background">Àwòrán ẹ̀yìn tó ṣáájú</string>
+    <string formatted="false" name="brick_edit_look">Ṣàtúnṣe ìrísí</string>
+    <string formatted="false" name="brick_edit_background">Ṣàtúnṣe àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="brick_delete_look">Pa ìrísí rẹ́</string>
+    <string formatted="false" name="brick_delete_background">Pa àwòrán ẹ̀yìn rẹ́</string>
+    <string formatted="false" name="brick_flash">Yí iná fìlàṣì sí</string>
+    <string formatted="false" name="brick_face_name">Ṣàfikún àwọn àpẹẹrẹ ojú kí o sì kọ́ ọ</string>
+    <string formatted="false" name="brick_flash_on">títàn</string>
+    <string formatted="false" name="brick_flash_off">pípa</string>
+    <string formatted="false" name="brick_vibration">Mì tìtì fún</string>
+    <string formatted="false" name="brick_ask_label">Béèrè</string>
+    <string formatted="false" name="brick_ask_store">kí o sì fi ìdáhùn kíkọ pamọ́ sí</string>
+    <string formatted="false" name="brick_ask_default_question">Kí ni orúkọ rẹ?</string>
+    <string formatted="false" name="brick_ask_dialog_hint">"Kọ ìdáhùn rẹ:"</string>
+    <string formatted="false" name="brick_ask_dialog_submit">Fi ìdáhùn ránṣẹ́</string>
+    <string formatted="false" name="brick_ask_speech_label">Béèrè</string>
+    <string formatted="false" name="brick_ask_speech_store">kí o sì fi ìdáhùn sísọ pamọ́ sí</string>
+    <string formatted="false" name="brick_ask_speech_default_question">Kí ni orúkọ rẹ?</string>
+    <string formatted="false" name="brick_paint_new_look">Ya ìrísí tuntun</string>
+    <string formatted="false" name="brick_paint_new_background">Ya àwòrán ẹ̀yìn tuntun</string>
+    <string formatted="false" name="brick_paint_new_look_name">"orúkọ ìrísí tuntun"</string>
+    <string formatted="false" name="brick_copy_look">Ṣe ẹ̀dà ìrísí kí o sì pè é ní</string>
+    <string formatted="false" name="brick_copy_look_name">orúkọ ìrísí tí a ṣe ẹ̀dà rẹ̀</string>
+    <string formatted="false" name="brick_copy_background">Ṣe ẹ̀dà àwòrán ẹ̀yìn kí o sì pè é ní</string>
+    <string formatted="false" name="brick_focus_point">Di ibi àfojúsùn pẹ̀lú</string>
+    <string formatted="false" name="brick_horizontal_and">ìrọ̀rùn ìbú àti</string>
+    <string formatted="false" name="brick_vertical_flex">ìrọ̀rùn òòró</string>
+    <!--  -->
+    <!-- Pen bricks -->
+    <string formatted="false" name="brick_pen_down">Kálámù sílẹ̀</string>
+    <string formatted="false" name="brick_pen_up">Kálámù sókè</string>
+    <string formatted="false" name="brick_pen_size">Ṣètò ìwọ̀n kálámù sí</string>
+    <string formatted="false" name="brick_pen_color">Ṣètò àwọ̀ kálámù sí</string>
+    <string formatted="false" name="brick_clear_background">Pa àwọn ìyàwòrán rẹ́</string>
+    <string formatted="false" name="brick_stamp">Tẹ òǹtẹ̀</string>
+    <!--  -->
+    <!-- Sound bricks -->
+    <string formatted="false" name="brick_play_sound">Bẹ̀rẹ̀ ìró</string>
+    <string formatted="false" name="brick_play_sound_and_wait">Bẹ̀rẹ̀ ìró kí o sì dúró</string>
+    <string formatted="false" name="brick_stop_sound">Dá ìró dúró</string>
+    <string formatted="false" name="brick_stop_all_sounds">Dá gbogbo ìró dúró</string>
+    <string formatted="false" name="brick_set_volume_to">Ṣètò ariwo sí</string>
+    <string formatted="false" name="brick_change_volume_by">Yí ariwo padà ní</string>
+    <string formatted="false" name="brick_speak">Sọ̀rọ̀</string>
+    <string formatted="false" name="brick_speak_default_value">Báwo!</string>
+    <string formatted="false" name="brick_speak_and_wait">kí o sì dúró</string>
+    <string formatted="false" name="brick_start_listening_to_voice">Bẹ̀rẹ̀ sí í tẹ́tí sí ohùn kí o sì fi àwọn ọ̀rọ̀ sísọ pamọ́ sí</string>
+    <string formatted="false" name="speech_recognition_not_available">Ìdámọ̀ ọ̀rọ̀ sísọ kò sí.</string>
+    <string formatted="false" name="speech_recognition_offline_mode_error_dialog_title">Dátà àìsí-lórí-íńtánẹ́ẹ̀tì kò sí</string>
+    <string formatted="false" name="speech_recognition_offline_mode_missing_data_error_dialog_msg">Ìdámọ̀ ọ̀rọ̀ sísọ láìsí íńtánẹ́ẹ̀tì fún %s kò sí tàbí ó nílò àfikún-ọjọ́. Ṣé o fẹ́ gbà á sílẹ̀ tàbí ṣe àfikún-ọjọ́ rẹ̀ báyìí?</string>
+    <string formatted="false" name="brick_set_listening_language">Ṣètò èdè ìtẹ́tísí sí</string>
+    <string formatted="false" name="set_instrument_to">Ṣètò ohun èlò orin sí</string>
+    <string formatted="false" name="set_tempo_to">Ṣètò ìyára orin sí</string>
+    <string formatted="false" name="change_tempo_by">Yí ìyára orin padà ní</string>
+    <string formatted="false" name="pause_for">Sinmi fún</string>
+    <string formatted="false" name="play_drum">Lu ìlù</string>
+    <string formatted="false" name="beats">lílù</string>
+    <string formatted="false" name="play_note">Kọ nóòtù</string>
+    <string formatted="false" name="for_string">fún</string>
+    <string formatted="false" name="at_string">ní</string>
+    <string formatted="false" name="seconds_string">ìṣẹ́jú-àáyá</string>
+    <!--  -->
+    <!-- Plot bricks -->
+    <string formatted="false" name="brick_save_plot">Fi àwòrán plot pamọ́ bí SVG</string>
+    <string formatted="false" name="brick_share_plot">Pín àwòrán plot bí SVG</string>
+    <string formatted="false" name="brick_stop_plot">Dá yíyàwòrán plot dúró</string>
+    <string formatted="false" name="brick_start_plot">Bẹ̀rẹ̀ yíyàwòrán plot</string>
+    <string formatted="false" name="brick_stop_cut">Dá gígé dúró</string>
+    <string formatted="false" name="brick_start_cut">Bẹ̀rẹ̀ gígé</string>
+    <string formatted="false" name="brick_save_laser">Fi dátà ẹ̀rọ ìgé lésà pamọ́ sí SVG</string>
+    <string formatted="false" name="brick_stop_engrave">Dá fífín dúró</string>
+    <string formatted="false" name="brick_start_engrave">Bẹ̀rẹ̀ fífín</string>
+    <string formatted="false" name="brick_default_plot_file">plot.svg</string>
+    <string formatted="false" name="brick_share">Pín</string>
+    <string formatted="false" name="brick_share_laser">Pín dátà ẹ̀rọ ìgé lésà bí SVG</string>
+    <string formatted="false" name="brick_default_laser_file">laser.svg</string>
+    <!-- Embroidery bricks -->
+    <string formatted="false" name="brick_stitch">Rán abẹ́rẹ́</string>
+    <string formatted="false" name="brick_running_stitch">Bẹ̀rẹ̀ ìránṣọ títọ́ pẹ̀lú gígùn</string>
+    <string formatted="false" name="brick_zigzag_stitch">Bẹ̀rẹ̀ ìránṣọ wọ́-wọ́ pẹ̀lú gígùn</string>
+    <string formatted="false" name="brick_zigzag_stitch_width">àti ìbú</string>
+    <string formatted="false" name="brick_triple_stitch">Bẹ̀rẹ̀ ìránṣọ mẹ́ta-mẹ́ta pẹ̀lú gígùn</string>
+    <string formatted="false" name="brick_stop_stitch">Dá ìránṣọ lọ́wọ́lọ́wọ́ dúró</string>
+    <string formatted="false" name="brick_write_embroidery">Kọ dátà iṣẹ́ ọnà abẹ́rẹ́ sí fáìlì</string>
+    <string formatted="false" name="brick_default_embroidery_file">embroidery.dst</string>
+    <string formatted="false" name="brick_sew_up">Rán an pa</string>
+    <string formatted="false" name="brick_thread_color">Ṣètò àwọ̀ òwú sí</string>
+    <string formatted="false" name="embroider_arc_direction">Rán ìlà títẹ̀ sí</string>
+    <string formatted="false" name="embroidery_through">Ṣẹ̀dá ìlà títẹ̀ tó gba</string>
+    <!--  -->
+    <!-- Device bricks -->
+    <string formatted="false" name="brick_reset_timer">Tún aago ìdíwọ̀n bẹ̀rẹ̀ láti òdo</string>
+    <string formatted="false" name="brick_open">Ṣí</string>
+    <string formatted="false" name="brick_in_browser">nínú aṣàwákiri</string>
+    <string formatted="false" name="brick_when_gamepad_button_pressed">bá wà ní títẹ̀ mọ́lẹ̀</string>
+    <!-- Control bricks -->
+    <string formatted="false" name="brick_when_started">Nígbà tí ìran bá bẹ̀rẹ̀</string>
+    <string formatted="false" name="brick_when">Nígbà tí a bá tẹ ọ́</string>
+    <string formatted="false" name="brick_when_condition_when">Nígbà tí</string>
+    <string formatted="false" name="brick_when_becomes_true">bá di òótọ́</string>
+    <string formatted="false" name="brick_wait">Dúró fún</string>
+    <string formatted="false" name="brick_wait_until">Dúró títí</string>
+    <string formatted="false" name="brick_wait_until_second_part">yóò fi jẹ́ òótọ́</string>
+    <string formatted="false" name="brick_when_gamepad_button">Nígbà tí bọ́tìnnì gamepad</string>
+    <string formatted="false" name="brick_when_gamepad_button_tapped">bá wà ní títẹ̀</string>
+    <string formatted="false" name="brick_when_nfc">Nígbà tí NFC</string>
+    <string formatted="false" name="brick_stop_script">Dá dúró</string>
+    <string formatted="false" name="brick_stop_this_script">àkọsílẹ̀ yìí</string>
+    <string formatted="false" name="brick_stop_all_scripts">gbogbo àkọsílẹ̀</string>
+    <string formatted="false" name="brick_stop_other_scripts">àwọn àkọsílẹ̀ míràn ti òṣèré tàbí nǹkan yìí</string>
+    <plurals name="second_plural">
+        <item quantity="other">"ìṣẹ́jú-àáyá"</item>
+    </plurals>
+    <string formatted="false" name="brick_collision_receive">Nígbà tí o bá fò padà kúrò lára</string>
+    <string formatted="false" name="collision_with_anything">etí èyíkéyìí, òṣèré tàbí nǹkan</string>
+    <string formatted="false" name="brick_broadcast_receive">Nígbà tí o bá gba</string>
+    <string formatted="false" name="brick_broadcast">Kéde</string>
+    <string formatted="false" name="brick_broadcast_wait">Kéde kí o sì dúró</string>
+    <string formatted="false" name="brick_scene_transition">Tẹ̀síwájú sí ìran</string>
+    <string formatted="false" name="brick_scene_start">Bẹ̀rẹ̀ ìran</string>
+    <string formatted="false" name="brick_note">Àkíyèsí</string>
+    <string formatted="false" name="brick_think_bubble">Rò</string>
+    <string formatted="false" name="brick_say_bubble">Sọ</string>
+    <string formatted="false" name="brick_think_say_for_text">fún</string>
+    <string formatted="false" name="brick_forever">Títí láé</string>
+    <string formatted="false" name="brick_loop_for_values_from">Fún àwọn iye láti</string>
+    <string formatted="false" name="brick_loop_for_each_value_from">Fún iye kọ̀ọ̀kan láti</string>
+    <string formatted="false" name="brick_loop_in">nínú</string>
+    <string formatted="false" name="brick_loop_to">dé</string>
+    <string formatted="false" name="brick_repeat">Tún ṣe</string>
+    <string formatted="false" name="brick_repeat_until">Tún ṣe títí</string>
+    <string formatted="false" name="brick_when_touched">Nígbà tí a bá tẹ ìtàgé</string>
+    <string formatted="false" name="brick_clone">Ṣẹ̀dá ẹ̀dà</string>
+    <string formatted="false" name="brick_clone_this">ara rẹ</string>
+    <string formatted="false" name="brick_when_cloned">Nígbà tí o bá bẹ̀rẹ̀ gẹ́gẹ́ bí ẹ̀dà</string>
+    <string formatted="false" name="brick_delete_this_clone">Pa ẹ̀dà yìí rẹ́</string>
+    <string formatted="false" name="brick_assert_that">Jẹ́rìísí pé</string>
+    <string formatted="false" name="brick_is_equal_to">dọ́gba pẹ̀lú èyí tí a retí</string>
+    <string formatted="false" name="brick_wait_till_idle">Dúró títí gbogbo àkọsílẹ̀ míràn yóò fi dúró</string>
+    <string formatted="false" name="brick_tap_at">"Tẹ ẹ̀ẹ̀kan ní"</string>
+    <string formatted="false" name="brick_touch_at">"Fọwọ́ kàn án ní"</string>
+    <string formatted="false" name="brick_tap_for">"fún"</string>
+    <string formatted="false" name="brick_touch_slide">"Fọwọ́ kàn án kí o sì fà á"</string>
+    <string formatted="false" name="brick_touch_from_x">"láti x:"</string>
+    <string formatted="false" name="brick_finish_stage">Parí ìtàgé</string>
+    <string formatted="false" name="brick_finish_tests">Parí àwọn ìdánwò</string>
+    <string formatted="false" name="brick_when_stage_exited">Nígbà tí a bá jáde kúrò ní ìtàgé</string>
+    <string formatted="false" name="brick_assert_lists">Jẹ́rìísí àwọn àkójọ</string>
+    <string formatted="false" name="brick_assert_actual">Gidi:</string>
+    <string formatted="false" name="brick_assert_expected">Tí a retí:</string>
+    <string formatted="false" name="brick_parameterized_assert">jẹ́rìísí</string>
+    <string formatted="false" name="brick_parameterized_equals">dọ́gba pẹ̀lú ohun tí a retí nínú</string>
+    <string formatted="false" name="brick_simulate_gamepad_button">Ṣe àfarawé bọ́tìnnì gamepad</string>
+    <string formatted="false" name="brick_simulate_gamepad_stick">Ṣe àfarawé ọ̀pá gamepad</string>
+    <string formatted="false" name="gamepad_stick_left">Òsì</string>
+    <string formatted="false" name="gamepad_stick_right">Ọ̀tún</string>
+    <string formatted="false" name="gamepad_button_state_pressed">títẹ̀</string>
+    <string formatted="false" name="gamepad_button_state_released">títúsílẹ̀</string>
+    <string formatted="false" name="gamepad_button_up">Òkè</string>
+    <string formatted="false" name="gamepad_button_down">Ìsàlẹ̀</string>
+    <string formatted="false" name="gamepad_button_left">Òsì</string>
+    <string formatted="false" name="gamepad_button_right">Ọ̀tún</string>
+    <string formatted="false" name="gamepad_button_start">Start</string>
+    <string formatted="false" name="gamepad_button_select">Select</string>
+    <string formatted="false" name="gamepad_button_any">Èyíkéyìí</string>
+    <plurals name="brick_parameterized_foreach_plural">
+        <item quantity="other">Fún àkójọpọ̀ ohun kọ̀ọ̀kan láti inú</item>
+    </plurals>
+    <plurals name="brick_parameterized_stored_plural">
+        <item quantity="other">tí a fi pamọ́ sínú àwọn àyípadà tó ní orúkọ kan náà</item>
+    </plurals>
+    <plurals name="list_selection_plural">
+        <item quantity="other">A ti yan àkójọ %d</item>
+    </plurals>
+    <plurals name="time_plural">
+        <item quantity="other">ìgbà</item>
+    </plurals>
+    <string formatted="false" name="brick_loop_end">Òpin lílọ-àtúnlọ</string>
+    <string formatted="false" name="brick_if_begin">Tí</string>
+    <string formatted="false" name="brick_if_begin_second_part">bá jẹ́ òótọ́, nígbà náà</string>
+    <string formatted="false" name="brick_if_else">Bí bẹ́ẹ̀ kọ́</string>
+    <string formatted="false" name="brick_if_end">Òpin tí</string>
+    <string formatted="false" name="brick_set_variable">Ṣètò àyípadà</string>
+    <string formatted="false" name="brick_change_variable">Yí àyípadà</string>
+    <string formatted="false" name="brick_write_variable_on_device">Kọ àyípadà sórí ẹ̀rọ</string>
+    <string formatted="false" name="brick_read_variable_from_device">Ka àyípadà láti inú ẹ̀rọ</string>
+    <string formatted="false" name="brick_write_variable_to_file_top">Kọ àyípadà</string>
+    <string formatted="false" name="brick_write_variable_to_file_bottom">sínú fáìlì</string>
+    <string formatted="false" name="brick_write_variable_to_file_default_value">variable.txt</string>
+    <string formatted="false" name="brick_write_variable_to_file_success">"A ti kọ dátà sínú %1$s ní àṣeyọrí"</string>
+    <string formatted="false" name="brick_read_variable_from_file_top">Ka àyípadà</string>
+    <string formatted="false" name="brick_read_variable_from_file_center">láti inú fáìlì</string>
+    <string formatted="false" name="brick_read_variable_from_file_bottom">kí o sì</string>
+    <string formatted="false" name="brick_read_variable_from_file_keep">pa fáìlì mọ́</string>
+    <string formatted="false" name="brick_read_variable_from_file_delete">pa fáìlì rẹ́</string>
+    <string formatted="false" name="brick_write_list_on_device">Kọ àkójọ sórí ẹ̀rọ</string>
+    <string formatted="false" name="brick_read_list_from_device">Ka àkójọ láti inú ẹ̀rọ</string>
+    <string formatted="false" name="brick_note_default_value">kọ àkíyèsí síbí…</string>
+    <string formatted="false" name="brick_think_bubble_default_value">Hmmmm!</string>
+    <string formatted="false" name="brick_say_bubble_default_value">Báwo!</string>
+    <string formatted="false" name="brick_broadcast_default_value">"ìránṣẹ́ tuntun"</string>
+    <string formatted="false" name="brick_add_item_to_userlist_add">Fi</string>
+    <string formatted="false" name="brick_add_item_to_userlist">kún àkójọ</string>
+    <string formatted="false" name="brick_clear_userlist">Pa gbogbo ohun inú àkójọ rẹ́</string>
+    <string formatted="false" name="brick_delete_item_from_userlist_delete">Pa ohun rẹ́ nínú àkójọ</string>
+    <string formatted="false" name="brick_delete_item_from_userlist">ní ipò</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_insert_into">Fi</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_into_list">sínú àkójọ</string>
+    <string formatted="false" name="brick_insert_item_into_userlist_at_position">ní ipò</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_replace_in_list">Rọ́pò ohun nínú àkójọ</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_item_at_index">ní ipò</string>
+    <string formatted="false" name="brick_replace_item_in_userlist_with_value">pẹ̀lú</string>
+    <string formatted="false" name="brick_web_request">Fi ìbéèrè wẹ́ẹ̀bù ránṣẹ́ sí</string>
+    <string formatted="false" name="brick_web_request_default_value">https://share.catrobat.org/brick-defaults/joke.txt</string>
+    <string formatted="false" name="brick_web_request_result">kí o sì fi ìdáhùn pamọ́ sí</string>
+    <string formatted="false" name="web_request_warning_title">Ṣé kí a gba ìráyèsí íńtánẹ́ẹ̀tì láàyè?</string>
+    <string formatted="false" name="web_request_warning_message">Ṣọ́ra gidigidi kí o tó gba ìráyèsí láàyè, nítorí pé ìtọ́ka náà lè ṣí àwọn ìsọfúnni àdáni rẹ payá, bíi ibi tí o wà gẹ́lẹ́ tàbí ọ̀rọ̀ èyíkéyìí tí o ti kọ, fún àwọn ènìyàn búburú tàbí fún gbogbo ayé. Wo &lt;a href=%1s&gt;wiki&lt;/a&gt; wa fún àlàyé síwájú sí i nípa ìdí tí èyí fi lè léwu gidigidi.</string>
+    <string formatted="false" name="web_request_trust_domain_warning_title">Ṣé kí a máa gba ìráyèsí íńtánẹ́ẹ̀tì láàyè nígbà gbogbo?</string>
+    <string formatted="false" name="web_request_trust_domain_warning_message">Tí o bá gba ìráyèsí láàyè nígbà gbogbo, a kò ní béèrè lọ́wọ́ rẹ mọ́ láti jẹ́rìísí àwọn àdírẹ́sì wẹ́ẹ̀bù láti àgbègbè yìí.</string>
+    <string formatted="false" name="trusted_domains_edit_hint">Tí o bá fẹ́ fagilé àṣẹ yìí nígbà míràn, o lè yọ ọ́ kúrò nínú àkójọ àwọn àgbègbè tí o gbẹ́kẹ̀lé nínú ètò áàpù yìí.</string>
+    <string formatted="false" name="brick_look_request">Gba àwòrán láti</string>
+    <string formatted="false" name="brick_look_request_result">kí o sì lò ó bí ìrísí lọ́wọ́lọ́wọ́</string>
+    <string formatted="false" name="brick_background_request_result">kí o sì lò ó bí àwòrán ẹ̀yìn lọ́wọ́lọ́wọ́</string>
+    <string formatted="false" name="look_request_http_error_message">"Gbígba àwòrán láti %1$s dá àṣìṣe HTTP %2$s padà"</string>
+    <string formatted="false" name="look_request_type_error_message">"Gbígba àwòrán láti %1$s kò rí irú àwòrán tí a mọ̀"</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_store">Fi òpó</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_of">ti</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_csv">àwọn iye tí a fi kọ́mà yà sọ́tọ̀</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_into">pamọ́ sínú àkójọ</string>
+    <string formatted="false" name="brick_store_csv_into_userlist_data">ológbò,ẹlẹ́wà\nọmọ ajá,aláìgbọràn\nòwìwí,ọlọ́gbọ́n</string>
+    <!--  -->
+    <!--Instruments-->
+    <string formatted="false" name="piano">dùrù</string>
+    <string formatted="false" name="electric_piano">dùrù oníná</string>
+    <string formatted="false" name="cello">sẹ́lò</string>
+    <string formatted="false" name="flute">fèrè</string>
+    <string formatted="false" name="vibraphone">fáíbráfóònù</string>
+    <string formatted="false" name="organ">ọ́gáànù</string>
+    <string formatted="false" name="guitar">gìtá</string>
+    <string formatted="false" name="electric_guitar">gìtá oníná</string>
+    <string formatted="false" name="bass">gìtá bass</string>
+    <string formatted="false" name="pizzicato">pizzicato</string>
+    <string formatted="false" name="synth_pad">synth pad</string>
+    <string formatted="false" name="choir">ẹgbẹ́ akọrin</string>
+    <string formatted="false" name="synth_lead">synth lead</string>
+    <string formatted="false" name="wooden_flute">fèrè igi</string>
+    <string formatted="false" name="trombone">tìrọ́bóònù</string>
+    <string formatted="false" name="saxophone">sákísófóònù</string>
+    <string formatted="false" name="bassoon">básúùnù</string>
+    <string formatted="false" name="clarinet">kílárínẹ́ẹ̀tì</string>
+    <string formatted="false" name="music_box">àpótí orin</string>
+    <string formatted="false" name="steel_drum">ìlù irin</string>
+    <string formatted="false" name="marimba">marimba</string>
+    <!--  -->
+    <!--Drums-->
+    <string formatted="false" name="snare_drum">ìlù snare</string>
+    <string formatted="false" name="bass_drum">ìlù bass</string>
+    <string formatted="false" name="side_stick">side stick</string>
+    <string formatted="false" name="crash_cymbal">sínbálì crash</string>
+    <string formatted="false" name="open_hi_hat">hi-hat ṣíṣí</string>
+    <string formatted="false" name="closed_hi_hat">hi-hat títì</string>
+    <string formatted="false" name="tambourine">tanbólínì</string>
+    <string formatted="false" name="hand_clap">àtẹ́wọ́</string>
+    <string formatted="false" name="claves">claves</string>
+    <string formatted="false" name="wood_block">ìlù igi</string>
+    <string formatted="false" name="cowbell">agogo màlúù</string>
+    <string formatted="false" name="triangle">onígun mẹ́ta</string>
+    <string formatted="false" name="bongo">bongo</string>
+    <string formatted="false" name="conga">conga</string>
+    <string formatted="false" name="cabasa">cabasa</string>
+    <string formatted="false" name="guiro">guiro</string>
+    <string formatted="false" name="vibraslap">vibraslap</string>
+    <string formatted="false" name="open_cuica">cuica ṣíṣí</string>
+    <!--  -->
+    <!-- Default Values -->
+    <string formatted="false" name="default_project_name">Iṣẹ́ àkànṣe mi</string>
+    <string formatted="false" name="default_variable_name">Àyípadà</string>
+    <string formatted="false" name="default_scene_name">Ìran</string>
+    <string formatted="false" name="default_script_group_name">Ẹgbẹ́ àkọsílẹ̀</string>
+    <string formatted="false" name="default_broadcast_message_name">Ìránṣẹ́</string>
+    <string formatted="false" name="default_list_name">Àkójọ</string>
+    <string formatted="false" name="default_project_background_name">Àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="default_project_cloud_name">Àwọsánmọ̀</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_1">Àwọsánmọ̀1</string>
+    <string formatted="false" name="default_project_cloud_sprite_name_2">Àwọsánmọ̀2</string>
+    <string formatted="false" name="default_project_sprites_animal_name">Ẹranko</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_up">Ìyẹ́ sókè</string>
+    <string formatted="false" name="default_project_sprites_animal_wings_down">Ìyẹ́ sílẹ̀</string>
+    <string formatted="false" name="default_project_sprites_tweet_1">Ohùn ẹyẹ1</string>
+    <string formatted="false" name="default_project_sprites_tweet_2">Ohùn ẹyẹ2</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_needle_name">Abẹ́rẹ́</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_outer_loop">Lílọ-àtúnlọ ti òde</string>
+    <!--suppress UnusedResources -->
+    <string formatted="false" name="default_project_inner_loop">Lílọ-àtúnlọ ti inú</string>
+    <!-- Default ChromeCast Values -->
+    <string formatted="false" name="default_cast_project_background_name">Àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="default_cast_project_cloud_name">Àwọsánmọ̀</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name1">Àwọsánmọ̀1</string>
+    <string formatted="false" name="default_cast_project_cloud_sprite_name2">Àwọsánmọ̀2</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name">Ẹyẹ</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up">Ìyẹ́ ẹyẹ sókè</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down">Ìyẹ́ ẹyẹ sílẹ̀</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_up_left">Ìyẹ́ ẹyẹ sókè sí òsì</string>
+    <string formatted="false" name="default_cast_project_sprites_bird_name_wing_down_left">Ìyẹ́ ẹyẹ sílẹ̀ sí òsì</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_1">Ohùn ẹyẹ1</string>
+    <string formatted="false" name="default_cast_project_sprites_tweet_2">Ohùn ẹyẹ2</string>
+    <string formatted="false" name="default_cast_project_var_direction">ìhà</string>
+    <string formatted="false" name="default_cast_project_name">Iṣẹ́ àkànṣe Chromecast mi àkọ́kọ́</string>
+    <!-- Default Drone Values -->
+    <string formatted="false" name="drone_brick_set_text">Ọ̀rọ̀</string>
+    <string formatted="false" name="drone_brick_set_x">X:</string>
+    <!--  -->
+    <!-- Drone config spinner values  -->
+    <string formatted="false" name="drone_config_indoor_with_hull">nínú ilé pẹ̀lú ìbòrí</string>
+    <string formatted="false" name="drone_config_indoor_without_hull">nínú ilé láìsí ìbòrí</string>
+    <string formatted="false" name="drone_config_outdoor_with_hull">níta pẹ̀lú ìbòrí</string>
+    <string formatted="false" name="drone_config_outdoor_without_hull">níta láìsí ìbòrí</string>
+    <!-- Drone altitude limit values  -->
+    <string formatted="false" name="drone_set_altitude_max_3m">mítà 3</string>
+    <string formatted="false" name="drone_set_altitude_max_5m">mítà 5</string>
+    <string formatted="false" name="drone_set_altitude_max_10m">mítà 10</string>
+    <string formatted="false" name="drone_set_altitude_max_100m">mítà 100</string>
+    <!-- Drone max vertical speed limit values  -->
+    <string formatted="false" name="drone_set_vertical_min">200 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_indoor">700 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_outdoor">1000 mm/s</string>
+    <string formatted="false" name="drone_set_vertical_max">2000 mm/s</string>
+    <!-- Drone max rotation speed limit values  -->
+    <string formatted="false" name="drone_set_rotation_min">40 dígírì/s</string>
+    <string formatted="false" name="drone_set_rotation_indoor">100 dígírì/s</string>
+    <string formatted="false" name="drone_set_rotation_outdoor">200 dígírì/s</string>
+    <string formatted="false" name="drone_set_rotation_max">350 dígírì/s</string>
+    <!-- Drone max tilt limit values  -->
+    <string formatted="false" name="drone_set_tilt_min">dígírì 5</string>
+    <string formatted="false" name="drone_set_tilt_indoor">dígírì 12</string>
+    <string formatted="false" name="drone_set_tilt_outdoor">dígírì 20</string>
+    <string formatted="false" name="drone_set_tilt_max">dígírì 30</string>
+    <!-- Notification Channel -->
+    <string formatted="false" name="channel_description">Ọ̀nà ìfitónilétí %1$s</string>
+    <!--  -->
+    <!-- Notifications -->
+    <string formatted="false" name="notification_screenshot_ok">A ti fi àwòrán àwòtẹ́lẹ̀ pamọ́</string>
+    <string formatted="false" name="notification_download_project_cancel">Fagilé gbígba iṣẹ́ àkànṣe sílẹ̀</string>
+    <string formatted="false" name="notification_reconvert_download_program_cancel">A ti fagilé gbígbà sílẹ̀/àtúnyípadà iṣẹ́ àkànṣe</string>
+    <string formatted="false" name="notification_upload_title_pending">"Ó ń gbé e sókè"</string>
+    <string formatted="false" name="notification_upload_title_finished">"Wo"</string>
+    <string formatted="false" name="notification_upload_pending">Gbígbé sókè ń lọ lọ́wọ́</string>
+    <string formatted="false" name="notification_upload_finished">Gbígbé sókè ṣàṣeyọrí</string>
+    <string formatted="false" name="notification_upload_rejected">A kọ iṣẹ́ àkànṣe tí o gbé sókè</string>
+    <string formatted="false" name="notification_upload_retry">Gbìyànjú lẹ́ẹ̀kan sí i</string>
+    <string formatted="false" name="notification_open_play_store">Ṣí ilé ìtajà áàpù</string>
+    <string formatted="false" name="notification_download_title_pending">"Ó ń gbà á sílẹ̀"</string>
+    <string formatted="false" name="notification_download_pending">Gbígbà sílẹ̀ ń lọ lọ́wọ́</string>
+    <string formatted="false" name="notification_download_finished">Gbígbà sílẹ̀ ṣàṣeyọrí</string>
+    <string formatted="false" name="notification_title_open">"Ṣí i"</string>
+    <string formatted="false" name="size_of_project">Ìwọ̀n:</string>
+    <!--  -->
+    <!-- Runtime permission messages -->
+    <string formatted="false" name="runtime_permission_general">Áàpù yìí nílò àwọn àṣẹ tí ó béèrè kí ó lè ṣiṣẹ́ dáadáa. Fún àpẹẹrẹ, búlọ́ọ̀kù Kámẹ́rà nílò ìráyèsí sí kámẹ́rà ẹ̀rọ, ohun àgbekalẹ̀ \"ibùdó\" nílò ìráyèsí sí sẹ́ńsọ̀ ibùdó ẹ̀rọ, àti láti mú iṣẹ́ àkànṣe wọlé àti láti kó o jáde sí ibi ìpamọ́ ẹ̀rọ, áàpù nílò àṣẹ láti kà á àti láti kọ sí i. O lè yí àwọn àṣẹ padà nígbàkúùgbà nínú ètò ẹ̀rọ rẹ.</string>
+    <!-- Error messages -->
+    <string formatted="false" name="error_project_upload">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń gbé iṣẹ́ àkànṣe náà sókè.</string>
+    <string formatted="false" name="error_project_download">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń gba iṣẹ́ àkànṣe náà sílẹ̀.</string>
+    <string formatted="false" name="error_project_already_in_queue">"Iṣẹ́ àkànṣe %s ti wà nínú ìlà ìdúró."</string>
+    <string formatted="false" name="error_could_not_decode_project_name_from_url">"A kò lè bẹ̀rẹ̀ gbígbà sílẹ̀ rẹ, ó dà bí ẹni pé ìṣòro wà pẹ̀lú sáfà wa."</string>
+    <string formatted="false" name="error_new_project">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣẹ̀dá iṣẹ́ àkànṣe tuntun.</string>
+    <string formatted="false" name="error_rename_scene">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń yí orúkọ ìran padà.</string>
+    <string formatted="false" name="error_load_project">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣí iṣẹ́ àkànṣe náà.</string>
+    <string formatted="false" name="error_screenshot_failed">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àwòrán àwòtẹ́lẹ̀ pamọ́.</string>
+    <string formatted="false" name="error_internet_connection">Àṣìṣe àìmọ̀ kan ṣẹlẹ̀. Ṣàyẹ̀wò ìsopọ̀ íńtánẹ́ẹ̀tì rẹ.</string>
+    <string formatted="false" name="error_project_compatibility">Iṣẹ́ àkànṣe náà kò bá ẹ̀dà áàpù yìí mu.</string>
+    <string formatted="false" name="error_outdated_version">Ẹ̀dà áàpù yìí ti di àtijọ́. Ṣé kí a ṣe àfikún-ọjọ́ rẹ̀ báyìí?</string>
+    <string formatted="false" name="error_upload_project_with_default_name">O kò lè gbé iṣẹ́ àkànṣe tó ní orúkọ \"%s\" sókè. Jọ̀wọ́ yí orúkọ iṣẹ́ àkànṣe náà padà.</string>
+    <string formatted="false" name="error_upload_default_project">O kò lè gbé iṣẹ́ àkànṣe àpẹẹrẹ tí o kò yí padà sókè. Jọ̀wọ́ yí nǹkan kan padà kí o sì gbìyànjú lẹ́ẹ̀kan sí i.</string>
+    <string formatted="false" name="error_adding_brick">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi búlọ́ọ̀kù yìí kún un.</string>
+    <string formatted="false" name="error_copying_brick">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣe ẹ̀dà búlọ́ọ̀kù yìí.</string>
+    <string formatted="false" name="error_embroidery_file_export">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń pín fáìlì iṣẹ́ ọnà abẹ́rẹ́.</string>
+    <string formatted="false" name="error_embroidery_file_write">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń kọ fáìlì iṣẹ́ ọnà abẹ́rẹ́.</string>
+    <string formatted="false" name="error_embroidery_data_not_found">Iṣẹ́ ọnà abẹ́rẹ́ kò sí.</string>
+    <string formatted="false" name="error_plot_file_write">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń kọ fáìlì plot svg.</string>
+    <string formatted="false" name="error_plot_data_not_found">Plot kò sí.</string>
+    <string formatted="false" name="error_unknown_error">Nǹkan kan ṣẹlẹ̀.</string>
+    <string formatted="false" name="error_gps_not_available">Dátà ibùdó kò sí.</string>
+    <string formatted="false" name="error_set_description">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àpèjúwe tuntun pamọ́.</string>
+    <string formatted="false" name="error_set_notes_and_credits">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àkíyèsí àti ìdúpẹ́ tuntun pamọ́.</string>
+    <string formatted="false" name="error_no_whatsapp">A kò fi WhatsApp sórí ẹ̀rọ</string>
+    <string formatted="false" name="error_unsupported_bricks_chromecast">A kò lè fi àkọsílẹ̀ yìí kún iṣẹ́ àkànṣe Chromecast.</string>
+    <!--  -->
+    <!-- Bluetooth Connection Strings -->
+    <string formatted="false" name="notification_blueth_err">A kò lè tan Bluetooth, jọ̀wọ́ gbìyànjú láti pa á kí o sì tún tàn án.</string>
+    <string formatted="false" name="title_paired_devices">Àwọn ẹ̀rọ tí a ti so pọ̀</string>
+    <string formatted="false" name="title_other_devices">Àwọn ẹ̀rọ tó wà</string>
+    <string formatted="false" name="bluetooth_connection_title">Ìsopọ̀ Bluetooth</string>
+    <string formatted="false" name="skip_bluetooth_connection">Fò ó</string>
+    <string formatted="false" name="connecting_please_wait">Ó ń so pọ̀ mọ́ ẹ̀rọ rẹ.\nJọ̀wọ́ dúró…</string>
+    <string formatted="false" name="bt_connection_failed">Ìsopọ̀ mọ́ ẹ̀rọ kùnà!</string>
+    <string formatted="false" name="none_found">A kò rí ẹ̀rọ tí a kò tíì so pọ̀</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information_title">Ìsopọ̀ Bluetooth pọndandan!</string>
+    <string formatted="false" name="multiplayer_bluetooth_connection_information">Láti ṣe eré yìí pẹ̀lú eléré-púpọ̀, ìsopọ̀ Bluetooth pọndandan. Àwọn eléré méjèèjì gbọ́dọ̀ bẹ̀rẹ̀ eré náà kí wọ́n sì wà lórí ìbojú yìí kí ìsopọ̀ lè ṣiṣẹ́ dáadáa!</string>
+    <!--  -->
+    <!-- Arduino Bricks -->
+    <string formatted="false" name="brick_arduino_select_digital_value">Ṣètò pin oní-díjítà Arduino</string>
+    <string formatted="false" name="brick_arduino_select_analog_value">Ṣètò pin PWM~ Arduino</string>
+    <string formatted="false" name="brick_arduino_set_pin_value_to">sí</string>
+    <!--  -->
+    <!-- Raspi Bricks -->
+    <string formatted="false" name="brick_raspi_select_digital_value">Ṣètò pin Raspberry Pi</string>
+    <string formatted="false" name="brick_raspi_set_pin_value_to">sí</string>
+    <string formatted="false" name="brick_raspi_if_begin">Tí pin Raspberry Pi</string>
+    <string formatted="false" name="brick_raspi_if_begin_second_part">bá jẹ́ òótọ́, nígbà náà</string>
+    <string formatted="false" name="brick_raspi_when_begin">Nígbà tí pin Raspberry Pi</string>
+    <string formatted="false" name="brick_raspi_when_equals">bá yí padà sí</string>
+    <string formatted="false" name="brick_raspi_pressed_text">gíga</string>
+    <string formatted="false" name="brick_raspi_released_text">kékeré</string>
+    <string formatted="false" name="brick_raspi_set_pwm">Ṣètò pin PWM Raspberry Pi</string>
+    <!--  -->
+    <!-- Raspi Settings -->
+    <string formatted="false" name="raspi_settings_title_name">Ètò Raspberry Pi</string>
+    <string formatted="false" name="raspi_settings_gpio_version">Ẹ̀dà GPIO</string>
+    <string formatted="false" name="error_connecting_to">Àṣìṣe: A kò lè so pọ̀ mọ́ %s : %d</string>
+    <!--  -->
+    <!-- MQTT Settings -->
+    <string formatted="false" name="preference_title_enable_mqtt_bricks">Àfikún MQTT</string>
+    <string formatted="false" name="preference_description_mqtt_bricks">Gba áàpù láàyè láti so pọ̀ mọ́ àwọn broker MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_enabled">Mú àwọn búlọ́ọ̀kù MQTT ṣiṣẹ́</string>
+    <string formatted="false" name="preference_description_mqtt_enabled">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ fún MQTT ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_mqtt_category">Ètò MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_broker_host">Host broker</string>
+    <string formatted="false" name="preference_description_mqtt_broker_host">Àdírẹ́sì IP tàbí orúkọ host ti broker MQTT</string>
+    <string formatted="false" name="preference_title_mqtt_broker_port">Port broker</string>
+    <string formatted="false" name="preference_description_mqtt_broker_port">Nọ́ńbà port ti broker MQTT (1–65535)</string>
+    <string formatted="false" name="preference_title_mqtt_use_tls">Lo TLS</string>
+    <string formatted="false" name="preference_title_mqtt_username">Orúkọ oníṣe</string>
+    <string formatted="false" name="preference_title_mqtt_password">Ọ̀rọ̀ aṣínà</string>
+    <string formatted="false" name="preference_title_mqtt_client_id">ID oníbàárà</string>
+    <string formatted="false" name="preference_mqtt_port_invalid">Port gbọdọ̀ jẹ́ nọ́ńbà láàrin 1 àti 65535</string>
+    <!--  -->
+    <!-- Lego Mindstorms Strings -->
+    <string formatted="false" name="nxt_brick_motor_move">Ṣètò mọ́tò NXT</string>
+    <string formatted="false" name="nxt_motor_speed_to">sí</string>
+    <string formatted="false" name="nxt_motor_speed">ìyára</string>
+    <string formatted="false" name="nxt_brick_motor_turn_angle">Yí mọ́tò NXT</string>
+    <string formatted="false" name="nxt_motor_move_by">ní</string>
+    <string formatted="false" name="nxt_motor_stop">Dá mọ́tò NXT dúró</string>
+    <string formatted="false" name="nxt_play_tone">Kọ ohùn NXT</string>
+    <string formatted="false" name="nxt_tone_duration">Gígùn</string>
+    <string formatted="false" name="nxt_tone_frequency">Ìgbohùnsókè</string>
+    <string formatted="false" name="nxt_tone_hundred_hz">×100Hz</string>
+    <string formatted="false" name="nxt_motor_a">A</string>
+    <string formatted="false" name="nxt_motor_b">B</string>
+    <string formatted="false" name="nxt_motor_c">C</string>
+    <string formatted="false" name="nxt_motor_b_and_c">B+C</string>
+    <string formatted="false" name="nxt_motor_all">Gbogbo</string>
+    <string formatted="false" name="nxt_choose_sensor_1">Sẹ́ńsọ̀ tí a so mọ́ port 1</string>
+    <string formatted="false" name="nxt_choose_sensor_2">Sẹ́ńsọ̀ tí a so mọ́ port 2</string>
+    <string formatted="false" name="nxt_choose_sensor_3">Sẹ́ńsọ̀ tí a so mọ́ port 3</string>
+    <string formatted="false" name="nxt_choose_sensor_4">Sẹ́ńsọ̀ tí a so mọ́ port 4</string>
+    <string formatted="false" name="nxt_no_sensor">kò sí</string>
+    <string formatted="false" name="nxt_sensor_touch">Sẹ́ńsọ̀ ìfọwọ́kàn NXT</string>
+    <string formatted="false" name="nxt_sensor_sound">Sẹ́ńsọ̀ ìró NXT</string>
+    <string formatted="false" name="nxt_sensor_light">Sẹ́ńsọ̀ ìmọ́lẹ̀ NXT</string>
+    <string formatted="false" name="nxt_sensor_light_active">Sẹ́ńsọ̀ ìmọ́lẹ̀ NXT (tí ń tàn)</string>
+    <string formatted="false" name="nxt_sensor_ultrasonic">Sẹ́ńsọ̀ ultrasonic NXT</string>
+    <string formatted="false" name="nxt_sensor_not_found">A kò rí sẹ́ńsọ̀!</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_title">Ìṣètò sẹ́ńsọ̀ NXT</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog">Dá àpótí àlàyé dúró</string>
+    <string formatted="false" name="preference_disable_nxt_info_dialog_description">A kò ní fi ètò NXT ti iṣẹ́ àkànṣe hàn nígbà tí o bá ṣí iṣẹ́ àkànṣe.</string>
+    <string formatted="false" name="preference_title_mindstorms_nxt_sensors_description">Bí a ṣe so àwọn sẹ́ńsọ̀ NXT mọ́ àwọn port jẹ́ ti iṣẹ́ àkànṣe kọ̀ọ̀kan, a sì lè ṣètò rẹ̀ fún iṣẹ́ àkànṣe tí a ṣí nìkan.</string>
+    <string formatted="false" name="lego_nxt_sensor_config_info_text">Iṣẹ́ àkànṣe lọ́wọ́lọ́wọ́ ń lo àwọn búlọ́ọ̀kù tàbí sẹ́ńsọ̀ Lego Mindstorms NXT. Kí ó lè ṣiṣẹ́ dáadáa, jọ̀wọ́ so àwọn sẹ́ńsọ̀ mọ́ rọ́bọ́ọ̀tì báyìí</string>
+    <string formatted="false" name="lego_port_1">Port 1</string>
+    <string formatted="false" name="lego_port_2">Port 2</string>
+    <string formatted="false" name="lego_port_3">Port 3</string>
+    <string formatted="false" name="lego_port_4">Port 4</string>
+    <string formatted="false" name="lego_sensor_config_dont_show_again">Má ṣe fi ìránṣẹ́ yìí hàn mọ́.</string>
+    <string formatted="false" name="lego_sensor_port_config_dialog_title">Yan port kan láti so pọ̀ mọ́ %1$s.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_title">Ìṣètò sẹ́ńsọ̀ EV3</string>
+    <string formatted="false" name="preference_disable_ev3_info_dialog_description">A kò ní fi ètò EV3 ti iṣẹ́ àkànṣe hàn nígbà tí o bá ṣí iṣẹ́ àkànṣe.</string>
+    <string formatted="false" name="preference_title_mindstorms_ev3_sensors_description">Bí a ṣe so àwọn sẹ́ńsọ̀ EV3 mọ́ àwọn port jẹ́ ti iṣẹ́ àkànṣe kọ̀ọ̀kan, a sì lè ṣètò rẹ̀ fún iṣẹ́ àkànṣe tí a ṣí nìkan.</string>
+    <string formatted="false" name="lego_ev3_sensor_config_info_text">Iṣẹ́ àkànṣe lọ́wọ́lọ́wọ́ ń lo àwọn búlọ́ọ̀kù tàbí sẹ́ńsọ̀ Lego Mindstorms EV3. Kí ó lè ṣiṣẹ́ dáadáa, jọ̀wọ́ so àwọn sẹ́ńsọ̀ mọ́ rọ́bọ́ọ̀tì báyìí</string>
+    <string formatted="false" name="ev3_choose_sensor_1">Sẹ́ńsọ̀ tí a so mọ́ port 1</string>
+    <string formatted="false" name="ev3_choose_sensor_2">Sẹ́ńsọ̀ tí a so mọ́ port 2</string>
+    <string formatted="false" name="ev3_choose_sensor_3">Sẹ́ńsọ̀ tí a so mọ́ port 3</string>
+    <string formatted="false" name="ev3_choose_sensor_4">Sẹ́ńsọ̀ tí a so mọ́ port 4</string>
+    <string formatted="false" name="ev3_no_sensor">kò sí</string>
+    <string formatted="false" name="ev3_sensor_touch">Sẹ́ńsọ̀ ìfọwọ́kàn EV3</string>
+    <string formatted="false" name="ev3_sensor_infrared">Sẹ́ńsọ̀ infrared EV3</string>
+    <string formatted="false" name="ev3_sensor_color">Sẹ́ńsọ̀ àwọ̀ EV3</string>
+    <string formatted="false" name="ev3_sensor_color_ambient">Sẹ́ńsọ̀ àwọ̀ EV3 (ìmọ́lẹ̀ àyíká)</string>
+    <string formatted="false" name="ev3_sensor_color_reflected">Sẹ́ńsọ̀ àwọ̀ EV3 (ìmọ́lẹ̀ àtúnṣàfihàn)</string>
+    <string formatted="false" name="ev3_sensor_hitechnic_color">Sẹ́ńsọ̀ àwọ̀ HiTechnic</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_c">Sẹ́ńsọ̀ ìwọ̀n ooru NXT (°C)</string>
+    <string formatted="false" name="ev3_sensor_nxt_temperature_f">Sẹ́ńsọ̀ ìwọ̀n ooru NXT (°F)</string>
+    <string formatted="false" name="ev3_sensor_nxt_light">Sẹ́ńsọ̀ ìmọ́lẹ̀ NXT</string>
+    <string formatted="false" name="ev3_sensor_nxt_light_active">Sẹ́ńsọ̀ ìmọ́lẹ̀ NXT (tí ń tàn)</string>
+    <string formatted="false" name="ev3_sensor_nxt_sound">Sẹ́ńsọ̀ ìró NXT</string>
+    <string formatted="false" name="ev3_sensor_nxt_ultrasonic">Sẹ́ńsọ̀ ultrasonic NXT</string>
+    <string formatted="false" name="ev3_motor_a">A</string>
+    <string formatted="false" name="ev3_motor_b">B</string>
+    <string formatted="false" name="ev3_motor_c">C</string>
+    <string formatted="false" name="ev3_motor_d">D</string>
+    <string formatted="false" name="ev3_motor_b_and_c">B+C</string>
+    <string formatted="false" name="ev3_motor_all">Gbogbo</string>
+    <string formatted="false" name="ev3_play_tone">Kọ ohùn EV3</string>
+    <string formatted="false" name="ev3_tone_duration_for">fún</string>
+    <string formatted="false" name="ev3_tone_volume">Ariwo</string>
+    <string formatted="false" name="ev3_tone_percent">%</string>
+    <string formatted="false" name="ev3_motor_stop">Dá mọ́tò EV3 dúró</string>
+    <string formatted="false" name="ev3_motor_move">Ṣètò mọ́tò EV3</string>
+    <string formatted="false" name="ev3_brick_motor_turn_angle">Yí mọ́tò EV3</string>
+    <string formatted="false" name="ev3_motor_move_by">ní</string>
+    <string formatted="false" name="ev3_set_led_status">Ṣètò ipò LED EV3</string>
+    <string formatted="false" name="ev3_led_status_off">Pípa</string>
+    <string formatted="false" name="ev3_led_status_green">Àwọ̀ ewé</string>
+    <string formatted="false" name="ev3_led_status_red">Pupa</string>
+    <string formatted="false" name="ev3_led_status_orange">Àwọ̀ ọsàn</string>
+    <string formatted="false" name="ev3_led_status_green_flashing">Àwọ̀ ewé tí ń ṣẹ́jú</string>
+    <string formatted="false" name="ev3_led_status_red_flashing">Pupa tí ń ṣẹ́jú</string>
+    <string formatted="false" name="ev3_led_status_orange_flashing">Àwọ̀ ọsàn tí ń ṣẹ́jú</string>
+    <string formatted="false" name="ev3_led_status_green_pulse">Àwọ̀ ewé tí ń lù</string>
+    <string formatted="false" name="ev3_led_status_red_pulse">Pupa tí ń lù</string>
+    <string formatted="false" name="ev3_led_status_orange_pulse">Àwọ̀ ọsàn tí ń lù</string>
+    <!--  -->
+    <!-- Drone Bricks -->
+    <string formatted="false" name="brick_drone_takeoff_land">Gbéra / balẹ̀ AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_play_led_animation">Ṣe eré ìmọ́lẹ̀ AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_flip">Yí AR.Drone 2.0 po</string>
+    <string formatted="false" name="brick_drone_move_left">Gbé AR.Drone 2.0 lọ sí òsì</string>
+    <string formatted="false" name="brick_drone_move_right">Gbé AR.Drone 2.0 lọ sí ọ̀tún</string>
+    <string formatted="false" name="brick_drone_move_forward">Gbé AR.Drone 2.0 lọ síwájú</string>
+    <string formatted="false" name="brick_drone_move_backward">Gbé AR.Drone 2.0 lọ sẹ́yìn</string>
+    <string formatted="false" name="brick_drone_move_up">Gbé AR.Drone 2.0 lọ sókè</string>
+    <string formatted="false" name="brick_drone_move_down">Gbé AR.Drone 2.0 lọ sílẹ̀</string>
+    <string formatted="false" name="brick_drone_emergency">Pàjáwìrì AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_turn_right">Yí AR.Drone 2.0 sí ọ̀tún</string>
+    <string formatted="false" name="brick_drone_turn_left">Yí AR.Drone 2.0 sí òsì</string>
+    <string formatted="false" name="brick_drone_set_config">Ṣètò ìṣètò AR.Drone 2.0</string>
+    <string formatted="false" name="brick_drone_switch_camera">Yí kámẹ́rà AR.Drone 2.0 padà</string>
+    <string formatted="false" name="brick_drone_set_altitude">Òpin gíga</string>
+    <string formatted="false" name="brick_drone_set_vertical_speed">Òpin ìyára òòró</string>
+    <string formatted="false" name="brick_drone_set_rotation_speed">Òpin ìyára yíyípo</string>
+    <string formatted="false" name="brick_drone_set_tilt_limit">Òpin ìtẹ̀sí</string>
+    <string formatted="false" name="brick_drone_with.">pẹ̀lú</string>
+    <string formatted="false" name="brick_drone_power">agbára</string>
+    <!--  -->
+    <!-- Drone play led animation strings -->
+    <string formatted="false" name="drone_animation_blinkgreenred">Ṣẹ́jú àwọ̀ ewé àti pupa</string>
+    <string formatted="false" name="drone_animation_blinkgreen">Ṣẹ́jú àwọ̀ ewé</string>
+    <string formatted="false" name="drone_animation_blinkred">Ṣẹ́jú pupa</string>
+    <string formatted="false" name="drone_animation_blinkorange">Ṣẹ́jú àwọ̀ ọsàn</string>
+    <string formatted="false" name="drone_animation_snakegreenred">Ejò àwọ̀ ewé àti pupa</string>
+    <string formatted="false" name="drone_animation_fire">Iná</string>
+    <string formatted="false" name="drone_animation_standard">Déédé</string>
+    <string formatted="false" name="drone_animation_red">Pupa</string>
+    <string formatted="false" name="drone_animation_green">Àwọ̀ ewé</string>
+    <string formatted="false" name="drone_animation_redsnake">Ejò pupa</string>
+    <string formatted="false" name="drone_animation_blank">Òfo</string>
+    <string formatted="false" name="drone_animation_rightmissile">Ọfà ọ̀tún</string>
+    <string formatted="false" name="drone_animation_leftmissile">Ọfà òsì</string>
+    <string formatted="false" name="drone_animation_doublemissile">Ọfà méjì</string>
+    <string formatted="false" name="drone_animation_frontleftgreenothersred">Iwájú òsì àwọ̀ ewé, àwọn yòókù pupa</string>
+    <string formatted="false" name="drone_animation_frontrightgreenothersred">Iwájú ọ̀tún àwọ̀ ewé, àwọn yòókù pupa</string>
+    <string formatted="false" name="drone_animation_rearrightgreenothersred">Ẹ̀yìn ọ̀tún àwọ̀ ewé, àwọn yòókù pupa</string>
+    <string formatted="false" name="drone_animation_rearleftgreenothersred">Ẹ̀yìn òsì àwọ̀ ewé, àwọn yòókù pupa</string>
+    <string formatted="false" name="drone_animation_leftgreenrightred">Òsì àwọ̀ ewé, ọ̀tún pupa</string>
+    <string formatted="false" name="drone_animation_leftredrightgreen">Òsì pupa, ọ̀tún àwọ̀ ewé</string>
+    <string formatted="false" name="drone_animation_blinkstandard">Ṣẹ́jú déédé</string>
+    <!-- Jumping Sumo Bricks -->
+    <string formatted="false" name="brick_jumping_sumo_move_forward">Gbé Jumping Sumo lọ síwájú</string>
+    <string formatted="false" name="brick_jumping_sumo_move_backward">Gbé Jumping Sumo lọ sẹ́yìn</string>
+    <string formatted="false" name="brick_jumping_sumo_animation">Eré ìṣípòpadà Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_no_sound">Kò sí ìró Jumping Sumo</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_long">Jẹ́ kí Jumping Sumo fò jìnnà</string>
+    <string formatted="false" name="brick_jumping_sumo_jump_high">Jẹ́ kí Jumping Sumo fò sókè</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_left">Yí Jumping Sumo sí òsì</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_right">Yí Jumping Sumo sí ọ̀tún</string>
+    <string formatted="false" name="brick_jumping_sumo_rotate_text">dígírì</string>
+    <string formatted="false" name="brick_jumping_sumo_turn">Yí Jumping Sumo po</string>
+    <string formatted="false" name="brick_jumping_sumo_taking_picture">Ya fọ́tò pẹ̀lú Jumping Sumo</string>
+    <!--  -->
+    <!-- defaultJumpingSumoValues -->
+    <string formatted="false" name="default_jumping_sumo_project_sprites_sound">Ìró</string>
+    <!--  -->
+    <!-- Jumping Sumo animation strings -->
+    <string formatted="false" name="animation_spin">Yípo</string>
+    <string formatted="false" name="animation_tab">Tẹ̀</string>
+    <string formatted="false" name="animation_slowshake">Mì díẹ̀díẹ̀</string>
+    <string formatted="false" name="animation_metronome">Metronome</string>
+    <string formatted="false" name="animation_ondulation">Rìn bí ìgbì</string>
+    <string formatted="false" name="animation_spinjump">Fò yípo</string>
+    <string formatted="false" name="animation_spiral">Yípo bí ìkaraun</string>
+    <string formatted="false" name="animation_slalom">Slalom</string>
+    <!-- Jumping Sumo sound strings -->
+    <string formatted="false" name="jumping_sumo_volume">Ariwo</string>
+    <string formatted="false" name="sound_default">Déédé</string>
+    <string formatted="false" name="sound_robot">Rọ́bọ́ọ̀tì</string>
+    <string formatted="false" name="sound_insect">Kòkòrò</string>
+    <string formatted="false" name="sound_monster">Abàmì ẹ̀dá</string>
+    <!--  -->
+    <!-- Shared arc and go-through strings -->
+    <string formatted="false" name="direction_left">òsì</string>
+    <string formatted="false" name="direction_right">ọ̀tún</string>
+    <string formatted="false" name="arc_direction">Lọ ní ìlà títẹ̀ sí</string>
+    <string formatted="false" name="go_through">Gba</string>
+    <string formatted="false" name="go_through_target">kọjá lọ sí</string>
+    <string formatted="false" name="arc_with_radius">pẹ̀lú rédíọ̀sì</string>
+    <string formatted="false" name="arc_for_degrees">ní ìwọ̀n</string>
+    <!--  -->
+    <!-- Phiro bricks -->
+    <!-- motor -->
+    <string formatted="false" name="phiro_motor_stop">Dá mọ́tò Phiro dúró</string>
+    <string formatted="false" name="brick_phiro_motor_forward_action">Gbé mọ́tò Phiro lọ síwájú</string>
+    <string formatted="false" name="brick_phiro_motor_backward_action">Gbé mọ́tò Phiro lọ sẹ́yìn</string>
+    <string formatted="false" name="phiro_motor_speed">Ìyára</string>
+    <!-- sensor -->
+    <string formatted="false" name="brick_phiro_sensor_begin">Tí sẹ́ńsọ̀ Phiro</string>
+    <string formatted="false" name="brick_phiro_sensor_second_part">bá ṣiṣẹ́</string>
+    <!-- tone -->
+    <string formatted="false" name="phiro_play_tone">Kọ orin Phiro\n</string>
+    <string formatted="false" name="phiro_tone_duration">Gígùn</string>
+    <string formatted="false" name="brick_phiro_select_tone">ohùn</string>
+    <string formatted="false" name="phiro_seconds">ìṣẹ́jú-àáyá</string>
+    <!-- light -->
+    <string formatted="false" name="brick_phiro_rgb_led_action">Ṣètò iná Phiro</string>
+    <string formatted="false" name="phiro_rgb_led_red">Pupa</string>
+    <string formatted="false" name="phiro_rgb_led_green">Àwọ̀ ewé</string>
+    <string formatted="false" name="phiro_rgb_led_blue">Búlúù</string>
+    <!--  -->
+    <!-- Phiro tone strings -->
+    <string formatted="false" name="phiro_tone_do">Do</string>
+    <string formatted="false" name="phiro_tone_re">Re</string>
+    <string formatted="false" name="phiro_tone_mi">Mi</string>
+    <string formatted="false" name="phiro_tone_fa">Fa</string>
+    <string formatted="false" name="phiro_tone_so">So</string>
+    <string formatted="false" name="phiro_tone_la">La</string>
+    <string formatted="false" name="phiro_tone_ti">Ti</string>
+    <!--  -->
+    <!-- Phiro motor strings -->
+    <string formatted="false" name="phiro_motor_left">Òsì</string>
+    <string formatted="false" name="phiro_motor_right">Ọ̀tún</string>
+    <string formatted="false" name="phiro_motor_both">Méjèèjì</string>
+    <!--  -->
+    <!-- Phiro light strings -->
+    <string formatted="false" name="phiro_light_left">Òsì</string>
+    <string formatted="false" name="phiro_light_right">Ọ̀tún</string>
+    <string formatted="false" name="phiro_light_both">Méjèèjì</string>
+    <!--  -->
+    <!-- Phiro sensor strings -->
+    <string formatted="false" name="phiro_sensor_front_left">Sẹ́ńsọ̀ iwájú òsì</string>
+    <string formatted="false" name="phiro_sensor_front_right">Sẹ́ńsọ̀ iwájú ọ̀tún</string>
+    <string formatted="false" name="phiro_sensor_side_left">Sẹ́ńsọ̀ ẹ̀gbẹ́ òsì</string>
+    <string formatted="false" name="phiro_sensor_side_right">Sẹ́ńsọ̀ ẹ̀gbẹ́ ọ̀tún</string>
+    <string formatted="false" name="phiro_sensor_bottom_left">Sẹ́ńsọ̀ ìsàlẹ̀ òsì</string>
+    <string formatted="false" name="phiro_sensor_bottom_right">Sẹ́ńsọ̀ ìsàlẹ̀ ọ̀tún</string>
+    <!--  -->
+    <string formatted="false" name="color_red">pupa</string>
+    <string formatted="false" name="color_green">àwọ̀ ewé</string>
+    <string formatted="false" name="color_blue">búlúù</string>
+    <!-- -->
+    <!-- Formula editor strings -->
+    <string formatted="false" name="formula_editor_data">Dátà</string>
+    <string formatted="false" name="formula_editor_true">òótọ́</string>
+    <string formatted="false" name="formula_editor_false">irọ́</string>
+    <string formatted="false" name="formula_editor_decimal_mark">.</string>
+    <string formatted="false" name="formula_editor_title">Olóòtú àgbekalẹ̀</string>
+    <string formatted="false" name="formula_editor_changes_discarded">A ti ju àwọn àyípadà sílẹ̀!</string>
+    <string formatted="false" name="formula_editor_parse_fail">Àgbekalẹ̀ kò tọ́!</string>
+    <string formatted="false" name="formula_nothing_selected">Ṣàlàyé iye ìfiwọlé</string>
+    <string formatted="false" name="formula_editor_parse_fail_formula_too_long">Àgbekalẹ̀ ti gùn jù!</string>
+    <string formatted="false" name="formula_editor_choose_object_variable">Àwọn ànímọ́ òṣèré tàbí nǹkan yìí</string>
+    <string formatted="false" name="formula_editor_bracket_open">(</string>
+    <string formatted="false" name="formula_editor_bracket_close">)</string>
+    <string formatted="false" name="formula_editor_function_sin">sáìnì</string>
+    <string formatted="false" name="formula_editor_function_sin_parameter">(90)</string>
+    <string formatted="false" name="formula_editor_function_cos">kósáìnì</string>
+    <string formatted="false" name="formula_editor_function_cos_parameter">(360)</string>
+    <string formatted="false" name="formula_editor_function_tan">táńjẹ́ǹtì</string>
+    <string formatted="false" name="formula_editor_function_tan_parameter">(45)</string>
+    <string formatted="false" name="formula_editor_function_ln">lọ́gárítímù àdánidá</string>
+    <string formatted="false" name="formula_editor_function_ln_parameter">(2.718281828459)</string>
+    <string formatted="false" name="formula_editor_function_log">lọ́gárítímù ìdá-mẹ́wàá</string>
+    <string formatted="false" name="formula_editor_function_log_parameter">(10)</string>
+    <string formatted="false" name="formula_editor_function_pi">pi</string>
+    <string formatted="false" name="formula_editor_function_pi_parameter"></string>
+    <string formatted="false" name="formula_editor_object_color">àwọ̀</string>
+    <string formatted="false" name="formula_editor_function_sqrt">gbòǹgbò ìlọ́po méjì</string>
+    <string formatted="false" name="formula_editor_function_sqrt_parameter">(4)</string>
+    <string formatted="false" name="formula_editor_function_rand">iye àìròtẹ́lẹ̀ láti dé</string>
+    <string formatted="false" name="formula_editor_function_rand_parameter">(1,6)</string>
+    <string formatted="false" name="formula_editor_function_abs">iye pátápátá</string>
+    <string formatted="false" name="formula_editor_function_abs_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_round">sún mọ́ odidi</string>
+    <string formatted="false" name="formula_editor_function_round_parameter">(1.6)</string>
+    <string formatted="false" name="formula_editor_function_mod">ìyókù pínpín</string>
+    <string formatted="false" name="formula_editor_function_mod_parameter">(3,2)</string>
+    <string formatted="false" name="formula_editor_function_arcsin">ákìsáìnì</string>
+    <string formatted="false" name="formula_editor_function_arcsin_parameter">(0.5)</string>
+    <string formatted="false" name="formula_editor_function_arccos">ákìkósáìnì</string>
+    <string formatted="false" name="formula_editor_function_arccos_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_arctan">ákìtáńjẹ́ǹtì</string>
+    <string formatted="false" name="formula_editor_function_arctan_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_arctan2">ákìtáńjẹ́ǹtì2</string>
+    <string formatted="false" name="formula_editor_function_arctan2_parameter">(-1, 0)</string>
+    <string formatted="false" name="formula_editor_function_exp">èkìspónẹ́ǹtì</string>
+    <string formatted="false" name="formula_editor_function_exp_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_power">agbára</string>
+    <string formatted="false" name="formula_editor_function_power_parameter">(2,3)</string>
+    <string formatted="false" name="formula_editor_function_floor">odidi ìsàlẹ̀</string>
+    <string formatted="false" name="formula_editor_function_floor_parameter">(0.7)</string>
+    <string formatted="false" name="formula_editor_function_ceil">odidi òkè</string>
+    <string formatted="false" name="formula_editor_function_ceil_parameter">(0.3)</string>
+    <string formatted="false" name="formula_editor_function_max">èyí tó tóbi jùlọ nínú</string>
+    <string formatted="false" name="formula_editor_function_max_parameter">(5,4)</string>
+    <string formatted="false" name="formula_editor_function_min">èyí tó kéré jùlọ nínú</string>
+    <string formatted="false" name="formula_editor_function_min_parameter">(7,2)</string>
+    <string formatted="false" name="formula_editor_function_if_then_else">tí nígbà náà bí bẹ́ẹ̀ kọ́</string>
+    <string formatted="false" name="formula_editor_function_if_then_else_parameter">(irọ́, 2, 3)</string>
+    <string formatted="false" name="formula_editor_function_true">òótọ́</string>
+    <string formatted="false" name="formula_editor_function_false">irọ́</string>
+    <string formatted="false" name="formula_editor_function_length">gígùn</string>
+    <string formatted="false" name="formula_editor_function_length_parameter">(\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_letter">lẹ́tà</string>
+    <string formatted="false" name="formula_editor_function_letter_parameter">(1,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_subtext">apá ọ̀rọ̀</string>
+    <string formatted="false" name="formula_editor_function_subtext_parameter">(3,5,\'hello world\')</string>
+    <string formatted="false" name="formula_editor_function_join">so pọ̀</string>
+    <string formatted="false" name="formula_editor_function_join_parameter">(\'hello\',\' world\')</string>
+    <string formatted="false" name="formula_editor_function_join3">so pọ̀</string>
+    <string formatted="false" name="formula_editor_function_join3_parameter">(\'hello\',\' world\',\'!\')</string>
+    <string formatted="false" name="formula_editor_function_regex">regular expression</string>
+    <string formatted="false" name="formula_editor_function_regex_parameter">(\' an? ([^ .]+)\',\'I am a panda.\')</string>
+    <string formatted="false" name="formula_editor_function_regex_assistant">Olùrànlọ́wọ́ regular expression</string>
+    <string formatted="false" name="formula_editor_dialog_regular_expression_assistant_title">Olùrànlọ́wọ́ regular expression</string>
+    <string formatted="false" name="formula_editor_function_regex_html_extractor_not_found">A kò rí ọ̀rọ̀ àwárí náà.</string>
+    <string formatted="false" name="formula_editor_function_regex_json_extractor_title">Olùyọ JSON</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_digital">pin oní-díjítà arduino</string>
+    <string formatted="false" name="formula_editor_function_arduino_read_pin_value_analog">pin analog arduino</string>
+    <string formatted="false" name="formula_editor_function_raspi_read_pin_value_digital">pin raspberry pi</string>
+    <string formatted="false" name="formula_editor_function_pin_default_parameter">(0)</string>
+    <string formatted="false" name="formula_editor_function_finger_x">ìfọwọ́kàn ìtàgé x</string>
+    <string formatted="false" name="formula_editor_function_finger_y">ìfọwọ́kàn ìtàgé y</string>
+    <string formatted="false" name="formula_editor_function_is_finger_touching">a fọwọ́ kan ìtàgé</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_x">ìfọwọ́kàn ìtàgé x</string>
+    <string formatted="false" name="formula_editor_function_multi_finger_y">ìfọwọ́kàn ìtàgé y</string>
+    <string formatted="false" name="formula_editor_function_is_multi_finger_touching">a fọwọ́ kan ìtàgé</string>
+    <string formatted="false" name="formula_editor_function_index_of_last_finger">atọ́ka ìfọwọ́kàn ìtàgé ìkẹyìn</string>
+    <string formatted="false" name="formula_editor_function_number_of_current_touches">iye ìfọwọ́kàn lọ́wọ́lọ́wọ́</string>
+    <string formatted="false" name="formula_editor_function_index_of_current_touch">atọ́ka ìfọwọ́kàn lọ́wọ́lọ́wọ́</string>
+    <string formatted="false" name="formula_editor_function_no_parameter"></string>
+    <string formatted="false" name="formula_editor_function_touch_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_list_item">ohun</string>
+    <string formatted="false" name="formula_editor_function_list_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_contains">ní nínú</string>
+    <string formatted="false" name="formula_editor_function_contains_parameter">(*list name*,1)</string>
+    <string formatted="false" name="formula_editor_function_index_of_item">atọ́ka ohun</string>
+    <string formatted="false" name="formula_editor_function_index_of_item_parameter">(1,*list name*)</string>
+    <string formatted="false" name="formula_editor_function_number_of_items">iye ohun</string>
+    <string formatted="false" name="formula_editor_function_number_of_items_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_flatten">tẹ́ pẹrẹsẹ</string>
+    <string formatted="false" name="formula_editor_function_flatten_parameter">(*list name*)</string>
+    <string formatted="false" name="formula_editor_function_collision">kan òṣèré tàbí nǹkan</string>
+    <string formatted="false" name="formula_editor_function_collides_with_edge">kan etí</string>
+    <string formatted="false" name="formula_editor_function_touched">ìka kàn án</string>
+    <string formatted="false" name="formula_editor_function_collides_with_color">kan àwọ̀</string>
+    <string formatted="false" name="formula_editor_function_color_touches_color">àwọ̀ kan àwọ̀</string>
+    <string formatted="false" name="formula_editor_sensor_color_at_x_y">àwọ̀ ní x y</string>
+    <string formatted="false" name="formula_editor_sensor_color_equals_color">àwọ̀ dọ́gba pẹ̀lú àwọ̀ pẹ̀lú % ìfaradà</string>
+    <string formatted="false" name="formula_editor_sensor_x_acceleration">ìmúyára x</string>
+    <string formatted="false" name="formula_editor_sensor_y_acceleration">ìmúyára y</string>
+    <string formatted="false" name="formula_editor_sensor_z_acceleration">ìmúyára z</string>
+    <string formatted="false" name="formula_editor_sensor_compass_direction">ìhà kọ́ńpáàsì</string>
+    <string formatted="false" name="formula_editor_sensor_latitude">látítíúdù</string>
+    <string formatted="false" name="formula_editor_sensor_longitude">lọ́ńjítíúdù</string>
+    <string formatted="false" name="formula_editor_sensor_location_accuracy">ìpéye ibùdó</string>
+    <string formatted="false" name="formula_editor_sensor_altitude">gíga</string>
+    <string formatted="false" name="formula_editor_sensor_user_language">èdè oníṣe</string>
+    <string formatted="false" name="formula_editor_sensor_x_inclination">ìtẹ̀sí x</string>
+    <string formatted="false" name="formula_editor_sensor_y_inclination">ìtẹ̀sí y</string>
+    <string formatted="false" name="formula_editor_sensor_loudness">ariwo</string>
+    <string formatted="false" name="formula_editor_sensor_timer">aago ìdíwọ̀n</string>
+    <string formatted="false" name="formula_editor_sensor_date_year">ọdún</string>
+    <string formatted="false" name="formula_editor_sensor_date_month">oṣù</string>
+    <string formatted="false" name="formula_editor_sensor_date_day">ọjọ́</string>
+    <string formatted="false" name="formula_editor_sensor_date_weekday">ọjọ́ ọ̀sẹ̀</string>
+    <string formatted="false" name="formula_editor_sensor_time_hour">wákàtí</string>
+    <string formatted="false" name="formula_editor_sensor_time_minute">ìṣẹ́jú</string>
+    <string formatted="false" name="formula_editor_sensor_time_second">ìṣẹ́jú-àáyá</string>
+    <string formatted="false" name="formula_editor_sensor_drone_battery_status">ipò bátírì dírónù</string>
+    <string formatted="false" name="formula_editor_sensor_drone_emergency_state">ipò pàjáwìrì dírónù</string>
+    <string formatted="false" name="formula_editor_sensor_drone_flying">dírónù ń fò</string>
+    <string formatted="false" name="formula_editor_sensor_drone_initialized">dírónù ti ṣetán</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_active">usb dírónù ń ṣiṣẹ́</string>
+    <string formatted="false" name="formula_editor_sensor_drone_usb_remaining_time">àkókò tó kù fún usb dírónù</string>
+    <string formatted="false" name="formula_editor_sensor_drone_camera_ready">kámẹ́rà dírónù ti ṣetán</string>
+    <string formatted="false" name="formula_editor_sensor_drone_record_ready">ìgbàsílẹ̀ dírónù ti ṣetán</string>
+    <string formatted="false" name="formula_editor_sensor_drone_recording">kámẹ́rà dírónù ń gbà sílẹ̀</string>
+    <string formatted="false" name="formula_editor_sensor_drone_num_frames">iye férémù kámẹ́rà dírónù</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_1">Sẹ́ńsọ̀ NXT 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_2">Sẹ́ńsọ̀ NXT 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_3">Sẹ́ńsọ̀ NXT 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_4">Sẹ́ńsọ̀ NXT 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_1">Sẹ́ńsọ̀ EV3 1</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_2">Sẹ́ńsọ̀ EV3 2</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_3">Sẹ́ńsọ̀ EV3 3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_4">Sẹ́ńsọ̀ EV3 4</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_touch">Ìfọwọ́kàn NXT</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_sound">Ìró NXT</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light">Ìmọ́lẹ̀ NXT</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_light_active">Ìmọ́lẹ̀ NXT (tí ń tàn)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_nxt_ultrasonic">Ultrasonic NXT</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_touch">Ìfọwọ́kàn EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_infrared">Infrared EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color">Àwọ̀ EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_ambient">Àwọ̀ àyíká EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_color_reflected">Àwọ̀ àtúnṣàfihàn EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_hitechnic_color">Àwọ̀ hitechnic EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_c">Ìwọ̀n ooru NXT EV3 ní °C</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_temperature_f">Ìwọ̀n ooru NXT EV3 ní °F</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light">Ìmọ́lẹ̀ NXT EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_light_active">Ìmọ́lẹ̀ NXT EV3 (tí ń tàn)</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_sound">Ìró NXT EV3</string>
+    <string formatted="false" name="formula_editor_sensor_lego_ev3_sensor_nxt_ultrasonic">Ultrasonic NXT EV3</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_a_pressed">a tẹ A gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_b_pressed">a tẹ B gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_up_pressed">a tẹ òkè gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_down_pressed">a tẹ ìsàlẹ̀ gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_pressed">a tẹ òsì gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_pressed">a tẹ ọ̀tún gamepad</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_a_pressed">a tẹ bọ́tìnnì gamepad A▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_b_pressed">a tẹ bọ́tìnnì gamepad B▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_x_pressed">a tẹ bọ́tìnnì gamepad X▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_y_pressed">a tẹ bọ́tìnnì gamepad Y▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_up_pressed">a tẹ bọ́tìnnì gamepad òkè▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_down_pressed">a tẹ bọ́tìnnì gamepad ìsàlẹ̀▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_left_pressed">a tẹ bọ́tìnnì gamepad òsì▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_right_pressed">a tẹ bọ́tìnnì gamepad ọ̀tún▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_start_pressed">a tẹ bọ́tìnnì gamepad start▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_select_pressed">a tẹ bọ́tìnnì gamepad select▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l1_pressed">a tẹ bọ́tìnnì gamepad L1▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_l2_pressed">a tẹ bọ́tìnnì gamepad L2▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r1_pressed">a tẹ bọ́tìnnì gamepad R1▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_r2_pressed">a tẹ bọ́tìnnì gamepad R2▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_button_any_pressed">a tẹ bọ́tìnnì gamepad èyíkéyìí▾</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_x">ọ̀pá òsì gamepad x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_left_stick_y">ọ̀pá òsì gamepad y</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_x">ọ̀pá ọ̀tún gamepad x</string>
+    <string formatted="false" name="formula_editor_sensor_gamepad_right_stick_y">ọ̀pá ọ̀tún gamepad y</string>
+    <string formatted="false" name="preference_title_enable_physical_gamepad_bricks">Àfikún gamepad</string>
+    <string formatted="false" name="preference_description_physical_gamepad_bricks">Gba láàyè láti lo gamepad gidi</string>
+    <string formatted="false" name="preference_gamepad_enable_bricks">Mú àwọn búlọ́ọ̀kù àti sẹ́ńsọ̀ ṣiṣẹ́</string>
+    <string formatted="false" name="preference_title_gamepad_swap_face_buttons">Pààrọ̀ A/B àti X/Y</string>
+    <string formatted="false" name="preference_description_gamepad_swap_face_buttons">Fún àwọn gamepad tí ó ń ròyìn A àti B, àti X àti Y, ní ìdàkejì</string>
+    <string formatted="false" name="preference_title_gamepad_detect_face_buttons">Ṣàwárí ètò àwọn bọ́tìnnì</string>
+    <string formatted="false" name="preference_description_gamepad_detect_face_buttons">Tẹ A lẹ́ẹ̀kan láti mọ̀ bóyá kí o pààrọ̀ A/B àti X/Y</string>
+    <string formatted="false" name="dialog_gamepad_detect_face_buttons">Tẹ bọ́tìnnì tí a kọ A sí lórí gamepad rẹ, tàbí bọ́tìnnì ìsàlẹ̀ tí àwọn bọ́tìnnì rẹ bá ní àmì.</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_as_labeled">A ń ròyìn bí A, nítorí náà a kò pààrọ̀ A/B àti X/Y</string>
+    <string formatted="false" name="gamepad_face_buttons_detected_swapped">A ń ròyìn bí B, nítorí náà a pààrọ̀ A/B àti X/Y</string>
+    <string formatted="false" name="preference_title_gamepad_keylinker">Ìṣàfilọ́lẹ̀ KeyLinker</string>
+    <string formatted="false" name="preference_description_gamepad_keylinker">A lè ṣètò àwọn gamepad kan pẹ̀lú ìṣàfilọ́lẹ̀ KeyLinker láti ọwọ́ ShenZhen ZhiXu Technology Co., Ltd., fún àpẹẹrẹ láti tún bọ́tìnnì yàn tàbí láti ṣàtúnṣe àárín àti ìlà ìdáhùn àwọn ọ̀pá.</string>
+    <string formatted="false" name="formula_editor_sensor_stage_width">ìbú ìtàgé</string>
+    <string formatted="false" name="formula_editor_sensor_stage_height">gíga ìtàgé</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_left">sẹ́ńsọ̀ iwájú òsì phiro</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_front_right">sẹ́ńsọ̀ iwájú ọ̀tún phiro</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_left">sẹ́ńsọ̀ ẹ̀gbẹ́ òsì phiro</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_side_right">sẹ́ńsọ̀ ẹ̀gbẹ́ ọ̀tún phiro</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_left">sẹ́ńsọ̀ ìsàlẹ̀ òsì phiro</string>
+    <string formatted="false" name="formula_editor_phiro_sensor_bottom_right">sẹ́ńsọ̀ ìsàlẹ̀ ọ̀tún phiro</string>
+    <string formatted="false" name="formula_editor_nfc_tag_id">id àmì nfc</string>
+    <string formatted="false" name="formula_editor_nfc_tag_message">ìránṣẹ́ àmì nfc</string>
+    <string formatted="false" name="formula_editor_object_x">ipò x</string>
+    <string formatted="false" name="formula_editor_object_y">ipò y</string>
+    <string formatted="false" name="formula_editor_object_transparency">ìṣípayá</string>
+    <string formatted="false" name="formula_editor_object_brightness">ìmọ́lẹ̀</string>
+    <string formatted="false" name="formula_editor_object_size">ìwọ̀n</string>
+    <string formatted="false" name="formula_editor_object_rotation">ìhà ìrìn</string>
+    <string formatted="false" name="formula_editor_object_rotation_look">ìhà ìrísí</string>
+    <string formatted="false" name="formula_editor_object_layer">ìpele</string>
+    <string formatted="false" name="formula_editor_object_x_velocity">ìyára x</string>
+    <string formatted="false" name="formula_editor_object_y_velocity">ìyára y</string>
+    <string formatted="false" name="formula_editor_object_angular_velocity">ìyára yíyípo</string>
+    <string formatted="false" name="formula_editor_object_look_number">nọ́ńbà ìrísí</string>
+    <string formatted="false" name="formula_editor_object_look_name">orúkọ ìrísí</string>
+    <string formatted="false" name="formula_editor_object_number_of_looks">iye ìrísí</string>
+    <string formatted="false" name="formula_editor_object_background_number">nọ́ńbà àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="formula_editor_object_background_name">orúkọ àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="formula_editor_object_number_of_backgrounds">iye àwòrán ẹ̀yìn</string>
+    <string formatted="false" name="formula_editor_object_distance_to">jíjìnnà sí ibi tí a fọwọ́ kàn</string>
+    <string formatted="false" name="formula_editor_confirm">Jẹ́rìísí</string>
+    <string formatted="false" name="formula_editor_object">Àwọn ànímọ́</string>
+    <string formatted="false" name="formula_editor_functions">Àwọn iṣẹ́</string>
+    <string formatted="false" name="formula_editor_logic">Ọgbọ́n-ìrònú</string>
+    <string formatted="false" name="formula_editor_device">Àwọn sẹ́ńsọ̀</string>
+    <string formatted="false" name="formula_editor_device_sensors">Àwọn sẹ́ńsọ̀ ẹ̀rọ</string>
+    <string formatted="false" name="formula_editor_functions_maths">Ìṣirò</string>
+    <string formatted="false" name="formula_editor_functions_strings">Ọ̀rọ̀</string>
+    <string formatted="false" name="formula_editor_functions_lists">Àwọn àkójọ</string>
+    <string formatted="false" name="formula_editor_logic_boolean">Àwọn olùṣe àti ìdúróṣinṣin ọgbọ́n-ìrònú (Boolean)</string>
+    <string formatted="false" name="formula_editor_logic_comparison">Àwọn olùṣe ìfiwéra</string>
+    <string formatted="false" name="formula_editor_object_look">Àwọn ànímọ́ ìrísí</string>
+    <string formatted="false" name="formula_editor_object_movement">Àwọn ànímọ́ ìrìn</string>
+    <string formatted="false" name="formula_editor_device_face_detection">Ìdámọ̀ ojú</string>
+    <string formatted="false" name="formula_editor_device_face_name_detection">Ìdámọ̀ orúkọ ojú</string>
+    <string formatted="false" name="formula_editor_device_pose_detection">Ìdámọ̀ ìdúró ara</string>
+    <string formatted="false" name="formula_editor_device_text_recognition">Ìdámọ̀ ọ̀rọ̀ kíkọ</string>
+    <string formatted="false" name="formula_editor_device_object_recognition">Ìdámọ̀ ohun</string>
+    <string formatted="false" name="formula_editor_device_date_and_time">Ọjọ́ àti àkókò</string>
+    <string formatted="false" name="formula_editor_device_touch_detection">Ìdámọ̀ ìfọwọ́kàn</string>
+    <string formatted="false" name="formula_editor_device_lego_nxt">Lego Mindstorms NXT</string>
+    <string formatted="false" name="formula_editor_device_lego_ev3">Lego Mindstorms EV3</string>
+    <string formatted="false" name="formula_editor_device_arduino">Arduino</string>
+    <string formatted="false" name="formula_editor_device_phiro">Phiro</string>
+    <string formatted="false" name="formula_editor_device_raspberry">Raspberry Pi</string>
+    <string formatted="false" name="formula_editor_device_drone">Dírónù</string>
+    <string formatted="false" name="formula_editor_device_nfc">NFC</string>
+    <string formatted="false" name="formula_editor_device_cast">Chromecast</string>
+    <string formatted="false" name="formula_editor_device_gamepad">Gamepad</string>
+    <string formatted="false" name="formula_editor_string">Abc</string>
+    <string formatted="false" name="formula_editor_logic_notequal">≠</string>
+    <string formatted="false" name="formula_editor_logic_lesserthan">&lt;</string>
+    <string formatted="false" name="formula_editor_logic_greaterthan">&gt;</string>
+    <string formatted="false" name="formula_editor_logic_and">àti</string>
+    <string formatted="false" name="formula_editor_logic_or">tàbí</string>
+    <string formatted="false" name="formula_editor_logic_not">kì í ṣe</string>
+    <string formatted="false" name="formula_editor_logic_greaterequal">≥</string>
+    <string formatted="false" name="formula_editor_logic_leserequal">≤</string>
+    <string formatted="false" name="formula_editor_logic_equal">=</string>
+    <string formatted="false" name="formula_editor_operator_mult">×</string>
+    <string formatted="false" name="formula_editor_operator_plus">+</string>
+    <string formatted="false" name="formula_editor_operator_minus">-</string>
+    <string formatted="false" name="formula_editor_operator_divide">÷</string>
+    <string formatted="false" name="formula_editor_operator_power">^</string>
+    <string formatted="false" name="formula_editor_image_button_description_delete">pa rẹ́</string>
+    <string formatted="false" name="formula_editor_image_button_description_calculate">ṣírò</string>
+    <string formatted="false" name="formula_editor_image_button_description_confirm">jẹ́rìísí</string>
+    <string formatted="false" name="formula_editor_image_button_description_color_picker">ayan àwọ̀</string>
+    <string formatted="false" name="formula_editor_image_button_description_functions_toggle">ṣí/pa àwọn iṣẹ́</string>
+    <string formatted="false" name="formula_editor_variable_dialog_title">Àyípadà tuntun</string>
+    <string formatted="false" name="formula_editor_list_dialog_title">Àkójọ tuntun</string>
+    <string formatted="false" name="formula_editor_regex_html_extractor_dialog_title">Olùyọ HTML</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_message">Ṣé o fẹ́ fi àwọn àyípadà rẹ pamọ́?</string>
+    <string formatted="false" name="formula_editor_discard_changes_dialog_title">Fi àwọn àyípadà pamọ́?</string>
+    <string formatted="false" name="formula_editor_new_string_name">Ọ̀rọ̀ tuntun</string>
+    <string formatted="false" name="formula_editor_dialog_change_text">Yí ọ̀rọ̀ padà</string>
+    <string formatted="false" name="formula_editor_dialog_change_regular_expression">Yí regular expression padà</string>
+    <string formatted="false" name="formula_editor_fragment_data_current_items">àwọn ohun lọ́wọ́lọ́wọ́</string>
+    <string formatted="false" name="formula_editor_data_dialog_is_list">Sọ ọ́ di àkójọ</string>
+    <string formatted="false" name="formula_editor_sensor_face_detected">ojú àkọ́kọ́ hàn</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold">orúkọ ojú tí a dámọ̀ pẹ̀lú ààlà</string>
+    <string formatted="false" name="formula_editor_function_face_name_with_threshold_parameter">(0.53)</string>
+    <string formatted="false" name="formula_editor_sensor_face_size">ìwọ̀n ojú àkọ́kọ́</string>
+    <string formatted="false" name="formula_editor_sensor_face_x_position">ipò x ojú àkọ́kọ́</string>
+    <string formatted="false" name="formula_editor_sensor_face_y_position">ipò y ojú àkọ́kọ́</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_detected">ojú kejì hàn</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_size">ìwọ̀n ojú kejì</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_x_position">ipò x ojú kejì</string>
+    <string formatted="false" name="formula_editor_sensor_second_face_y_position">ipò y ojú kejì</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_x">òkè orí x</string>
+    <string formatted="false" name="formula_editor_sensor_head_top_y">òkè orí y</string>
+    <string formatted="false" name="formula_editor_sensor_neck_x">ọrùn x</string>
+    <string formatted="false" name="formula_editor_sensor_neck_y">ọrùn y</string>
+    <string formatted="false" name="formula_editor_sensor_nose_x">imú x</string>
+    <string formatted="false" name="formula_editor_sensor_nose_y">imú y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_x">inú ojú òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_inner_y">inú ojú òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_x">àárín ojú òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_center_y">àárín ojú òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_x">òde ojú òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_eye_outer_y">òde ojú òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_x">inú ojú ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_inner_y">inú ojú ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_x">àárín ojú ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_center_y">àárín ojú ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_x">òde ojú ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_eye_outer_y">òde ojú ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_x">etí òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ear_y">etí òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_x">etí ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ear_y">etí ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_x">igun ẹnu òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_left_corner_y">igun ẹnu òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_x">igun ẹnu ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_mouth_right_corner_y">igun ẹnu ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_x">èjìká òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_shoulder_y">èjìká òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_x">èjìká ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_shoulder_y">èjìká ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_x">ìgúnpá òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_elbow_y">ìgúnpá òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_x">ìgúnpá ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_elbow_y">ìgúnpá ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_x">ọrùn ọwọ́ òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_wrist_y">ọrùn ọwọ́ òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_x">ọrùn ọwọ́ ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_wrist_y">ọrùn ọwọ́ ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_x">oríkèé ọmọdinrin òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_pinky_knuckle_y">oríkèé ọmọdinrin òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_x">oríkèé ọmọdinrin ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_pinky_knuckle_y">oríkèé ọmọdinrin ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_x">oríkèé ìka ìfábẹ̀lá òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_index_knuckle_y">oríkèé ìka ìfábẹ̀lá òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_x">oríkèé ìka ìfábẹ̀lá ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_index_knuckle_y">oríkèé ìka ìfábẹ̀lá ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_x">oríkèé àtàǹpàkò òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_thumb_knuckle_y">oríkèé àtàǹpàkò òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_x">oríkèé àtàǹpàkò ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_thumb_knuckle_y">oríkèé àtàǹpàkò ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_x">ìbàdí òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_hip_y">ìbàdí òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_x">ìbàdí ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_hip_y">ìbàdí ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_x">orúnkún òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_knee_y">orúnkún òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_x">orúnkún ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_knee_y">orúnkún ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_x">kókósẹ̀ òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_ankle_y">kókósẹ̀ òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_x">kókósẹ̀ ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_ankle_y">kókósẹ̀ ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_x">gìgísẹ̀ òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_heel_y">gìgísẹ̀ òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_x">gìgísẹ̀ ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_heel_y">gìgísẹ̀ ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_x">ìka ẹsẹ̀ òsì x</string>
+    <string formatted="false" name="formula_editor_sensor_left_foot_index_y">ìka ẹsẹ̀ òsì y</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_x">ìka ẹsẹ̀ ọ̀tún x</string>
+    <string formatted="false" name="formula_editor_sensor_right_foot_index_y">ìka ẹsẹ̀ ọ̀tún y</string>
+    <string formatted="false" name="formula_editor_sensor_text_from_camera">ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_sensor_text_blocks_number">iye àpò ọ̀rọ̀</string>
+    <string formatted="false" name="formula_editor_function_text_block_x">x àpò ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_function_text_block_y">y àpò ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_function_text_block_size">ìwọ̀n àpò ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_function_text_block_from_camera">àpò ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_function_text_block_language_from_camera">èdè àpò ọ̀rọ̀ láti kámẹ́rà</string>
+    <string formatted="false" name="formula_editor_function_text_block_parameter">(1)</string>
+    <string formatted="false" name="formula_editor_function_get_id_of_detected_object">ID ohun tí a dámọ̀</string>
+    <string formatted="false" name="formula_editor_function_object_with_id_visible">ohun tó ní ID hàn</string>
+    <string formatted="false" name="formula_editor_intro_title_formula_editor">Olóòtú àgbekalẹ̀</string>
+    <string formatted="false" name="formula_editor_intro_summary_formula_editor">Pẹ̀lú olóòtú àgbekalẹ̀, o lè ṣẹ̀dá àwọn àgbekalẹ̀ ìṣirò àti ọgbọ́n-ìrònú tí o lè lò nínú àwọn búlọ́ọ̀kù rẹ.\n\nTẹ̀síwájú nípa títẹ “TÓ KÀN” tàbí jáde pẹ̀lú “FÒ Ó”.</string>
+    <string formatted="false" name="formula_editor_intro_title_input_field">Àpótí ìfiwọlé</string>
+    <string formatted="false" name="formula_editor_intro_summary_input_field">Níbí o lè rí àgbekalẹ̀ rẹ kí o sì ṣàtúnṣe rẹ̀.</string>
+    <string formatted="false" name="formula_editor_intro_title_keyboard">Kíbọ́ọ̀dù</string>
+    <string formatted="false" name="formula_editor_intro_summary_keyboard">Ibí ni o ti lè ṣẹ̀dá àgbekalẹ̀ rẹ, gẹ́gẹ́ bí lórí ẹ̀rọ ìṣirò.</string>
+    <string formatted="false" name="formula_editor_intro_title_compute">Ṣírò</string>
+    <string formatted="false" name="formula_editor_intro_summary_compute">Láti fi èsì àgbekalẹ̀ rẹ lọ́wọ́lọ́wọ́ hàn, o lè lo \"Ṣírò\".</string>
+    <string formatted="false" name="formula_editor_intro_title_object">Àwọn ànímọ́</string>
+    <string formatted="false" name="formula_editor_intro_summary_object">Èyí jẹ́ àkójọpọ̀ àwọn iye tó ṣàpèjúwe àwọn ànímọ́ òṣèré tàbí nǹkan rẹ lọ́wọ́lọ́wọ́. Àpẹẹrẹ ni ipò x àti y, tàbí ìyára lọ́wọ́lọ́wọ́.</string>
+    <string formatted="false" name="formula_editor_intro_title_functions">Àwọn iṣẹ́</string>
+    <string formatted="false" name="formula_editor_intro_summary_functions">Gẹ́gẹ́ bí ẹ̀rọ ìṣirò, olóòtú àgbekalẹ̀ ń pèsè ọ̀pọ̀lọpọ̀ iṣẹ́ ìṣirò.\nO lè rí àwọn iṣẹ́ trigonometry bíi \"sáìnì\" àti \"kósáìnì\", olùpèsè nọ́ńbà àìròtẹ́lẹ̀, àti àwọn iṣẹ́ ọ̀rọ̀ àti àkójọ.</string>
+    <string formatted="false" name="formula_editor_intro_title_logic">Ọgbọ́n-ìrònú</string>
+    <string formatted="false" name="formula_editor_intro_summary_logic">A ń lo ọgbọ́n-ìrònú láti fi àwọn iye wéra àti láti so àwọn àgbekalẹ̀ ọgbọ́n-ìrònú pọ̀.\nLáti fi àwọn iye wéra, o lè lo àwọn olùṣe bíi \"&gt;\" (tóbi ju) tàbí \"=\" (dọ́gba).\nLáti so àwọn àgbekalẹ̀ ọgbọ́n-ìrònú pọ̀, o lè lo àwọn olùṣe bíi \"ÀTI\", \"TÀBÍ\" àti \"KÌ Í ṢE\".</string>
+    <string formatted="false" name="formula_editor_intro_title_device">Àwọn sẹ́ńsọ̀</string>
+    <string formatted="false" name="formula_editor_intro_summary_device">Nínú \"Àwọn sẹ́ńsọ̀\" o lè rí ìsọfúnni tí ẹ̀rọ rẹ ń gbà sílẹ̀.\nFún àpẹẹrẹ, ìtẹ̀sí ẹ̀rọ rẹ, tàbí ariwo àyíká rẹ.</string>
+    <string formatted="false" name="formula_editor_intro_title_data">Dátà</string>
+    <string formatted="false" name="formula_editor_intro_summary_data">Àwọn àyípadà àti àkójọ tí a lò nínú iṣẹ́ àkànṣe rẹ wà níbí. \nO lè fi wọ́n sínú àgbekalẹ̀ rẹ ní ìrọ̀rùn, tàbí fi àwọn tuntun kún un.</string>
+    <string formatted="false" name="formula_editor_listening_language_sensor">èdè ìtẹ́tísí</string>
+    <string formatted="false" name="formula_editor_speech_recognition">Ìdámọ̀ ọ̀rọ̀ sísọ</string>
+    <string formatted="false" name="camera_error_text_detection">Ìṣòro kan wà pẹ̀lú ìdámọ̀ ọ̀rọ̀ kíkọ. Àwọn ẹ̀yà ara kan ṣì lè máa gbà sílẹ̀ ní abẹ́lẹ̀. Jọ̀wọ́ rí i dájú pé o ti so pọ̀ mọ́ íńtánẹ́ẹ̀tì kí o sì padà wá ṣàyẹ̀wò nígbà míràn.</string>
+    <string formatted="false" name="warning_formula_recognized">O kọ ọ̀rọ̀ kan tó dà bí àgbekalẹ̀. Tí o bá fẹ́ lo àwọn iṣẹ́, sẹ́ńsọ̀, àyípadà àti àwọn ohun àgbekalẹ̀ míràn, jọ̀wọ́ yàn wọ́n pẹ̀lú àwọn bọ́tìnnì inú olóòtú àgbekalẹ̀ dípò bẹ́ẹ̀.</string>
+    <!--  -->
+    <!-- Brick Data Editor Strings -->
+    <string formatted="false" name="brick_show_variable">Fi àyípadà hàn</string>
+    <string formatted="false" name="brick_hide_variable">Fi àyípadà pamọ́</string>
+    <string formatted="false" name="brick_show_variable_position">ní</string>
+    <string formatted="false" name="brick_show_variable_size">ìwọ̀n:</string>
+    <string formatted="false" name="brick_show_variable_color">àwọ̀:</string>
+    <string formatted="false" name="brick_show_variable_aligned">títò sí</string>
+    <string formatted="false" name="brick_show_variable_aligned_centered">àárín</string>
+    <string formatted="false" name="brick_show_variable_aligned_left">òsì</string>
+    <string formatted="false" name="brick_show_variable_aligned_right">ọ̀tún</string>
+    <string formatted="false" name="brick_context_dialog_pick_color">Yan àwọ̀</string>
+    <string formatted="false" name="brick_context_dialog_pick_note">Yan nóòtù</string>
+    <!-- -->
+    <!-- Camera related strings -->
+    <string formatted="false" name="brick_video">Yí kámẹ́rà sí</string>
+    <string formatted="false" name="video_brick_camera_on">títàn</string>
+    <string formatted="false" name="video_brick_camera_off">pípa</string>
+    <string formatted="false" name="brick_choose_camera">Lo kámẹ́rà</string>
+    <string formatted="false" name="choose_camera_front">iwájú</string>
+    <string formatted="false" name="choose_camera_back">ẹ̀yìn</string>
+    <string formatted="false" name="camera_error_generic">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń gbìyànjú láti lo kámẹ́rà.</string>
+    <string formatted="false" name="camera_error_face_detection">Ìṣòro kan wà pẹ̀lú ìdámọ̀ ojú. Àwọn ẹ̀yà ara kan ṣì lè máa gbà sílẹ̀ ní abẹ́lẹ̀. Jọ̀wọ́ rí i dájú pé o ti so pọ̀ mọ́ íńtánẹ́ẹ̀tì kí o sì padà wá ṣàyẹ̀wò nígbà míràn.</string>
+    <!-- -->
+    <!-- Cast strings -->
+    <string formatted="false" name="cast_gamepad_A">A</string>
+    <string formatted="false" name="cast_gamepad_B">B</string>
+    <string formatted="false" name="cast_gamepad_up">òkè</string>
+    <string formatted="false" name="cast_gamepad_down">ìsàlẹ̀</string>
+    <string formatted="false" name="cast_gamepad_left">òsì</string>
+    <string formatted="false" name="cast_gamepad_right">ọ̀tún</string>
+    <string formatted="false" name="cast_error_not_connected_msg">Jọ̀wọ́ kọ́kọ́ so pọ̀ mọ́ Chromecast rẹ</string>
+    <string formatted="false" name="cast_error_cast_bricks_in_no_cast_project">Iṣẹ́ àkànṣe rẹ ń lo àwọn búlọ́ọ̀kù Chromecast, a kò sì lè bẹ̀rẹ̀ rẹ̀ lórí ẹ̀rọ yìí nìkan</string>
+    <string formatted="false" name="cast_device_selector_dialog_title">Fi ránṣẹ́ sí</string>
+    <string formatted="false" name="cast_button_menu_item_title">Bọ́tìnnì cast</string>
+    <string formatted="false" name="cast_ready_to_cast">Ó ti ṣetán láti fi ránṣẹ́ sí</string>
+    <string formatted="false" name="cast_enable_cast_feature">A ti dá àwọn ẹ̀yà Chromecast dúró. Jọ̀wọ́ mú àwọn ẹ̀yà cast ṣiṣẹ́ nínú ètò.</string>
+    <string formatted="false" name="cast_searching_for_cast_devices">Ó ń wá àwọn ẹ̀rọ Chromecast</string>
+    <string formatted="false" name="cast_trouble_finding_devices_tip">.\nṢé o kò rí ẹ̀rọ rẹ? Gbìyànjú láti pa Wi-Fi ẹ̀rọ rẹ kí o sì tún tàn án.</string>
+    <string formatted="false" name="cast_connection_timout_msg">Àkókò ìsopọ̀ ti tán. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i.</string>
+    <string formatted="false" name="cast_screen_pause_text">Ó ti dúró díẹ̀</string>
+    <!-- -->
+    <string formatted="false" name="deletion_alert_title">Pa á rẹ́?</string>
+    <string formatted="false" name="deletion_alert_text">Pípa àyípadà tàbí àkójọ tí a ṣì ń lò rẹ́ lè fa àṣìṣe. O kò lè dá èyí padà!</string>
+    <!-- Upload progress dialog -->
+    <string formatted="false" name="progress_upload_dialog_message">A ń gbé iṣẹ́ àkànṣe rẹ sókè sí ojú-òpó ìpínpín áàpù, níbi tí àwọn ẹlòmíràn ti lè lò ó kí wọ́n sì gbà á sílẹ̀. O tún lè gba iṣẹ́ àkànṣe rẹ sílẹ̀ gẹ́gẹ́ bí áàpù tó dá dúró.</string>
+    <string formatted="false" name="progress_upload_dialog_failed">Gbígbé sókè kùnà. Ẹ̀yà gbígbé sókè kò sí lọ́wọ́lọ́wọ́. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
+    <string formatted="false" name="progress_upload_dialog_show_program">Fi iṣẹ́ àkànṣe hàn</string>
+    <!--  -->
+    <!-- unchanged upload dialog -->
+    <string formatted="false" name="unchanged_upload_warning">Iṣẹ́ àkànṣe tí o ń gbìyànjú láti gbé sókè ti wà lórí pèpéle àwùjọ ní ọ̀nà kan náà gẹ́lẹ́. Jọ̀wọ́ yí iṣẹ́ àkànṣe rẹ padà, pàápàá nípa mímú un dára sí i, kí o tó gbé àtúndá rẹ sókè.</string>
+    <string formatted="false" name="unchanged_upload_info">Jọ̀wọ́ ronú nípa kíkọ ọ̀rọ̀ rere díẹ̀ sí òǹkọ̀wé àkọ́kọ́ ní apá Ìdúpẹ́ lórí ojú-òpó àwùjọ tàbí nínú àwọn àṣàyàn iṣẹ́ àkànṣe. Jọ̀wọ́ ṣàkíyèsí pé oníṣe náà yóò gba ìfitónilétí lẹ́yìn tí o bá gbé e sókè ní àṣeyọrí.</string>
+    <string formatted="false" name="unchanged_upload_url">Láti mọ̀ sí i nípa àwọn àtúndá, jọ̀wọ́ ṣàbẹ̀wò sí %1s.</string>
+    <!-- -->
+    <!-- Snackbar hints -->
+    <string formatted="false" name="got_it">Ó yé mi</string>
+    <string formatted="false" name="preference_description_hints">Mú ṣiṣẹ́ láti fi àwọn ìtọ́ni hàn</string>
+    <string formatted="false" name="preference_title_enable_hints">Fi àwọn ìtọ́ni hàn</string>
+    <string formatted="false" name="hint_category">A ti to gbogbo búlọ́ọ̀kù sínú àwọn ẹ̀ka. Yan ẹ̀ka tí ò ń wá.</string>
+    <string formatted="false" name="hint_bricks">Láti fi búlọ́ọ̀kù kún àkọsílẹ̀ rẹ, tẹ búlọ́ọ̀kù tí o fẹ́ lò.</string>
+    <string formatted="false" name="hint_scripts">Àkọsílẹ̀ ló ń pinnu ìhùwàsí òṣèré tàbí nǹkan rẹ. Láti fi àwọn búlọ́ọ̀kù kún àkọsílẹ̀, tẹ àmì \"+\".</string>
+    <string formatted="false" name="hint_looks">Níbí o lè rí àwọn ìrísí oríṣiríṣi ti òṣèré tàbí nǹkan rẹ. Láti fi ìrísí tuntun kún un, tẹ àmì \"+\".</string>
+    <string formatted="false" name="hint_sounds">Níbí o lè fi àwọn ìró tuntun kún òṣèré tàbí nǹkan rẹ. Rántí láti lo búlọ́ọ̀kù kan láti inú ẹ̀ka ìró.</string>
+    <string formatted="false" name="hint_objects">Iṣẹ́ àkànṣe rẹ ní oríṣiríṣi òṣèré àti nǹkan tí wọ́n lè bá ara wọn ṣiṣẹ́. Láti fi òṣèré tàbí nǹkan tuntun kún un, tẹ àmì \"+\".</string>
+    <!--  -->
+    <!-- Dialog Disable hints -->
+    <string formatted="false" name="dialog_disable_hints_title">Fi àwọn ìtọ́ni hàn?</string>
+    <string formatted="false" name="dialog_disable_hints_text">Àwọn ìtọ́ni ń fún ọ ní ìsọfúnni tó wúlò nígbà tí o bá ń ṣe iṣẹ́ àkànṣe rẹ àkọ́kọ́.\n\nO lè yí ìfarahàn àwọn ìtọ́ni padà nínú ètò.</string>
+    <string formatted="false" name="dialog_disable_hints_button_hide">FI PAMỌ́</string>
+    <string formatted="false" name="dialog_disable_hints_button_show">FI HÀN</string>
+    <!--  -->
+    <!-- Crash report dialog -->
+    <!--  -->
+    <!-- Multilingual List -->
+    <string formatted="false" name="device_language">Èdè ẹ̀rọ rẹ</string>
+    <!-- Symbols -->
+    <string formatted="false" name="percent_symbol">%</string>
+    <string formatted="false" name="hertz_symbol">㎐</string>
+    <string formatted="false" name="no_internet_connection">Kò sí ìsopọ̀ íńtánẹ́ẹ̀tì. Rí i dájú pé Wi-Fi tàbí dátà fóònù ti wà ní títàn.</string>
+    <string formatted="false" name="edit">Ṣàtúnṣe</string>
+    <string formatted="false" name="data_value">Iye</string>
+    <string formatted="false" name="category_recently_used">Èyí tí o lò láìpẹ́</string>
+    <string formatted="false" name="new_sprite_dialog_place_visually">Gbé e sí ibi tí o fojú yàn</string>
+    <string formatted="false" name="place_visually_text">A ó ní kí o gbé òṣèré tàbí nǹkan tuntun náà sórí ìtàgé.</string>
+    <string formatted="false" name="new_empty_sprite_note">Àkíyèsí: A ó ṣẹ̀dá òṣèré tàbí nǹkan náà láìsí ìrísí.</string>
+    <!-- Information -->
+    <string formatted="false" name="no_variable_selected">A kò yan àyípadà kankan</string>
+    <string formatted="false" name="search">Wá</string>
+    <string formatted="false" name="no_results_found">A kò rí èsì kankan</string>
+    <string formatted="false" name="query_field_is_empty">Àpótí àwárí ṣófo</string>
+    <string formatted="false" name="paste">Lẹ̀ ẹ́</string>
+    <!-- Particle Effects -->
+    <string formatted="false" name="fade_particle_effect">Mú ipa ẹ̀wẹ́</string>
+    <string formatted="false" name="particle_effects_fade_in">farahàn díẹ̀díẹ̀</string>
+    <string formatted="false" name="particle_effects_fade_out">pòórá díẹ̀díẹ̀</string>
+    <string formatted="false" name="turn_particle_effect_additivity">Yí àfikún ipa ẹ̀wẹ́ sí</string>
+    <string formatted="false" name="particle_effects_additive_on">títàn</string>
+    <string formatted="false" name="particle_effects_additive_off">pípa</string>
+    <string formatted="false" name="set_particle_color_to">Ṣètò àwọ̀ ẹ̀wẹ́ sí</string>
+    <string formatted="false" name="undo_sort">Dá títò padà</string>
+    <string formatted="false" name="sort">To lẹ́sẹẹsẹ</string>
+    <string formatted="false" name="checkbox">àpótí àmì</string>
+    <!-- Shortcut strings -->
+    <string formatted="false" name="pin_to_home_screen">Lẹ̀ mọ́ ìbojú ilé</string>
+    <string formatted="false" name="shortcut_not_supported">Ẹ̀rọ yìí kò ṣe àtìlẹ́yìn fún àwọn ọ̀nà àbùjá</string>
+    <string formatted="false" name="project_busy_try_again">Iṣẹ́ àkànṣe ń ṣiṣẹ́ lọ́wọ́, gbìyànjú lẹ́ẹ̀kan sí i</string>
+    <string formatted="false" name="shortcut_project_not_found">A kò rí iṣẹ́ àkànṣe, a ti dá ọ̀nà àbùjá dúró</string>
+    <string formatted="false" name="shortcut_permission_required_message">Ẹ̀rọ yìí nílò àṣẹ ọ̀nà àbùjá kí o tó lè fi ọ̀nà àbùjá kún ìbojú ilé. Jọ̀wọ́ fún un ní àṣẹ náà nínú ètò.</string>
+    <string formatted="false" name="miui_open_settings">Ṣí ètò</string>
+    <string formatted="false" name="shortcut_already_pinned">A ti lẹ iṣẹ́ àkànṣe yìí mọ́ ìbojú ilé rẹ tẹ́lẹ̀</string>
+    <string formatted="false" name="face_train_title">Àwọn orúkọ ojú</string>
+    <string formatted="false" name="face_train_choose_name">Tẹ orúkọ kan láti ṣàfikún fọ́tò</string>
+    <string formatted="false" name="face_train_retrain">A ti ṣe àtúnṣe ìdámọ̀ ojú. Tẹ orúkọ kọ̀ọ̀kan kí o sì tún ṣàfikún àwọn fọ́tò rẹ̀</string>
+    <string formatted="false" name="face_train_add_new_name">Ṣàfikún orúkọ tuntun</string>
+    <string formatted="false" name="face_train_no_names">Kò sí orúkọ síbẹ̀.</string>
+    <string formatted="false" name="face_train_name_hint">Tẹ orúkọ kan sí i</string>
+    <string formatted="false" name="face_train_name_subtitle">Kọ orúkọ náà, lẹ́yìn náà yan àwọn fọ́tò tí ó fi ẹni yẹn nìkan hàn</string>
+    <string formatted="false" name="face_train_delete">Pa orúkọ kan rẹ́</string>
+    <string formatted="false" name="face_train_delete_choose_title">Orúkọ wo ni kí a pa rẹ́?</string>
+    <string formatted="false" name="face_train_delete_title">Pa \"%1$s\" rẹ́?</string>
+    <string formatted="false" name="face_train_progress_title">Ó ń kọ́ni</string>
+    <string formatted="false" name="face_train_progress_photo">Fọ́tò %1$d nínú %2$d</string>
+    <string formatted="false" name="face_train_success">A ti kọ́ ọ ní àṣeyọrí</string>
+    <string formatted="false" name="face_train_no_face">A kò rí ojú kankan nínú àwọn fọ́tò tí a yàn</string>
+    <string formatted="false" name="face_train_several_people">Yan àwọn fọ́tò tí ó fi ẹni yìí nìkan hàn</string>
+    <string formatted="false" name="face_train_success_some_skipped">A ti kọ́ ọ ní àṣeyọrí. A fo àwọn fọ́tò tí ó ní ènìyàn púpọ̀</string>
+    <string formatted="false" name="face_train_error">Ìkọ́ni kùnà: %1$s</string>
+    <string formatted="false" name="face_train_no_photos">A kò yan fọ́tò kankan</string>
+    <string formatted="false" name="face_train_no_photo_picker">A kò rí áàpù láti yan fọ́tò</string>
+    <string formatted="false" name="face_train_name_rejected">A kò lè lo orúkọ yìí</string>
+    <string formatted="false" name="face_train_not_available">Ìdámọ̀ ojú kò lè bẹ̀rẹ̀</string>
+    <string formatted="false" name="face_train_name_missing">Orúkọ yẹn kò sí nínú àkójọ mọ́</string>
+    <string formatted="false" name="face_train_not_saved">A kò lè fi àwọn orúkọ náà pamọ́</string>
+    <string formatted="false" name="face_train_name_line_break">Orúkọ kò lè ní ìfọ́ ìlà</string>
+</resources>
