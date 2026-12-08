@@ -35,6 +35,7 @@ import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.thoughtworks.xstream.annotations.XStreamAsAttribute;
 
 import org.catrobat.catroid.content.bricks.Brick;
+import org.catrobat.catroid.io.LookThumbnailLoader;
 import org.catrobat.catroid.io.StorageOperations;
 import org.catrobat.catroid.sensing.CollisionInformation;
 import org.catrobat.catroid.utils.ImageEditing;
@@ -61,7 +62,6 @@ public class LookData implements Cloneable, Nameable, Serializable {
 
 	protected transient File file;
 
-	private transient Bitmap thumbnailBitmap;
 
 	protected transient Integer width;
 	protected transient Integer height;
@@ -201,17 +201,11 @@ public class LookData implements Cloneable, Nameable, Serializable {
 	}
 
 	public Bitmap getThumbnailBitmap() {
-		if (thumbnailBitmap == null && file != null) {
-			thumbnailBitmap = ImageEditing.getScaledBitmapFromPath(file.getAbsolutePath(),
-					THUMBNAIL_WIDTH,
-					THUMBNAIL_HEIGHT,
-					ImageEditing.ResizeType.STAY_IN_RECTANGLE_WITH_SAME_ASPECT_RATIO, false);
-		}
-		return thumbnailBitmap;
+		return LookThumbnailLoader.getCachedOrLoadSync(file, THUMBNAIL_WIDTH, THUMBNAIL_HEIGHT);
 	}
 
 	public void invalidateThumbnailBitmap() {
-		thumbnailBitmap = null;
+		LookThumbnailLoader.invalidate(file);
 	}
 
 	public int[] getMeasure() {

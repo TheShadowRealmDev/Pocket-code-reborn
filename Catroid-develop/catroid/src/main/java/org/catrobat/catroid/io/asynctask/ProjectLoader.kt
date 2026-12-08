@@ -42,6 +42,8 @@ class ProjectLoader(private var projectDir: File, context: Context) {
 
     companion object {
         val TAG = ProjectLoader::class.java.simpleName
+        @Volatile
+        var lastLoadError: String? = null
     }
 
     fun setListener(listener: ProjectLoadListener): ProjectLoader {
@@ -68,16 +70,26 @@ class ProjectLoader(private var projectDir: File, context: Context) {
 }
 
 fun loadProject(projectDir: File?, context: Context): Boolean {
+    ProjectLoader.lastLoadError = null
     return try {
         ProjectManager.getInstance().loadProject(projectDir, context)
         val project = ProjectManager.getInstance().currentProject
-        DeviceVariableAccessor(projectDir).cleanUpDeletedUserData(project)
-        DeviceListAccessor(projectDir).cleanUpDeletedUserData(project)
-        LookFileGarbageCollector().cleanUpUnusedLookFiles(project)
+        try {
+            DeviceVariableAccessor(projectDir).cleanUpDeletedUserData(project)
+            DeviceListAccessor(projectDir).cleanUpDeletedUserData(project)
+            LookFileGarbageCollector().cleanUpUnusedLookFiles(project)
+        } catch (cleanupError: Throwable) {
+            Log.w(ProjectLoader.TAG, "Cleanup warning while loading project", cleanupError)
+        }
         true
     } catch (e: ProjectException) {
+        ProjectLoader.lastLoadError = e.message ?: e::class.java.simpleName
         projectDir ?: return false
         Log.e(ProjectLoader.TAG, "Cannot load project in " + projectDir.absolutePath, e)
+        false
+    } catch (t: Throwable) {
+        ProjectLoader.lastLoadError = "${t::class.java.simpleName}: ${t.message}"
+        Log.e(ProjectLoader.TAG, "Unexpected error loading project in " + projectDir?.absolutePath, t)
         false
     }
 }

@@ -27,7 +27,12 @@ import android.annotation.SuppressLint
 import android.app.Activity
 import android.app.ActivityManager
 import android.app.ActivityManager.RunningAppProcessInfo
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Context
+import android.os.Handler
+import android.os.Looper
+import androidx.appcompat.app.AlertDialog
 import android.os.Build
 import android.os.Bundle
 import android.os.PowerManager
@@ -51,6 +56,7 @@ import org.catrobat.catroid.ui.settingsfragments.AccessibilityProfile
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
 
 internal const val RECOVERED_FROM_CRASH = "RECOVERED_FROM_CRASH"
+internal const val LAST_CRASH_TRACE = "LAST_CRASH_TRACE"
 
 abstract class BaseActivity : AppCompatActivity(), PermissionHandlingActivity {
     lateinit var optionsMenu: Menu
@@ -139,12 +145,43 @@ abstract class BaseActivity : AppCompatActivity(), PermissionHandlingActivity {
         return true
     }
 
+    companion object {
+        @Volatile
+        private var skipNextAutoProjectLoad = false
+
+        @JvmStatic
+        fun consumeSkipAutoProjectLoad(): Boolean {
+            val shouldSkip = skipNextAutoProjectLoad
+            skipNextAutoProjectLoad = false
+            return shouldSkip
+        }
+    }
+
     private fun checkIfCrashRecoveryAndFinishActivity(activity: Activity) {
         if (isRecoveringFromCrash) {
             if (activity is MainMenuActivity) {
-                PreferenceManager.getDefaultSharedPreferences(this).edit()
+                skipNextAutoProjectLoad = true
+                val prefs = PreferenceManager.getDefaultSharedPreferences(this)
+                val trace = prefs.getString(LAST_CRASH_TRACE, null)
+                prefs.edit()
                     .putBoolean(RECOVERED_FROM_CRASH, false)
+                    .remove(LAST_CRASH_TRACE)
                     .apply()
+                if (!trace.isNullOrBlank()) {
+                    Handler(Looper.getMainLooper()).post {
+                        if (!activity.isFinishing && !activity.isDestroyed) {
+                            AlertDialog.Builder(activity)
+                                .setTitle("PocketCode: Ascended - Erro capturado")
+                                .setMessage(trace.take(1200))
+                                .setPositiveButton("OK", null)
+                                .setNeutralButton("Copiar") { _, _ ->
+                                    val cm = activity.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                                    cm.setPrimaryClip(ClipData.newPlainText("CrashLog", trace))
+                                }
+                                .show()
+                        }
+                    }
+                }
             } else {
                 activity.finish()
             }

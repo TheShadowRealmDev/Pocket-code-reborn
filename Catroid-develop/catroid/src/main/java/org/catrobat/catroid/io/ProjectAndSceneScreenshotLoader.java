@@ -25,6 +25,7 @@ package org.catrobat.catroid.io;
 import android.app.Activity;
 import android.graphics.Bitmap;
 import android.util.Log;
+import android.util.LruCache;
 import android.widget.ImageView;
 
 import org.catrobat.catroid.ProjectManager;
@@ -40,7 +41,6 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
-import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Random;
@@ -70,56 +70,47 @@ public class ProjectAndSceneScreenshotLoader {
 	}
 
 	private static final int POOL_SIZE = 5;
-	private static final int CACHE_MAX_SIZE = 25;
-	private static final float LOAD_FACTOR = .75f;
-	private static final int INITIAL_VALUE = 13; // (N / LOAD_FACTOR) + 1
-
-	private Map<ImageView, String> imageViews = Collections.synchronizedMap(new WeakHashMap<ImageView, String>());
-	private ExecutorService executorService;
+	private static final int MAX_MEMORY_KB = Math.max(32768, (int) (Runtime.getRuntime().maxMemory() / 1024L));
+	private static final int CACHE_SIZE_KB = Math.max(4096, MAX_MEMORY_KB / 16);
+	private static final Map<ImageView, String> IMAGE_VIEWS =
+			Collections.synchronizedMap(new WeakHashMap<ImageView, String>());
+	private static final ExecutorService SHARED_EXECUTOR = Executors.newFixedThreadPool(POOL_SIZE);
+	private static final LruCache<String, Bitmap> IMAGE_CACHE = new LruCache<String, Bitmap>(CACHE_SIZE_KB) {
+		@Override
+		protected int sizeOf(String key, Bitmap value) {
+			return Math.max(1, value.getByteCount() / 1024);
+		}
+	};
 	private int thumbnailWidth;
 	private int thumbnailHeight;
 
 	private static int[] placeholderImages = {R.drawable.catrobat, R.drawable.elephant, R.drawable.lynx,
 			R.drawable.panda, R.drawable.pingu, R.drawable.racoon};
 
-	private Map<String, Bitmap> imageCache = Collections.synchronizedMap(new LinkedHashMap<String, Bitmap>(
-			INITIAL_VALUE, LOAD_FACTOR, true) {
-
-		private static final long serialVersionUID = 1L;
-
-		@Override
-		protected boolean removeEldestEntry(Map.Entry<String, Bitmap> eldest) {
-			return size() > CACHE_MAX_SIZE;
-		}
-	});
-
 	public ProjectAndSceneScreenshotLoader(int thumbnailWidth, int thumbnailHeight) {
-		executorService = Executors.newFixedThreadPool(POOL_SIZE);
 		this.thumbnailWidth = thumbnailWidth;
 		this.thumbnailHeight = thumbnailHeight;
 	}
 
+	private String buildCacheKey(String projectName, String sceneName) {
+		String safeProject = projectName != null ? projectName : "";
+		String safeScene = sceneName != null ? sceneName : "";
+		return safeProject + ":" + safeScene + ":" + thumbnailWidth + "x" + thumbnailHeight;
+	}
+
 	public void loadAndShowScreenshot(String projectName, String sceneName, boolean isBackpackScene, ImageView
 			imageView) {
-
-		String screenShotName = "";
-		if (projectName != null) {
-			screenShotName = projectName;
-		}
-		if (sceneName != null) {
-			screenShotName = screenShotName.concat(sceneName);
-		}
-
-		imageViews.put(imageView, screenShotName);
-		Bitmap bitmap = imageCache.get(screenShotName);
-		if (bitmap != null) {
+		String screenShotKey = buildCacheKey(projectName, sceneName);
+		IMAGE_VIEWS.put(imageView, screenShotKey);
+		Bitmap bitmap = IMAGE_CACHE.get(screenShotKey);
+		if (bitmap != null && !bitmap.isRecycled()) {
 			imageView.setImageBitmap(bitmap);
 		} else {
 			//set a dummy or null in the meantime
 			imageView.setImageBitmap(null);
 			//queue the loading and showing process
 			ScreenshotData screenshotData = new ScreenshotData(projectName, sceneName, isBackpackScene, imageView);
-			executorService.submit(new ScreenshotLoader(screenshotData));
+			SHARED_EXECUTOR.submit(new ScreenshotLoader(screenshotData));
 		}
 	}
 
@@ -188,16 +179,13 @@ public class ProjectAndSceneScreenshotLoader {
 						ImageEditing.ResizeType.FILL_RECTANGLE_WITH_SAME_ASPECT_RATIO, true);
 			}
 
-			String screenshotName = "";
-			if (projectAndSceneScreenshotData.projectName != null) {
-				screenshotName = projectAndSceneScreenshotData
-						.projectName;
+			String screenshotKey = buildCacheKey(
+					projectAndSceneScreenshotData.projectName,
+					projectAndSceneScreenshotData.sceneName
+			);
+			if (projectAndSceneImage != null && !projectAndSceneImage.isRecycled()) {
+				IMAGE_CACHE.put(screenshotKey, projectAndSceneImage);
 			}
-			if (projectAndSceneScreenshotData.sceneName != null) {
-				screenshotName = screenshotName.concat(projectAndSceneScreenshotData.sceneName);
-			}
-
-			imageCache.put(screenshotName, projectAndSceneImage);
 			if (imageViewReused(projectAndSceneScreenshotData)) {
 				return;
 			}
@@ -268,14 +256,11 @@ public class ProjectAndSceneScreenshotLoader {
 	}
 
 	private boolean imageViewReused(ScreenshotData projectScreenshotData) {
-		String tag = imageViews.get(projectScreenshotData.imageView);
-		String screenshotName = "";
-		if (projectScreenshotData.projectName != null) {
-			screenshotName = projectScreenshotData.projectName;
-		}
-		if (projectScreenshotData.sceneName != null) {
-			screenshotName = screenshotName.concat(projectScreenshotData.sceneName);
-		}
-		return (tag == null || !tag.equals(screenshotName));
+		String tag = IMAGE_VIEWS.get(projectScreenshotData.imageView);
+		String screenshotKey = buildCacheKey(
+				projectScreenshotData.projectName,
+				projectScreenshotData.sceneName
+		);
+		return (tag == null || !tag.equals(screenshotKey));
 	}
 }

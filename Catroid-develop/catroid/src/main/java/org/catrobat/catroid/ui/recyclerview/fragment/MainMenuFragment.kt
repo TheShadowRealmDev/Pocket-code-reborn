@@ -48,6 +48,7 @@ import org.catrobat.catroid.io.asynctask.ProjectLoader
 import org.catrobat.catroid.io.asynctask.ProjectLoader.ProjectLoadListener
 import org.catrobat.catroid.io.asynctask.loadProject
 import org.catrobat.catroid.stage.StageActivity
+import org.catrobat.catroid.ui.BaseActivity
 import org.catrobat.catroid.ui.EdgeToEdge
 import org.catrobat.catroid.ui.ProjectActivity
 import org.catrobat.catroid.ui.ProjectListActivity
@@ -218,11 +219,13 @@ class MainMenuFragment : Fragment(),
             DEFAULT_ROOT_DIRECTORY,
             FileMetaDataExtractor.encodeSpecialCharsForFileSystem(currentProject)
         )
-        CoroutineScope(Dispatchers.IO).launch {
-            // CATROID-1434 Caution
-            // running loadProject on main thread may cause ANR due to locking in
-            // XstreamSerializer
-            loadProject(projectDir, requireContext())
+        if (!BaseActivity.consumeSkipAutoProjectLoad()) {
+            CoroutineScope(Dispatchers.IO).launch {
+                // CATROID-1434 Caution
+                // running loadProject on main thread may cause ANR due to locking in
+                // XstreamSerializer
+                loadProject(projectDir, requireContext())
+            }
         }
         loadProjectImage()
     }

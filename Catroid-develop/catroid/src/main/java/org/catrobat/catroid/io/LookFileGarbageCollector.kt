@@ -44,8 +44,8 @@ class LookFileGarbageCollector {
 
     private fun getLookDataFileNames(scene: Scene): List<String> {
         return scene.spriteList.flatMap { sprite ->
-            sprite.lookList.flatMap { lookData ->
-                listOf(lookData.file.name)
+            sprite.lookList.mapNotNull { lookData ->
+                lookData.file?.name
             }
         }
     }

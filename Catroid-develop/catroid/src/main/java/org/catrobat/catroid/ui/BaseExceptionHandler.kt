@@ -37,9 +37,11 @@ open class BaseExceptionHandler(context: Context) : Thread.UncaughtExceptionHand
 
     override fun uncaughtException(thread: Thread, exception: Throwable) {
         Log.e(TAG, "uncaughtException: ", exception)
+        val trace = Log.getStackTraceString(exception).take(3500)
         preferences.edit()
             .putBoolean(RECOVERED_FROM_CRASH, true)
-            .apply()
+            .putString(LAST_CRASH_TRACE, trace)
+            .commit()
         exit()
     }
 

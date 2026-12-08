@@ -58,8 +58,11 @@ public final class ImageEditing {
 	}
 
 	private static Bitmap scaleBitmap(Bitmap bitmap, int xSize, int ySize) {
-		if (bitmap == null) {
+		if (bitmap == null || bitmap.isRecycled() || xSize <= 0 || ySize <= 0) {
 			return null;
+		}
+		if (bitmap.getWidth() == xSize && bitmap.getHeight() == ySize) {
+			return bitmap;
 		}
 		Matrix matrix = new Matrix();
 		float scaleWidth = (((float) xSize) / bitmap.getWidth());
@@ -70,25 +73,51 @@ public final class ImageEditing {
 
 	public static Bitmap getScaledBitmapFromPath(String imagePath, int outputRectangleWidth, int outputRectangleHeight,
 			ResizeType resizeType, boolean justScaleDown) {
-		if (imagePath == null) {
+		if (imagePath == null || outputRectangleWidth <= 0 || outputRectangleHeight <= 0) {
 			return null;
 		}
 		int[] imageDimensions = getImageDimensions(imagePath);
 		int originalWidth = imageDimensions[0];
 		int originalHeight = imageDimensions[1];
+		if (originalWidth <= 0 || originalHeight <= 0) {
+			return null;
+		}
 		int[] scaledImageDimensions = getScaledImageDimensions(originalWidth, originalHeight, outputRectangleWidth,
 				outputRectangleHeight, resizeType, justScaleDown);
 		int newWidth = scaledImageDimensions[0];
 		int newHeight = scaledImageDimensions[1];
-		int loadingSampleSize = calculateInSampleSize(originalWidth, originalHeight, outputRectangleWidth,
-				outputRectangleHeight);
+		int loadingSampleSize = Math.max(1, calculateInSampleSize(originalWidth, originalHeight,
+				outputRectangleWidth, outputRectangleHeight));
 
-		BitmapFactory.Options bitmapOptions = new BitmapFactory.Options();
-		bitmapOptions.inSampleSize = loadingSampleSize;
-		bitmapOptions.inJustDecodeBounds = false;
-		Bitmap tempBitmap = BitmapFactory.decodeFile(imagePath, bitmapOptions);
-
-		return scaleBitmap(tempBitmap, newWidth, newHeight);
+		Bitmap tempBitmap = null;
+		for (int attempt = 0; attempt < 3; attempt++) {
+			try {
+				BitmapFactory.Options bitmapOptions = new BitmapFactory.Options();
+				bitmapOptions.inSampleSize = loadingSampleSize;
+				bitmapOptions.inJustDecodeBounds = false;
+				tempBitmap = BitmapFactory.decodeFile(imagePath, bitmapOptions);
+				break;
+			} catch (OutOfMemoryError oom) {
+				Log.w(TAG, "OOM decoding image at sampleSize=" + loadingSampleSize + ": " + imagePath, oom);
+				loadingSampleSize *= 2;
+			}
+		}
+		if (tempBitmap == null) {
+			return null;
+		}
+		try {
+			Bitmap scaled = scaleBitmap(tempBitmap, newWidth, newHeight);
+			if (scaled != tempBitmap && !tempBitmap.isRecycled()) {
+				tempBitmap.recycle();
+			}
+			return scaled;
+		} catch (OutOfMemoryError oom) {
+			Log.w(TAG, "OOM scaling image: " + imagePath, oom);
+			if (!tempBitmap.isRecycled()) {
+				tempBitmap.recycle();
+			}
+			return null;
+		}
 	}
 
 	public static int[] getImageDimensions(String imagePath) {
