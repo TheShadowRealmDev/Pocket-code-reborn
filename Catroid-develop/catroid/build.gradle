@@ -48,9 +48,9 @@ repositories {
 }
 
 ext {
-    appId = 'org.catrobat.catroid'
-    appName = '@string/app_name'
-    manifestAppName = '@string/app_name'
+    appId = 'com.theshadowrealmdev.pocketcodeascended'
+    appName = 'PocketCode: Ascended'
+    manifestAppName = 'PocketCode: Ascended'
     manifestAppIcon = '@mipmap/ic_launcher'
 
     projectVersion = "0.9"
