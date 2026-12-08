@@ -26,15 +26,28 @@ package org.catrobat.catroid.utils;
 import android.content.Context;
 import android.graphics.Color;
 import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.util.Log;
 
 import org.catrobat.catroid.CatroidApplication;
+import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
+import org.catrobat.catroid.common.Constants;
+import org.catrobat.catroid.content.Project;
 import org.catrobat.catroid.formulaeditor.Formula;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 import static org.catrobat.catroid.utils.NumberFormats.toMetricUnitRepresentation;
 import static org.catrobat.catroid.utils.NumberFormats.trimTrailingCharacters;
 
 public final class ShowTextUtils {
+	private static final String TAG = ShowTextUtils.class.getSimpleName();
+	private static final Map<String, Typeface> TYPEFACE_CACHE = new ConcurrentHashMap<>();
 	public static final int DEFAULT_TEXT_SIZE = 45;
 	public static final float DEFAULT_X_OFFSET = 3.0f;
 
@@ -139,6 +152,62 @@ public final class ShowTextUtils {
 					.getTrueOrFalse((Boolean) object);
 		} else {
 			return convertStringToMetricRepresentation(trimTrailingCharacters(object.toString()));
+		}
+	}
+
+	public static boolean isValidTtfFontFile(File fontFile) {
+		if (fontFile == null || !fontFile.isFile() || fontFile.length() < 12) {
+			return false;
+		}
+		byte[] header = new byte[4];
+		try (FileInputStream fis = new FileInputStream(fontFile)) {
+			if (fis.read(header) != 4) {
+				return false;
+			}
+		} catch (IOException e) {
+			return false;
+		}
+		boolean isTrueType = (header[0] == 0x00 && header[1] == 0x01 && header[2] == 0x00 && header[3] == 0x00)
+				|| (header[0] == 't' && header[1] == 'r' && header[2] == 'u' && header[3] == 'e');
+		if (!isTrueType) {
+			return false;
+		}
+		try {
+			return Typeface.createFromFile(fontFile) != null;
+		} catch (RuntimeException e) {
+			return false;
+		}
+	}
+
+	public static Typeface loadProjectFontTypeface(String fontFileName) {
+		if (fontFileName == null || fontFileName.trim().isEmpty()) {
+			return null;
+		}
+		if (fontFileName.contains("/") || fontFileName.contains("\\") || fontFileName.contains("..")) {
+			return null;
+		}
+		Project project = ProjectManager.getInstance().getCurrentProject();
+		if (project == null || project.getDirectory() == null) {
+			return null;
+		}
+		File fontFile = new File(new File(project.getDirectory(), Constants.FONT_DIRECTORY_NAME), fontFileName);
+		if (!fontFile.isFile() || !fontFile.exists()) {
+			return null;
+		}
+		String cacheKey = fontFile.getAbsolutePath() + ":" + fontFile.lastModified();
+		Typeface cached = TYPEFACE_CACHE.get(cacheKey);
+		if (cached != null) {
+			return cached;
+		}
+		try {
+			Typeface typeface = Typeface.createFromFile(fontFile);
+			if (typeface != null) {
+				TYPEFACE_CACHE.put(cacheKey, typeface);
+			}
+			return typeface;
+		} catch (RuntimeException e) {
+			Log.w(TAG, "Cannot load font: " + fontFileName, e);
+			return null;
 		}
 	}
 

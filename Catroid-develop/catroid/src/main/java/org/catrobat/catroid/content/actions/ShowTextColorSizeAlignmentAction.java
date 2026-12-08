@@ -48,6 +48,7 @@ public class ShowTextColorSizeAlignmentAction extends TemporalAction {
 	private UserVariable variableToShow;
 	private Scope scope;
 	private int alignment;
+	private String fontFileName;
 	private ShowTextActor actor;
 	AndroidStringProvider androidStringProvider;
 
@@ -72,7 +73,7 @@ public class ShowTextColorSizeAlignmentAction extends TemporalAction {
 					}
 				}
 				actor = new ShowTextActor(variableToShow, xPosition, yPosition, relativeTextSize,
-						color, scope.getSprite(), alignment, androidStringProvider);
+						color, scope.getSprite(), alignment, fontFileName, androidStringProvider);
 			}
 			if (relativeTextSize <= 0.f) {
 				variableToShow.setVisible(false);
@@ -123,6 +124,17 @@ public class ShowTextColorSizeAlignmentAction extends TemporalAction {
 
 	public void setAlignment(int alignment) {
 		this.alignment = alignment;
+	}
+
+	public void setFontFileName(String fontFileName) {
+		this.fontFileName = fontFileName;
+	}
+
+	@Override
+	public void reset() {
+		super.reset();
+		fontFileName = null;
+		actor = null;
 	}
 
 	public void setAndroidStringProvider(AndroidStringProvider androidStringProvider) {

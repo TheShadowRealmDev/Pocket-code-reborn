@@ -34,6 +34,7 @@ import android.graphics.Color;
 import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.PorterDuff;
+import android.graphics.Typeface;
 import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
@@ -78,6 +79,7 @@ import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_BRICK_HASH;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_ALIGNMENT;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_COLOR;
+import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_FONT;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_SIZE;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_X_TRANSFORM;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_Y_TRANSFORM;
@@ -89,6 +91,7 @@ import static org.catrobat.catroid.utils.ShowTextUtils.DEFAULT_X_OFFSET;
 import static org.catrobat.catroid.utils.ShowTextUtils.calculateAlignmentValuesForText;
 import static org.catrobat.catroid.utils.ShowTextUtils.calculateColorRGBs;
 import static org.catrobat.catroid.utils.ShowTextUtils.isValidColorString;
+import static org.catrobat.catroid.utils.ShowTextUtils.loadProjectFontTypeface;
 import static org.catrobat.catroid.utils.ShowTextUtils.sanitizeTextSize;
 
 public class VisualPlacementActivity extends BaseCastActivity implements View.OnTouchListener,
@@ -117,6 +120,7 @@ public class VisualPlacementActivity extends BaseCastActivity implements View.On
 	private boolean isText;
 	private String text;
 	private String textColor;
+	private String textFontFileName;
 	private int textAlignment;
 	private float relativeTextSize;
 	private float xOffsetText;
@@ -172,6 +176,7 @@ public class VisualPlacementActivity extends BaseCastActivity implements View.On
 				textColor = extras.getString(EXTRA_TEXT_COLOR);
 				textAlignment = extras.getInt(EXTRA_TEXT_ALIGNMENT);
 				relativeTextSize = extras.getFloat(EXTRA_TEXT_SIZE);
+				textFontFileName = extras.getString(EXTRA_TEXT_FONT);
 			}
 			xOffsetText = -DEFAULT_X_OFFSET;
 		}
@@ -331,11 +336,16 @@ public class VisualPlacementActivity extends BaseCastActivity implements View.On
 			paint.setColor(Color.BLACK);
 		}
 
+		Typeface typeface = loadProjectFontTypeface(textFontFileName);
+		if (typeface != null) {
+			paint.setTypeface(typeface);
+		}
+
 		float baseline = -paint.ascent();
 
-		int bitmapWidth = (int) paint.measureText(text);
+		int bitmapWidth = Math.max(1, (int) Math.ceil(paint.measureText(text)));
 		int canvasWidth = calculateAlignmentValuesForText(paint, bitmapWidth, textAlignment);
-		int height = (int) (baseline + paint.descent());
+		int height = Math.max(1, (int) Math.ceil(baseline + paint.descent()));
 
 		visualPlacementBitmap = Bitmap.createBitmap(bitmapWidth, height,
 				Bitmap.Config.ARGB_8888);

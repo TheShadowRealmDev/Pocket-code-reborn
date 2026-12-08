@@ -1957,6 +1957,12 @@
     <string formatted="false" name="brick_show_variable_aligned_centered">ao centro</string>
     <string formatted="false" name="brick_show_variable_aligned_left">à esquerda</string>
     <string formatted="false" name="brick_show_variable_aligned_right">à direita</string>
+    <string formatted="false" name="brick_show_variable_font">fonte:</string>
+    <string formatted="false" name="brick_show_variable_font_default">Padrão</string>
+    <string formatted="false" name="brick_show_variable_font_clear">✕</string>
+    <string formatted="false" name="brick_show_variable_font_picker_title">Selecionar fonte (.ttf)</string>
+    <string formatted="false" name="brick_show_variable_font_invalid">Selecione um arquivo .ttf válido</string>
+    <string formatted="false" name="brick_show_variable_font_error">Não foi possível importar a fonte .ttf</string>
     <string formatted="false" name="brick_context_dialog_pick_color">Escolher cor</string>
     <string formatted="false" name="brick_context_dialog_pick_note">Escolher nota</string>
     <!-- -->

@@ -1351,6 +1351,14 @@ public class ActionFactory extends Actions {
 	public Action createShowVariableColorAndSizeAction(Sprite sprite, SequenceAction sequence,
 			Formula xPosition, Formula yPosition, Formula relativeTextSize, Formula color,
 			UserVariable userVariable, int alignment, AndroidStringProvider androidStringProvider) {
+		return createShowVariableColorAndSizeAction(sprite, sequence, xPosition, yPosition,
+				relativeTextSize, color, userVariable, alignment, null, androidStringProvider);
+	}
+
+	public Action createShowVariableColorAndSizeAction(Sprite sprite, SequenceAction sequence,
+			Formula xPosition, Formula yPosition, Formula relativeTextSize, Formula color,
+			UserVariable userVariable, int alignment, String fontFileName,
+			AndroidStringProvider androidStringProvider) {
 		ShowTextColorSizeAlignmentAction action = action(ShowTextColorSizeAlignmentAction.class);
 		action.setPosition(xPosition, yPosition);
 		action.setRelativeTextSize(relativeTextSize);
@@ -1359,6 +1367,7 @@ public class ActionFactory extends Actions {
 		Scope scope = new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence);
 		action.setScope(scope);
 		action.setAlignment(alignment);
+		action.setFontFileName(fontFileName);
 		action.setAndroidStringProvider(androidStringProvider);
 		return action;
 	}

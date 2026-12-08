@@ -26,6 +26,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
 import android.view.View;
+import android.widget.TextView;
 
 import org.catrobat.catroid.CatroidApplication;
 import org.catrobat.catroid.R;
@@ -40,8 +41,10 @@ import org.catrobat.catroid.formulaeditor.FormulaElement;
 import org.catrobat.catroid.formulaeditor.FormulaElement.ElementType;
 import org.catrobat.catroid.formulaeditor.UserVariable;
 import org.catrobat.catroid.formulaeditor.common.Conversions;
+import org.catrobat.catroid.ui.SpriteActivity;
 import org.catrobat.catroid.ui.UiUtils;
 import org.catrobat.catroid.ui.fragment.FormulaEditorFragment;
+import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment;
 import org.catrobat.catroid.utils.ShowTextUtils.AndroidStringProvider;
 
 import java.util.ArrayList;
@@ -53,6 +56,7 @@ import androidx.fragment.app.Fragment;
 
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_ALIGNMENT;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_COLOR;
+import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_FONT;
 import static org.catrobat.catroid.ui.SpriteActivity.EXTRA_TEXT_SIZE;
 import static org.catrobat.catroid.utils.ShowTextUtils.ALIGNMENT_STYLE_CENTERED;
 import static org.catrobat.catroid.utils.ShowTextUtils.ALIGNMENT_STYLE_LEFT;
@@ -65,6 +69,7 @@ public class ShowTextColorSizeAlignmentBrick extends UserVariableBrickWithVisual
 	private static final long serialVersionUID = 1L;
 
 	public int alignmentSelection = ALIGNMENT_STYLE_CENTERED;
+	public String fontFileName;
 
 	private final transient ShowFormulaEditorStrategy showFormulaEditorStrategy;
 
@@ -148,7 +153,70 @@ public class ShowTextColorSizeAlignmentBrick extends UserVariableBrickWithVisual
 			public void onNewOptionSelected(Integer spinnerId) {
 			}
 		});
+		updateFontViews();
 		return view;
+	}
+
+	public String getFontFileName() {
+		return fontFileName;
+	}
+
+	public void setFontFileName(@Nullable String fontFileName) {
+		this.fontFileName = fontFileName;
+	}
+
+	private void updateFontViews() {
+		if (view == null) {
+			return;
+		}
+		TextView fontSelector = view.findViewById(R.id.brick_show_variable_color_size_font_selector);
+		TextView fontClear = view.findViewById(R.id.brick_show_variable_color_size_font_clear);
+		if (fontSelector != null) {
+			if (fontFileName != null && !fontFileName.trim().isEmpty()) {
+				fontSelector.setText(fontFileName);
+			} else {
+				fontSelector.setText(R.string.brick_show_variable_font_default);
+			}
+		}
+		if (fontClear != null) {
+			fontClear.setVisibility(fontFileName != null && !fontFileName.trim().isEmpty() ? View.VISIBLE : View.GONE);
+		}
+	}
+
+	@Override
+	public void setClickListeners() {
+		super.setClickListeners();
+		if (view == null) {
+			return;
+		}
+		TextView fontSelector = view.findViewById(R.id.brick_show_variable_color_size_font_selector);
+		if (fontSelector != null) {
+			fontSelector.setOnClickListener(v -> {
+				AppCompatActivity activity = UiUtils.getActivityFromView(v);
+				if (activity instanceof SpriteActivity) {
+					((SpriteActivity) activity).launchTtfPickerForBrick(ShowTextColorSizeAlignmentBrick.this);
+				}
+			});
+		}
+		TextView fontClear = view.findViewById(R.id.brick_show_variable_color_size_font_clear);
+		if (fontClear != null) {
+			fontClear.setOnClickListener(v -> {
+				AppCompatActivity activity = UiUtils.getActivityFromView(v);
+				if (activity instanceof SpriteActivity) {
+					Fragment fragment = activity.getSupportFragmentManager().findFragmentById(R.id.fragment_container);
+					if (fragment instanceof ScriptFragment && ((ScriptFragment) fragment).copyProjectForUndoOption()) {
+						((SpriteActivity) activity).setUndoMenuItemVisibility(true);
+						((ScriptFragment) fragment).setUndoBrickPosition(ShowTextColorSizeAlignmentBrick.this);
+					}
+					fontFileName = null;
+					updateFontViews();
+					notifyDataSetChanged(activity);
+					if (fragment instanceof FormulaEditorFragment) {
+						((FormulaEditorFragment) fragment).updateBrickView();
+					}
+				}
+			});
+		}
 	}
 
 	@Override
@@ -164,7 +232,7 @@ public class ShowTextColorSizeAlignmentBrick extends UserVariableBrickWithVisual
 				getFormulaWithBrickField(BrickField.Y_POSITION),
 				getFormulaWithBrickField(BrickField.SIZE),
 				getFormulaWithBrickField(BrickField.COLOR), userVariable,
-				alignmentSelection,
+				alignmentSelection, fontFileName,
 				new AndroidStringProvider(CatroidApplication.getAppContext())));
 	}
 
@@ -202,6 +270,9 @@ public class ShowTextColorSizeAlignmentBrick extends UserVariableBrickWithVisual
 		intent.putExtra(EXTRA_TEXT_COLOR, getColor());
 		intent.putExtra(EXTRA_TEXT_SIZE, sanitizeTextSize());
 		intent.putExtra(EXTRA_TEXT_ALIGNMENT, alignmentSelection);
+		if (fontFileName != null && !fontFileName.trim().isEmpty()) {
+			intent.putExtra(EXTRA_TEXT_FONT, fontFileName);
+		}
 		return intent;
 	}
 

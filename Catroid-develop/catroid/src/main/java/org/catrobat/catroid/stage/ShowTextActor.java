@@ -27,6 +27,7 @@ import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.Paint;
+import android.graphics.Typeface;
 import android.opengl.GLES20;
 import android.opengl.GLUtils;
 
@@ -54,6 +55,7 @@ import static org.catrobat.catroid.utils.ShowTextUtils.calculateColorRGBs;
 import static org.catrobat.catroid.utils.ShowTextUtils.getStringAsInteger;
 import static org.catrobat.catroid.utils.ShowTextUtils.isNumberAndInteger;
 import static org.catrobat.catroid.utils.ShowTextUtils.isValidColorString;
+import static org.catrobat.catroid.utils.ShowTextUtils.loadProjectFontTypeface;
 import static org.catrobat.catroid.utils.ShowTextUtils.sanitizeTextSize;
 
 public class ShowTextActor extends Actor {
@@ -67,10 +69,17 @@ public class ShowTextActor extends Actor {
 	private String variableNameToCompare;
 	private int alignment;
 	private Sprite sprite;
+	private Typeface customTypeface;
 	private AndroidStringProvider androidStringProvider;
 
 	public ShowTextActor(UserVariable userVariable, int xPosition, int yPosition, float relativeSize,
 			String color, Sprite sprite, int alignment, AndroidStringProvider androidStringProvider) {
+		this(userVariable, xPosition, yPosition, relativeSize, color, sprite, alignment, null, androidStringProvider);
+	}
+
+	public ShowTextActor(UserVariable userVariable, int xPosition, int yPosition, float relativeSize,
+			String color, Sprite sprite, int alignment, String fontFileName,
+			AndroidStringProvider androidStringProvider) {
 		this.variableToShow = userVariable;
 		this.variableNameToCompare = variableToShow.getName();
 		this.xPosition = xPosition;
@@ -79,6 +88,7 @@ public class ShowTextActor extends Actor {
 		this.color = color;
 		this.sprite = sprite;
 		this.alignment = alignment;
+		this.customTypeface = loadProjectFontTypeface(fontFileName);
 		this.androidStringProvider = androidStringProvider;
 	}
 
@@ -153,13 +163,17 @@ public class ShowTextActor extends Actor {
 			paint.setColor(Color.BLACK);
 		}
 
+		if (customTypeface != null) {
+			paint.setTypeface(customTypeface);
+		}
+
 		float baseline = -paint.ascent();
 		paint.setAntiAlias(true);
 
-		int availableWidth = (int) Math.ceil(ScreenValues.currentScreenResolution.getWidth() + 2 * Math.abs(posX));
-		int bitmapWidth = Math.min(availableWidth, (int) paint.measureText(text));
+		int availableWidth = Math.max(1, (int) Math.ceil(ScreenValues.currentScreenResolution.getWidth() + 2 * Math.abs(posX)));
+		int bitmapWidth = Math.max(1, Math.min(availableWidth, (int) Math.ceil(paint.measureText(text))));
 		int canvasWidth = calculateAlignmentValuesForText(paint, bitmapWidth, alignment);
-		int height = (int) (baseline + paint.descent());
+		int height = Math.max(1, (int) Math.ceil(baseline + paint.descent()));
 
 		Bitmap bitmap = Bitmap.createBitmap(bitmapWidth, height, Bitmap.Config.ARGB_8888);
 		Canvas canvas = new Canvas(bitmap);

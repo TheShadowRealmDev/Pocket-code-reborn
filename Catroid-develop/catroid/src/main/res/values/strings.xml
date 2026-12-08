@@ -2276,6 +2276,12 @@ needs read and write access to it. You can always change permissions through you
     <string formatted="false" name="brick_show_variable_aligned_centered">centered</string>
     <string formatted="false" name="brick_show_variable_aligned_left">left</string>
     <string formatted="false" name="brick_show_variable_aligned_right">right</string>
+    <string formatted="false" name="brick_show_variable_font">font:</string>
+    <string formatted="false" name="brick_show_variable_font_default">Default</string>
+    <string formatted="false" name="brick_show_variable_font_clear">✕</string>
+    <string formatted="false" name="brick_show_variable_font_picker_title">Select font (.ttf)</string>
+    <string formatted="false" name="brick_show_variable_font_invalid">Select a valid .ttf font file</string>
+    <string formatted="false" name="brick_show_variable_font_error">Could not load .ttf font</string>
     <string formatted="false" name="brick_context_dialog_pick_color">Pick color</string>
     <string formatted="false" name="brick_context_dialog_pick_note">Pick note</string>
     <!-- -->

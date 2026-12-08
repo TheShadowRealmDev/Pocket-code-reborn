@@ -127,6 +127,25 @@
             android:textDirection="locale">
         </Spinner>
 
+        <TextView
+            android:id="@+id/brick_show_variable_color_size_font_label"
+            style="@style/BrickText.SingleLine"
+            android:text="@string/brick_show_variable_font"
+            app:layout_newLine="true" />
+
+        <TextView
+            android:id="@+id/brick_show_variable_color_size_font_selector"
+            style="@style/BrickEditText"
+            android:text="@string/brick_show_variable_font_default" />
+
+        <TextView
+            android:id="@+id/brick_show_variable_color_size_font_clear"
+            style="@style/BrickText.SingleLine"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:text="@string/brick_show_variable_font_clear"
+            android:visibility="gone" />
+
     </org.catrobat.catroid.ui.BrickLayout>
 
 </LinearLayout>

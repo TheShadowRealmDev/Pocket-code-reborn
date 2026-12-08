@@ -47,7 +47,9 @@ import org.catrobat.catroid.common.SoundInfo;
 import org.catrobat.catroid.content.Project;
 import org.catrobat.catroid.content.Scene;
 import org.catrobat.catroid.content.Sprite;
+import org.catrobat.catroid.common.Constants;
 import org.catrobat.catroid.content.bricks.Brick;
+import org.catrobat.catroid.content.bricks.ShowTextColorSizeAlignmentBrick;
 import org.catrobat.catroid.content.bricks.VisualPlacementBrick;
 import org.catrobat.catroid.formulaeditor.UserData;
 import org.catrobat.catroid.formulaeditor.UserList;
@@ -72,6 +74,7 @@ import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment;
 import org.catrobat.catroid.ui.recyclerview.fragment.SoundListFragment;
 import org.catrobat.catroid.ui.recyclerview.util.UniqueNameProvider;
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment;
+import org.catrobat.catroid.utils.ShowTextUtils;
 import org.catrobat.catroid.utils.SnackbarUtil;
 import org.catrobat.catroid.utils.ToastUtil;
 import org.catrobat.catroid.utils.Utils;
@@ -80,6 +83,7 @@ import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
@@ -136,10 +140,12 @@ public class SpriteActivity extends BaseActivity {
 
 	public static final int REQUEST_CODE_VISUAL_PLACEMENT = 2019;
 	public static final int EDIT_LOOK = 2020;
+	public static final int FONT_FILE = 2021;
 
 	public static final String EXTRA_FRAGMENT_POSITION = "fragmentPosition";
 	public static final String EXTRA_BRICK_HASH = "BRICK_HASH";
 	private static final String BUNDLE_IS_UNDO_MENU_ITEM_VISIBLE = "isUndoMenuItemVisible";
+	private static final String BUNDLE_PENDING_FONT_BRICK_HASH = "pendingFontBrickHash";
 
 	public static final String EXTRA_X_TRANSFORM = "X";
 	public static final String EXTRA_Y_TRANSFORM = "Y";
@@ -147,6 +153,7 @@ public class SpriteActivity extends BaseActivity {
 	public static final String EXTRA_TEXT_COLOR = "TEXT_COLOR";
 	public static final String EXTRA_TEXT_SIZE = "TEXT_SIZE";
 	public static final String EXTRA_TEXT_ALIGNMENT = "TEXT_ALIGNMENT";
+	public static final String EXTRA_TEXT_FONT = "TEXT_FONT";
 
 	private NewItemInterface<Sprite> onNewSpriteListener;
 	private NewItemInterface<LookData> onNewLookListener;
@@ -160,6 +167,7 @@ public class SpriteActivity extends BaseActivity {
 	private String generatedVariableName;
 
 	private boolean isUndoMenuItemVisible = false;
+	private int pendingFontBrickHash = 0;
 
 	@Override
 	public void onCreate(Bundle savedInstanceState) {
@@ -197,6 +205,7 @@ public class SpriteActivity extends BaseActivity {
 
 		if (savedInstanceState != null) {
 			isUndoMenuItemVisible = savedInstanceState.getBoolean(BUNDLE_IS_UNDO_MENU_ITEM_VISIBLE, false);
+			pendingFontBrickHash = savedInstanceState.getInt(BUNDLE_PENDING_FONT_BRICK_HASH, 0);
 			invalidateOptionsMenu();
 		} else {
 			loadFragment(this, fragmentPosition);
@@ -299,6 +308,7 @@ public class SpriteActivity extends BaseActivity {
 	protected void onSaveInstanceState(Bundle outState) {
 		super.onSaveInstanceState(outState);
 		outState.putBoolean(BUNDLE_IS_UNDO_MENU_ITEM_VISIBLE, isUndoMenuItemVisible);
+		outState.putInt(BUNDLE_PENDING_FONT_BRICK_HASH, pendingFontBrickHash);
 	}
 
 	@Override
@@ -357,6 +367,9 @@ public class SpriteActivity extends BaseActivity {
 		}
 
 		if (resultCode != RESULT_OK) {
+			if (requestCode == FONT_FILE) {
+				pendingFontBrickHash = 0;
+			}
 			if (SettingsFragment.isCastSharedPreferenceEnabled(this)
 					&& projectManager.getCurrentProject().isCastProject()
 					&& !CastManager.getInstance().isConnected()) {
@@ -459,6 +472,113 @@ public class SpriteActivity extends BaseActivity {
 				setUndoMenuItemVisibility(extras.getBoolean(CHANGED_COORDINATES));
 
 				break;
+			case FONT_FILE:
+				if (data != null && data.getData() != null) {
+					handlePickedTtfFont(data.getData());
+				} else {
+					pendingFontBrickHash = 0;
+				}
+				break;
+		}
+	}
+
+	public void launchTtfPickerForBrick(Brick brick) {
+		if (brick == null) {
+			return;
+		}
+		pendingFontBrickHash = brick.hashCode();
+		String[] ttfMimeTypes = new String[] {
+				"font/ttf",
+				"font/sfnt",
+				"application/x-font-ttf",
+				"application/font-sfnt",
+				"application/x-font-truetype"
+		};
+		Intent intent = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+		intent.addCategory(Intent.CATEGORY_OPENABLE);
+		intent.setType("*/*");
+		intent.putExtra(Intent.EXTRA_MIME_TYPES, ttfMimeTypes);
+		try {
+			startActivityForResult(Intent.createChooser(intent, getString(R.string.brick_show_variable_font_picker_title)), FONT_FILE);
+		} catch (Exception e) {
+			Intent fallback = new Intent(Intent.ACTION_GET_CONTENT);
+			fallback.addCategory(Intent.CATEGORY_OPENABLE);
+			fallback.setType("*/*");
+			fallback.putExtra(Intent.EXTRA_MIME_TYPES, ttfMimeTypes);
+			startActivityForResult(Intent.createChooser(fallback, getString(R.string.brick_show_variable_font_picker_title)), FONT_FILE);
+		}
+	}
+
+	private void handlePickedTtfFont(Uri uri) {
+		File tempFile = null;
+		try {
+			String resolvedFileName = StorageOperations.resolveFileName(getContentResolver(), uri);
+			if (resolvedFileName == null) {
+				ToastUtil.showError(this, R.string.brick_show_variable_font_invalid);
+				return;
+			}
+			String safeName = new File(resolvedFileName).getName().trim();
+			if (!safeName.toLowerCase(Locale.ROOT).endsWith(".ttf")) {
+				ToastUtil.showError(this, R.string.brick_show_variable_font_invalid);
+				return;
+			}
+			Constants.CACHE_DIRECTORY.mkdirs();
+			tempFile = StorageOperations.copyUriToDir(getContentResolver(), uri, Constants.CACHE_DIRECTORY, "font_tmp_" + System.currentTimeMillis() + ".ttf");
+			if (!ShowTextUtils.isValidTtfFontFile(tempFile)) {
+				ToastUtil.showError(this, R.string.brick_show_variable_font_invalid);
+				return;
+			}
+			Project project = projectManager != null ? projectManager.getCurrentProject() : ProjectManager.getInstance().getCurrentProject();
+			if (project == null || project.getDirectory() == null) {
+				ToastUtil.showError(this, R.string.brick_show_variable_font_error);
+				return;
+			}
+			File fontDir = new File(project.getDirectory(), Constants.FONT_DIRECTORY_NAME);
+			StorageOperations.createDir(fontDir);
+			String newMd5 = Utils.md5Checksum(tempFile);
+			String finalFileName = null;
+			File[] existingFonts = fontDir.listFiles();
+			if (existingFonts != null && newMd5 != null) {
+				for (File existing : existingFonts) {
+					if (existing.isFile() && existing.getName().toLowerCase(Locale.ROOT).endsWith(".ttf") && newMd5.equals(Utils.md5Checksum(existing))) {
+						finalFileName = existing.getName();
+						break;
+					}
+				}
+			}
+			if (finalFileName == null) {
+				File destFile = StorageOperations.getUniqueFile(safeName, fontDir);
+				StorageOperations.copyFile(tempFile, destFile);
+				finalFileName = destFile.getName();
+			}
+			Fragment fragment = getCurrentFragment();
+			Brick brick = null;
+			if (fragment instanceof ScriptFragment) {
+				brick = ((ScriptFragment) fragment).findBrickByHash(pendingFontBrickHash);
+			} else if (fragment instanceof FormulaEditorFragment) {
+				brick = ((FormulaEditorFragment) fragment).getFormulaBrick();
+			}
+			if (brick instanceof ShowTextColorSizeAlignmentBrick) {
+				if (fragment instanceof ScriptFragment && ((ScriptFragment) fragment).copyProjectForUndoOption()) {
+					setUndoMenuItemVisibility(true);
+					((ScriptFragment) fragment).setUndoBrickPosition(brick);
+				}
+				((ShowTextColorSizeAlignmentBrick) brick).setFontFileName(finalFileName);
+				ProjectManager.getInstance().changedProject(project.getName());
+				if (fragment instanceof ScriptFragment) {
+					((ScriptFragment) fragment).notifyDataSetChanged();
+				} else if (fragment instanceof FormulaEditorFragment) {
+					((FormulaEditorFragment) fragment).updateBrickView();
+				}
+			}
+		} catch (Exception e) {
+			Log.e(TAG, "Error importing ttf font", e);
+			ToastUtil.showError(this, R.string.brick_show_variable_font_error);
+		} finally {
+			pendingFontBrickHash = 0;
+			if (tempFile != null && tempFile.exists()) {
+				tempFile.delete();
+			}
 		}
 	}
 
