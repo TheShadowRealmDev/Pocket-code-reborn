@@ -44,6 +44,7 @@ import org.catrobat.catroid.common.SharedPreferenceKeys
 import org.catrobat.catroid.content.GroupSprite
 import org.catrobat.catroid.content.Sprite
 import org.catrobat.catroid.io.StorageOperations
+import org.catrobat.catroid.io.asynctask.ProjectSaver
 import org.catrobat.catroid.merge.ImportProjectHelper
 import org.catrobat.catroid.ui.ProjectListActivity
 import org.catrobat.catroid.ui.ProjectListActivity.Companion.IMPORT_LOCAL_INTENT
@@ -244,6 +245,11 @@ class SpriteListFragment : RecyclerViewFragment<Sprite?>() {
             spriteController.delete(item)
             adapter.remove(item)
             deletedItemsCount++
+        }
+        if (deletedItemsCount > 0) {
+            projectManager.currentProject?.let { currentProject ->
+                ProjectSaver(currentProject, requireContext().applicationContext).saveProjectAsync()
+            }
         }
         ToastUtil.showSuccess(
             requireContext(), resources.getQuantityString(

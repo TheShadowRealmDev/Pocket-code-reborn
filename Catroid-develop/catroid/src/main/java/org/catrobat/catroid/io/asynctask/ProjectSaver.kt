@@ -34,6 +34,7 @@ import org.catrobat.catroid.content.bricks.Brick
 import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
 import java.lang.ref.WeakReference
+import java.util.concurrent.atomic.AtomicInteger
 
 class ProjectSaver(private val project: Project, context: Context) {
     private val weakContextReference: WeakReference<Context> = WeakReference(context)
@@ -44,11 +45,46 @@ class ProjectSaver(private val project: Project, context: Context) {
         scope: CoroutineScope = CoroutineScope(Dispatchers.IO)
     ) {
         val context = weakContextReference.get() ?: return
+        pendingSaveCount.incrementAndGet()
         scope.launch {
-            val projectSaved = saveProjectSerial(project, context)
+            val projectSaved = try {
+                saveProjectSerial(project, context)
+            } finally {
+                synchronized(pendingSaveMonitor) {
+                    if (pendingSaveCount.decrementAndGet() <= 0) {
+                        pendingSaveMonitor.notifyAll()
+                    }
+                }
+            }
 
             withContext(Dispatchers.Main) {
                 onSaveProjectComplete(projectSaved)
+            }
+        }
+    }
+
+    companion object {
+        private val pendingSaveCount = AtomicInteger(0)
+        private val pendingSaveMonitor = Object()
+        internal val saveIoLock = Any()
+
+        @JvmStatic
+        @JvmOverloads
+        fun awaitPendingSaves(timeoutMs: Long = 10_000L) {
+            val deadline = System.currentTimeMillis() + timeoutMs
+            synchronized(pendingSaveMonitor) {
+                while (pendingSaveCount.get() > 0) {
+                    val remaining = deadline - System.currentTimeMillis()
+                    if (remaining <= 0L) {
+                        break
+                    }
+                    try {
+                        pendingSaveMonitor.wait(remaining)
+                    } catch (_: InterruptedException) {
+                        Thread.currentThread().interrupt()
+                        break
+                    }
+                }
             }
         }
     }
@@ -63,9 +99,11 @@ fun saveProjectSerial(project: Project?, context: Context): Boolean =
  */
 fun saveProjectSerialWithResult(project: Project?, context: Context): XstreamSerializer.SaveResult {
     project ?: return XstreamSerializer.SaveResult.FAILED
-    saveLegoNXTSettingsToProject(project, context)
-    saveLegoEV3SettingsToProject(project, context)
-    return XstreamSerializer.getInstance().saveProjectWithResult(project)
+    synchronized(ProjectSaver.saveIoLock) {
+        saveLegoNXTSettingsToProject(project, context)
+        saveLegoEV3SettingsToProject(project, context)
+        return XstreamSerializer.getInstance().saveProjectWithResult(project)
+    }
 }
 
 private fun saveLegoNXTSettingsToProject(project: Project, context: Context) {

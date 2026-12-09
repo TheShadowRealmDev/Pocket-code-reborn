@@ -57,6 +57,7 @@ import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.io.asynctask.ProjectCopier
 import org.catrobat.catroid.io.asynctask.ProjectLoader
 import org.catrobat.catroid.io.asynctask.ProjectLoader.ProjectLoadListener
+import org.catrobat.catroid.io.asynctask.ProjectSaver
 import org.catrobat.catroid.io.asynctask.ProjectUnZipperAndImporter
 import org.catrobat.catroid.ui.BottomBar
 import org.catrobat.catroid.ui.ProjectActivity
@@ -556,6 +557,7 @@ class ProjectListFragment(
     private fun showProjectOptionsFragment(item: ProjectData?) {
         item ?: return
         try {
+            ProjectSaver.awaitPendingSaves()
             val project = XstreamSerializer.getInstance().loadProject(
                 item.directory,
                 requireContext()

@@ -71,6 +71,7 @@ class ProjectLoader(private var projectDir: File, context: Context) {
 
 fun loadProject(projectDir: File?, context: Context): Boolean {
     ProjectLoader.lastLoadError = null
+    ProjectSaver.awaitPendingSaves()
     return try {
         ProjectManager.getInstance().loadProject(projectDir, context)
         val project = ProjectManager.getInstance().currentProject
