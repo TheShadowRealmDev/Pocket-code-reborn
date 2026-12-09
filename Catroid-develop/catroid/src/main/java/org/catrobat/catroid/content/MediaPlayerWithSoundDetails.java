@@ -28,6 +28,13 @@ import android.media.MediaPlayer;
 public class MediaPlayerWithSoundDetails extends MediaPlayer {
 	private Sprite startedBySprite = null;
 	private String pathToSoundFile = null;
+	private volatile boolean preparing = false;
+	private volatile boolean prepared = false;
+	private volatile boolean paused = false;
+	private volatile boolean cancelled = false;
+	private volatile boolean pendingRelease = false;
+	private long generation = 0L;
+	private int pendingStartTimeMs = 0;
 
 	public Sprite getStartedBySprite() {
 		return startedBySprite;
@@ -45,6 +52,66 @@ public class MediaPlayerWithSoundDetails extends MediaPlayer {
 		this.pathToSoundFile = pathToSoundFile;
 	}
 
+	public synchronized long beginPrepare(Sprite sprite, String path, int startTimeMs) {
+		this.startedBySprite = sprite;
+		this.pathToSoundFile = path;
+		this.pendingStartTimeMs = Math.max(0, startTimeMs);
+		this.preparing = true;
+		this.prepared = false;
+		this.paused = false;
+		this.cancelled = false;
+		this.pendingRelease = false;
+		return ++this.generation;
+	}
+
+	public boolean isPreparing() {
+		return preparing;
+	}
+
+	public void setPreparing(boolean preparing) {
+		this.preparing = preparing;
+	}
+
+	public boolean isPrepared() {
+		return prepared;
+	}
+
+	public void setPrepared(boolean prepared) {
+		this.prepared = prepared;
+	}
+
+	public boolean isPaused() {
+		return paused;
+	}
+
+	public void setPaused(boolean paused) {
+		this.paused = paused;
+	}
+
+	public boolean isCancelled() {
+		return cancelled;
+	}
+
+	public void setCancelled(boolean cancelled) {
+		this.cancelled = cancelled;
+	}
+
+	public boolean isPendingRelease() {
+		return pendingRelease;
+	}
+
+	public void setPendingRelease(boolean pendingRelease) {
+		this.pendingRelease = pendingRelease;
+	}
+
+	public synchronized long getGeneration() {
+		return generation;
+	}
+
+	public int getPendingStartTimeMs() {
+		return pendingStartTimeMs;
+	}
+
 	@Override
 	public void release() {
 		super.release();
@@ -60,5 +127,10 @@ public class MediaPlayerWithSoundDetails extends MediaPlayer {
 	private void clearData() {
 		startedBySprite = null;
 		pathToSoundFile = null;
+		preparing = false;
+		prepared = false;
+		paused = false;
+		cancelled = false;
+		pendingStartTimeMs = 0;
 	}
 }

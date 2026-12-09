@@ -119,6 +119,11 @@ public final class StageLifeCycleController {
 		stageActivity.stageAudioFocus = new StageAudioFocus(stageActivity);
 		stageActivity.stageResourceHolder = new StageResourceHolder(stageActivity);
 		MidiSoundManager.getInstance().reset();
+		SoundManager.getInstance().clear();
+		Scene initialScene = ProjectManager.getInstance().getCurrentlyPlayingScene();
+		if (initialScene != null) {
+			SoundManager.getInstance().preloadSoundsForScene(initialScene.getSpriteList());
+		}
 
 		List<String> requiredPermissions = getProjectsRuntimePermissionList(Build.VERSION.SDK_INT);
 		if (requiredPermissions.isEmpty()) {

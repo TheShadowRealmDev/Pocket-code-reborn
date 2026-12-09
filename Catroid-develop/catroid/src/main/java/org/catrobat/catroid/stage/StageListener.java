@@ -293,6 +293,8 @@ public class StageListener implements ApplicationListener {
 			return;
 		}
 
+		SoundManager.getInstance().preloadSoundsForScene(sprites);
+
 		for (Sprite sprite : sprites) {
 			sprite.resetSprite();
 			sprite.look.createBrightnessContrastHueShader();
