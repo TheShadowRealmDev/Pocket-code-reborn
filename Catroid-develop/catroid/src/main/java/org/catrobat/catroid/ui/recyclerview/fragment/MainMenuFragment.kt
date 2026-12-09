@@ -215,9 +215,13 @@ class MainMenuFragment : Fragment(),
         } else {
             Utils.getCurrentProjectName(requireContext())
         }
+        val projectName = currentProject
+        if (projectName.isNullOrBlank()) {
+            return
+        }
         val projectDir = File(
             DEFAULT_ROOT_DIRECTORY,
-            FileMetaDataExtractor.encodeSpecialCharsForFileSystem(currentProject)
+            FileMetaDataExtractor.encodeSpecialCharsForFileSystem(projectName)
         )
         if (!BaseActivity.consumeSkipAutoProjectLoad()) {
             CoroutineScope(Dispatchers.IO).launch {
@@ -255,9 +259,13 @@ class MainMenuFragment : Fragment(),
     }
 
     private fun loadProjectImage() {
+        val projectName = currentProject
+        if (projectName.isNullOrBlank()) {
+            return
+        }
         val projectDir = File(
             DEFAULT_ROOT_DIRECTORY,
-            FileMetaDataExtractor.encodeSpecialCharsForFileSystem(currentProject)
+            FileMetaDataExtractor.encodeSpecialCharsForFileSystem(projectName)
         )
         val loader = ProjectAndSceneScreenshotLoader(CURRENT_THUMBNAIL_SIZE, CURRENT_THUMBNAIL_SIZE)
         loader.loadAndShowScreenshot(
@@ -276,11 +284,15 @@ class MainMenuFragment : Fragment(),
     }
 
     override fun onProjectClick(projectData: ProjectData?) {
+        val projectName = projectData?.name
+        if (projectName.isNullOrBlank()) {
+            return
+        }
         viewModel.setIsLoading(true)
         val projectDir = File(
             DEFAULT_ROOT_DIRECTORY,
             FileMetaDataExtractor
-                .encodeSpecialCharsForFileSystem(projectData!!.name)
+                .encodeSpecialCharsForFileSystem(projectName)
         )
         ProjectLoader(projectDir, requireContext())
             .setListener(this)
@@ -296,10 +308,14 @@ class MainMenuFragment : Fragment(),
             R.id.image_view,
             R.id.projectImageView,
             R.id.editProject -> {
+                val projectName = currentProject?.takeIf { it.isNotBlank() }
+                    ?: projectManager.currentProject?.name?.takeIf { it.isNotBlank() }
+                    ?: Utils.getCurrentProjectName(requireContext())?.takeIf { it.isNotBlank() }
+                    ?: return
                 viewModel.setIsLoading(true)
                 val projectDir = File(
                     DEFAULT_ROOT_DIRECTORY,
-                    FileMetaDataExtractor.encodeSpecialCharsForFileSystem(currentProject)
+                    FileMetaDataExtractor.encodeSpecialCharsForFileSystem(projectName)
                 )
                 ProjectLoader(projectDir, requireContext())
                     .setListener(this)
