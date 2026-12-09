@@ -90,9 +90,17 @@ class ThreadScheduler(private val actor: Actor) {
     }
 
     private fun startThreadsInStartQueue() {
+        var priorityInsertIndex = 0
         startQueue.forEach { thread ->
             thread.restart()
-            actor.addAction(thread)
+            if (thread.hasPrioritySound()) {
+                val insertAt = priorityInsertIndex.coerceAtMost(actor.actions.size)
+                thread.actor = actor
+                actor.actions.insert(insertAt, thread)
+                priorityInsertIndex++
+            } else {
+                actor.addAction(thread)
+            }
         }
         startQueue.clear()
     }
