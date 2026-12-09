@@ -50,6 +50,7 @@ import org.catrobat.catroid.io.asynctask.loadProject
 import org.catrobat.catroid.stage.StageActivity
 import org.catrobat.catroid.ui.BaseActivity
 import org.catrobat.catroid.ui.EdgeToEdge
+import org.catrobat.catroid.ui.MainMenuActivity
 import org.catrobat.catroid.ui.ProjectActivity
 import org.catrobat.catroid.ui.ProjectListActivity
 import org.catrobat.catroid.ui.WebViewActivity
@@ -87,6 +88,7 @@ class MainMenuFragment : Fragment(),
     private var _binding: FragmentMainMenuBinding? = null
     private val binding get() = _binding!!
     private lateinit var progressBar: LinearLayout
+    private var hasNotifiedInitialProjects = false
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -173,6 +175,10 @@ class MainMenuFragment : Fragment(),
         viewModel.getProjects().observe(viewLifecycleOwner, Observer { projects ->
             setAndLoadCurrentProject(projects)
             updateRecyclerview(projects)
+            if (!hasNotifiedInitialProjects) {
+                hasNotifiedInitialProjects = true
+                (activity as? MainMenuActivity)?.onInitialProjectsReady()
+            }
         })
     }
 

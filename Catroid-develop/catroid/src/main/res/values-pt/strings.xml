@@ -2086,4 +2086,13 @@
     <string formatted="false" name="face_train_name_missing">Esse nome já não está na lista</string>
     <string formatted="false" name="face_train_not_saved">Não foi possível guardar os nomes</string>
     <string formatted="false" name="face_train_name_line_break">Um nome não pode conter uma quebra de linha</string>
+    <string name="startup_loading_title">PocketCode Ascended</string>
+    <string name="startup_loading_tip_label">Dica rápida</string>
+    <string-array name="startup_loading_tips">
+        <item>Efeitos sonoros curtos são pré-carregados por cena para tocar sem atraso.</item>
+        <item>Você pode escolher uma fonte .ttf personalizada direto no bloco Exibir Variável.</item>
+        <item>Mantenha loops leves e reutilize aparências para segurar o FPS sempre estável.</item>
+        <item>Use Enviar Mensagem para disparar sons e animações juntos no mesmo frame.</item>
+        <item>Mesmo em projetos grandes, o editor evita reabrir automaticamente após fechamentos.</item>
+    </string-array>
 </resources>

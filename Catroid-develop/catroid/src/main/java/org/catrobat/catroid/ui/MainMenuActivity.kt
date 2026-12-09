@@ -28,7 +28,12 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemClock
 import android.preference.PreferenceManager
+import android.view.View
+import android.view.animation.DecelerateInterpolator
 import android.text.Html
 import android.text.Spannable
 import android.text.SpannableString
@@ -81,6 +86,11 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
     private lateinit var mainMenuBinding: ActivityMainMenuBinding
     private val projectManager: ProjectManager by inject()
     private var oldPrivacyPolicy = 0
+    private val startupHandler = Handler(Looper.getMainLooper())
+    private var startupOverlayShownAtMs = 0L
+    private var isStartupOverlayVisible = false
+    private var startupTimeoutRunnable: Runnable? = null
+    private var startupRevealRunnable: Runnable? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -95,7 +105,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
         oldPrivacyPolicy = PreferenceManager.getDefaultSharedPreferences(this)
             .getInt(SharedPreferenceKeys.AGREED_TO_PRIVACY_POLICY_VERSION, 0)
 
-        loadContent()
+        loadContent(savedInstanceState)
 
         if (oldPrivacyPolicy != Constants.CATROBAT_TERMS_OF_USE_ACCEPTED) {
             showTermsOfUseDialog()
@@ -189,7 +199,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
             .show()
     }
 
-    private fun loadContent() {
+    private fun loadContent(savedInstanceState: Bundle?) {
         if (BuildConfig.FEATURE_APK_GENERATOR_ENABLED) {
             val mainMenuSplashscreenBinding =
                 ActivityMainMenuSplashscreenBinding.inflate(layoutInflater)
@@ -205,12 +215,126 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
         supportActionBar?.setIcon(R.drawable.pc_toolbar_icon)
         supportActionBar?.setTitle(R.string.app_name)
 
+        val isDeepLink = intent?.action == Intent.ACTION_VIEW && intent.data != null
+        val shouldShowStartup = !hasShownStartupOverlay &&
+            savedInstanceState == null &&
+            oldPrivacyPolicy == Constants.CATROBAT_TERMS_OF_USE_ACCEPTED &&
+            !isDeepLink
+        if (shouldShowStartup) {
+            hasShownStartupOverlay = true
+            showStartupOverlay()
+        }
+
         setShowProgressBar(true)
 
         if (SettingsFragment.isCastSharedPreferenceEnabled(this)) {
             CastManager.getInstance().initializeCast(this)
         }
         loadFragment()
+    }
+
+    private fun showStartupOverlay() {
+        val overlayBinding = mainMenuBinding.startupLoadingOverlay
+        val tips = resources.getStringArray(R.array.startup_loading_tips)
+        if (tips.isNotEmpty()) {
+            overlayBinding.startupTipText.text = tips.random()
+        }
+        isStartupOverlayVisible = true
+        startupOverlayShownAtMs = SystemClock.elapsedRealtime()
+        overlayBinding.root.apply {
+            alpha = 1f
+            isClickable = true
+            isFocusable = true
+            visibility = View.VISIBLE
+        }
+        overlayBinding.startupCenterContainer.apply {
+            alpha = 0f
+            scaleX = 0.94f
+            scaleY = 0.94f
+            animate()
+                .alpha(1f)
+                .scaleX(1f)
+                .scaleY(1f)
+                .setDuration(260L)
+                .setInterpolator(DecelerateInterpolator())
+                .start()
+        }
+        overlayBinding.startupTipCard.apply {
+            alpha = 0f
+            translationY = 18f
+            animate()
+                .alpha(1f)
+                .translationY(0f)
+                .setStartDelay(90L)
+                .setDuration(260L)
+                .setInterpolator(DecelerateInterpolator())
+                .start()
+        }
+        startupTimeoutRunnable = Runnable { dismissStartupOverlay() }.also {
+            startupHandler.postDelayed(it, STARTUP_MAX_TIMEOUT_MS)
+        }
+    }
+
+    fun onInitialProjectsReady() {
+        if (!isStartupOverlayVisible) {
+            return
+        }
+        val elapsed = SystemClock.elapsedRealtime() - startupOverlayShownAtMs
+        val remainingMinMs = (STARTUP_MIN_DISPLAY_MS - elapsed).coerceAtLeast(0L)
+        startupRevealRunnable?.let { startupHandler.removeCallbacks(it) }
+        startupRevealRunnable = Runnable { dismissStartupOverlay() }.also {
+            startupHandler.postDelayed(it, remainingMinMs)
+        }
+    }
+
+    private fun dismissStartupOverlay() {
+        if (!isStartupOverlayVisible) {
+            return
+        }
+        isStartupOverlayVisible = false
+        startupTimeoutRunnable?.let { startupHandler.removeCallbacks(it) }
+        startupRevealRunnable?.let { startupHandler.removeCallbacks(it) }
+        startupTimeoutRunnable = null
+        startupRevealRunnable = null
+
+        val overlayBinding = mainMenuBinding.startupLoadingOverlay
+        val overlayRoot = overlayBinding.root
+        overlayRoot.isClickable = false
+        overlayRoot.isFocusable = false
+
+        overlayBinding.startupCenterContainer.animate()
+            .alpha(0f)
+            .scaleX(1.04f)
+            .scaleY(1.04f)
+            .setDuration(250L)
+            .setInterpolator(DecelerateInterpolator())
+            .start()
+        overlayBinding.startupTipCard.animate()
+            .alpha(0f)
+            .translationY(16f)
+            .setDuration(220L)
+            .setInterpolator(DecelerateInterpolator())
+            .start()
+        overlayRoot.animate()
+            .alpha(0f)
+            .setDuration(280L)
+            .setInterpolator(DecelerateInterpolator())
+            .withEndAction {
+                overlayRoot.visibility = View.GONE
+            }
+            .start()
+    }
+
+    override fun onDestroy() {
+        startupHandler.removeCallbacksAndMessages(null)
+        startupTimeoutRunnable = null
+        startupRevealRunnable = null
+        if (::mainMenuBinding.isInitialized) {
+            mainMenuBinding.startupLoadingOverlay.startupCenterContainer.animate().cancel()
+            mainMenuBinding.startupLoadingOverlay.startupTipCard.animate().cancel()
+            mainMenuBinding.startupLoadingOverlay.root.animate().cancel()
+        }
+        super.onDestroy()
     }
 
     private fun loadFragment() {
@@ -350,6 +474,9 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
 
     companion object {
         val TAG = MainMenuActivity::class.java.simpleName
+        private const val STARTUP_MIN_DISPLAY_MS = 650L
+        private const val STARTUP_MAX_TIMEOUT_MS = 2600L
+        private var hasShownStartupOverlay = false
 
         @JvmField
         var surveyCampaign: Survey? = null

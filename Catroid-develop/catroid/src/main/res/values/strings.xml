@@ -2458,4 +2458,13 @@ needs read and write access to it. You can always change permissions through you
     <string formatted="false" name="face_train_name_missing">That name is no longer in the list</string>
     <string formatted="false" name="face_train_not_saved">The names could not be saved</string>
     <string formatted="false" name="face_train_name_line_break">A name can\'t contain a line break</string>
+    <string name="startup_loading_title">PocketCode Ascended</string>
+    <string name="startup_loading_tip_label">Quick tip</string>
+    <string-array name="startup_loading_tips">
+        <item>Short sound effects are preloaded per scene so audio triggers without delay.</item>
+        <item>You can pick a custom .ttf font right inside the Show Variable brick.</item>
+        <item>Keep heavy loops clean and reuse looks whenever possible to keep FPS smooth.</item>
+        <item>Organize scripts with Broadcasts to trigger sound and animations on the same frame.</item>
+        <item>If the editor ever closes unexpectedly, your last opened project state stays protected.</item>
+    </string-array>
 </resources>
